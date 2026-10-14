@@ -1,0 +1,50 @@
+# Gradle files
+.gradle/
+build/
+
+# Local configuration file (sdk path, etc)
+local.properties
+
+# Log/OS Files
+*.log
+.DS_Store
+
+# Android Studio generated files and folders
+captures/
+.externalNativeBuild/
+.cxx/
+*.apk
+output.json
+
+# Local rollback snapshots and generated audit/screenshot material are retained
+# on this workstation but are too large and reproducible to version in Git.
+backups/
+artifacts/
+
+# IntelliJ
+*.iml
+.idea/
+misc.xml
+deploymentTargetDropDown.xml
+render.experimental.xml
+
+# Keystore files
+*.jks
+*.keystore
+
+# Private signing and credentials
+keystore.properties
+signing.properties
+.env
+.env.*
+*.p12
+*.pfx
+
+# Optional decompressed development catalogue
+app/src/main/assets/territories_gpt_compact.json
+
+# Google Services (e.g. APIs or Firebase)
+google-services.json
+
+# Android Profiling
+*.hprof

@@ -1,0 +1,588 @@
+{
+  "schemaVersion": 1,
+  "purposeZh": "补足来源底图在建国、分裂、降附、叛乱等精确事件年没有独立政权多边形时的地图主体。每项仅以有明确史料依据的都城、郡治、战场或行动中心包络表示；不把短期政权或已覆亡前朝伪作完整疆界。",
+  "frames": {
+    "researched-089-386": [
+      {
+        "id": "curated-northern-wei-daibei-founding-386",
+        "polityId": "beiwei",
+        "nameZh": "北魏（代北建国核心）",
+        "nameEn": "Northern Wei founding core",
+        "polityDisplayNameZh": "北魏",
+        "representationLabelZh": "盛乐—代北建国核心区（示意）",
+        "sourceName": "Northern Wei founding core",
+        "polityRole": "founding-regime",
+        "localities": [[111.16, 40.14, 60], [112.42, 39.90, 72]],
+        "historicalBasis": "386年拓跋珪在代北复国，定都盛乐。来源底图的北魏首条稳定疆域晚于建国时点，故仅以盛乐—代北的建国核心表达，不前置后期统一北方的范围。",
+        "geometryBasis": "documented-founding-locality-envelope-union"
+      }
+    ],
+    "researched-094-420": [
+      {
+        "id": "curated-eastern-jin-jiankang-abdication-420",
+        "polityId": "dongjin",
+        "nameZh": "东晋（建康禅代朝廷）",
+        "nameEn": "Eastern Jin abdication court",
+        "polityDisplayNameZh": "东晋",
+        "representationLabelZh": "建康禅代朝廷区（示意）",
+        "sourceName": "Eastern Jin abdication court",
+        "polityRole": "abdication-court",
+        "localities": [[118.78, 32.06, 42]],
+        "historicalBasis": "420年刘裕受晋恭帝禅，东晋终结。此时的东晋只以建康政权交接核心表示，避免与新建刘宋的同年疆域重叠。",
+        "geometryBasis": "documented-abdication-capital-locality-envelope"
+      }
+    ],
+    "researched-097-431": [
+      {
+        "id": "curated-hu-xia-tongwan-surrender-431",
+        "polityId": "huxia",
+        "nameZh": "胡夏（统万城降附核心）",
+        "nameEn": "Hu Xia surrender core",
+        "polityDisplayNameZh": "胡夏",
+        "representationLabelZh": "统万城及河套政权终结区（示意）",
+        "sourceName": "Hu Xia court",
+        "polityRole": "surrendering-regime",
+        "localities": [[108.74, 38.56, 56]],
+        "historicalBasis": "431年北魏灭胡夏，赫连定败亡，统万城政权终结。来源底图无同年胡夏稳定多边形，故只标示统万城及河套核心。",
+        "geometryBasis": "documented-surrender-capital-locality-envelope"
+      }
+    ],
+    "researched-098-439": [
+      {
+        "id": "curated-northern-liang-guzang-surrender-439",
+        "polityId": "beiliang",
+        "nameZh": "北凉（姑臧降附核心）",
+        "nameEn": "Northern Liang surrender core",
+        "polityDisplayNameZh": "北凉",
+        "representationLabelZh": "姑臧与河西政权终结区（示意）",
+        "sourceName": "Northern Liang court",
+        "polityRole": "surrendering-regime",
+        "localities": [[102.64, 37.93, 62]],
+        "historicalBasis": "439年北魏攻取姑臧，北凉覆亡。图层只表示河西都城与政权交接核心，不把覆亡前朝画成完整同年疆界。",
+        "geometryBasis": "documented-surrender-capital-locality-envelope"
+      }
+    ],
+    "researched-104-479": [
+      {
+        "id": "curated-southern-qi-jiankang-founding-479",
+        "polityId": "nanqi",
+        "nameZh": "南齐（建康建国核心）",
+        "nameEn": "Southern Qi founding core",
+        "polityDisplayNameZh": "南齐",
+        "representationLabelZh": "建康受禅建国核心区（示意）",
+        "sourceName": "Southern Qi founding court",
+        "polityRole": "founding-regime",
+        "localities": [[118.78, 32.06, 46]],
+        "historicalBasis": "479年萧道成受宋顺帝禅，在建康建立南齐。来源底图的同年稳定疆域仍标为刘宋，故新朝仅以建康建国和朝廷接收核心表达，不将完整后期南齐疆域倒灌到受禅时点。",
+        "geometryBasis": "documented-founding-capital-locality-envelope"
+      }
+    ],
+    "researched-111-501": [
+      {
+        "id": "curated-xiaoyan-xiangyang-campaign-501",
+        "polityId": "xiaoyan_regime",
+        "nameZh": "萧衍起兵势力",
+        "nameEn": "Xiao Yan's forces",
+        "representationLabelZh": "襄阳—建康起兵行动区（示意）",
+        "sourceName": "Xiao Yan forces",
+        "polityRole": "revolt-regime",
+        "localities": [[112.15, 32.02, 68], [116.97, 32.62, 54], [118.78, 32.06, 50]],
+        "historicalBasis": "501年萧衍自襄阳起兵，沿江东进讨齐。尚未受禅建梁，故仅表达起兵与进军中心，不以南梁完整疆界前置。",
+        "geometryBasis": "documented-revolt-route-locality-envelope-union"
+      }
+    ],
+    "researched-112-502": [
+      {
+        "id": "curated-liang-jiankang-founding-502",
+        "polityId": "nanliang",
+        "nameZh": "梁（建康建国核心）",
+        "nameEn": "Liang founding core",
+        "polityDisplayNameZh": "梁",
+        "representationLabelZh": "建康受禅建国核心区（示意）",
+        "sourceName": "Liang founding court",
+        "polityRole": "founding-regime",
+        "localities": [[118.78, 32.06, 46]],
+        "historicalBasis": "502年萧衍受齐和帝禅，在建康建立梁。来源底图仍保留南齐的同年稳定范围，故以建康建国核心表示新朝，避免把后期梁朝全境预画到受禅时点。",
+        "geometryBasis": "documented-founding-capital-locality-envelope"
+      }
+    ],
+    "researched-113-504": [
+      {
+        "id": "curated-liang-jiankang-source-gap-504",
+        "polityId": "nanliang",
+        "nameZh": "梁（建康朝廷核心）",
+        "nameEn": "Liang Jiankang court core",
+        "polityDisplayNameZh": "梁",
+        "representationLabelZh": "建康朝廷与江南控制核心（示意）",
+        "sourceName": "Liang court core",
+        "polityRole": "early-dynasty-regime",
+        "localities": [[118.78, 32.06, 72], [119.55, 31.95, 62], [120.62, 31.30, 58]],
+        "historicalBasis": "504年梁武帝已在建康统治江南，且北魏南侵的对象正是梁朝。来源底图仍沿用南齐标签而未给出梁的独立同年多边形；本层仅以建康、丹阳、吴郡方向的早期梁朝核心表达，不使用南齐旧图替代梁朝。",
+        "geometryBasis": "documented-capital-and-core-commandery-locality-envelope-union"
+      }
+    ],
+    "researched-115-523": [
+      {
+        "id": "curated-six-garrisons-revolt-523",
+        "polityId": "six_garrison_rebels",
+        "nameZh": "六镇起义军",
+        "nameEn": "Six Garrisons rebels",
+        "representationLabelZh": "沃野、怀朔等六镇起事核心区（示意）",
+        "sourceName": "Six Garrisons rebels",
+        "polityRole": "revolt-core",
+        "localities": [[107.44, 40.77, 66], [112.33, 40.72, 64], [113.07, 41.03, 62]],
+        "historicalBasis": "523年北魏北边六镇军民起事，沃野、怀朔等是重要核心。起义军并非单一稳定国家，地图只标示起事中心。",
+        "geometryBasis": "documented-uprising-locality-envelope-union"
+      }
+    ],
+    "researched-117-528": [
+      {
+        "id": "curated-erzhu-rong-luoyang-528",
+        "polityId": "erzhu_regime",
+        "nameZh": "尔朱荣势力",
+        "nameEn": "Erzhu Rong's forces",
+        "representationLabelZh": "晋阳—洛阳军政控制区（示意）",
+        "sourceName": "Erzhu Rong forces",
+        "polityRole": "control-regime",
+        "localities": [[112.55, 37.87, 72], [112.45, 34.65, 64]],
+        "historicalBasis": "河阴之变后尔朱荣挟持北魏朝廷；本层以其晋阳根基和洛阳军政控制中心表示，不混同于北魏全境。",
+        "geometryBasis": "documented-capital-and-base-locality-control-envelope-union"
+      }
+    ],
+    "researched-118-530": [
+      {
+        "id": "curated-erzhu-clan-luoyang-530",
+        "polityId": "erzhu_regime",
+        "nameZh": "尔朱氏势力",
+        "nameEn": "Erzhu clan forces",
+        "polityDisplayNameZh": "尔朱荣势力",
+        "representationLabelZh": "洛阳政变后尔朱氏军政活动区（示意）",
+        "sourceName": "Erzhu clan forces",
+        "polityRole": "control-regime",
+        "localities": [[112.45, 34.65, 62], [112.55, 37.87, 66]],
+        "historicalBasis": "530年孝庄帝诛尔朱荣后，尔朱氏残部与高欢等争衡；该层表示其在洛阳—晋阳方向的军事政治活动，不宣称连续稳定疆界。",
+        "geometryBasis": "documented-capital-and-base-locality-control-envelope-union"
+      }
+    ],
+    "researched-119-532": [
+      {
+        "id": "curated-gaohuan-ye-jinyang-532",
+        "polityId": "gaohuan_regime",
+        "nameZh": "高欢势力",
+        "nameEn": "Gao Huan's forces",
+        "representationLabelZh": "晋阳—邺城军政控制区（示意）",
+        "sourceName": "Gao Huan forces",
+        "polityRole": "control-regime",
+        "localities": [[112.55, 37.87, 70], [114.49, 36.60, 74]],
+        "historicalBasis": "532年高欢控制晋阳并拥立元修，北魏后期权力中心由此北移；本层表示高欢军政根基，不把尚未建立的东魏提前画成完整疆界。",
+        "geometryBasis": "documented-base-and-capital-locality-control-envelope-union"
+      }
+    ],
+    "researched-120-534": [
+      {
+        "id": "curated-northern-wei-division-court-534",
+        "polityId": "beiwei",
+        "nameZh": "北魏（分裂朝廷）",
+        "nameEn": "Northern Wei division court",
+        "polityDisplayNameZh": "北魏",
+        "representationLabelZh": "洛阳—邺城分裂政权交接区（示意）",
+        "sourceName": "Northern Wei division court",
+        "polityRole": "division-court",
+        "localities": [[112.45, 34.65, 48], [114.49, 36.60, 54]],
+        "historicalBasis": "534年孝武帝西走关中，高欢拥立东魏，北魏实际分裂。图层仅标示旧朝分裂时的朝廷交接中心，东魏、西魏的持续疆域另由同年及次年来源层表示。",
+        "geometryBasis": "documented-division-capital-locality-envelope-union"
+      }
+    ],
+    "researched-124-548": [
+      {
+        "id": "curated-houjing-jiankang-548",
+        "polityId": "houjing_regime",
+        "nameZh": "侯景势力",
+        "nameEn": "Hou Jing's forces",
+        "representationLabelZh": "寿阳—建康叛乱与围城行动区（示意）",
+        "sourceName": "Hou Jing forces",
+        "polityRole": "revolt-regime",
+        "localities": [[116.72, 32.58, 62], [118.78, 32.06, 68]],
+        "historicalBasis": "548年侯景起兵并围建康，梁武帝死于台城困局。该层仅表示寿阳、建康方向的叛军活动与围城核心。",
+        "geometryBasis": "documented-revolt-and-siege-locality-envelope-union"
+      }
+    ],
+    "researched-125-550": [
+      {
+        "id": "curated-eastern-wei-ye-abdication-550",
+        "polityId": "dongwei",
+        "nameZh": "东魏（邺城禅代朝廷）",
+        "nameEn": "Eastern Wei abdication court",
+        "polityDisplayNameZh": "东魏",
+        "representationLabelZh": "邺城禅代朝廷区（示意）",
+        "sourceName": "Eastern Wei abdication court",
+        "polityRole": "abdication-court",
+        "localities": [[114.49, 36.60, 42]],
+        "historicalBasis": "550年高洋受东魏孝静帝禅建立北齐，东魏终结；前朝以邺城朝廷交接区表达。",
+        "geometryBasis": "documented-abdication-capital-locality-envelope"
+      }
+    ],
+    "researched-126-551": [
+      {
+        "id": "curated-houjing-jiankang-usurpation-551",
+        "polityId": "houjing_regime",
+        "nameZh": "侯景势力（建康僭位）",
+        "nameEn": "Hou Jing regime at Jiankang",
+        "polityDisplayNameZh": "侯景势力",
+        "representationLabelZh": "建康废立与僭位核心区（示意）",
+        "sourceName": "Hou Jing regime",
+        "polityRole": "usurpation-regime",
+        "localities": [[118.78, 32.06, 58]],
+        "historicalBasis": "551年侯景先废立萧栋，后自立于建康；其控制仍集中于政变和宫城周边，不等同于南梁全境。",
+        "geometryBasis": "documented-usurpation-capital-locality-envelope"
+      }
+    ],
+    "researched-127-554": [
+      {
+        "id": "curated-nanliang-jiangling-surrender-554",
+        "polityId": "nanliang",
+        "nameZh": "梁（江陵政权交接）",
+        "nameEn": "Liang Jiangling court",
+        "polityDisplayNameZh": "梁",
+        "representationLabelZh": "江陵陷落与梁廷交接区（示意）",
+        "sourceName": "Liang Jiangling court",
+        "polityRole": "surrendering-court",
+        "localities": [[112.18, 30.35, 50]],
+        "historicalBasis": "554年西魏攻破江陵、杀梁元帝，江陵梁廷覆亡；图中只标示江陵政权终结核心。",
+        "geometryBasis": "documented-surrender-capital-locality-envelope"
+      }
+    ],
+    "researched-129-557": [
+      {
+        "id": "curated-western-wei-changan-abdication-557",
+        "polityId": "xiwei",
+        "nameZh": "西魏（长安禅代朝廷）",
+        "nameEn": "Western Wei abdication court",
+        "polityDisplayNameZh": "西魏",
+        "representationLabelZh": "长安禅代朝廷区（示意）",
+        "sourceName": "Western Wei abdication court",
+        "polityRole": "abdication-court",
+        "localities": [[108.95, 34.27, 42]],
+        "historicalBasis": "557年宇文觉受西魏恭帝禅建立北周，西魏终结；旧朝仅以长安交接核心表示。",
+        "geometryBasis": "documented-abdication-capital-locality-envelope"
+      },
+      {
+        "id": "curated-nanliang-jiankang-abdication-557",
+        "polityId": "nanliang",
+        "nameZh": "梁（建康禅代朝廷）",
+        "nameEn": "Liang Jiankang abdication court",
+        "polityDisplayNameZh": "梁",
+        "representationLabelZh": "建康禅代朝廷区（示意）",
+        "sourceName": "Liang Jiankang court",
+        "polityRole": "abdication-court",
+        "localities": [[118.78, 32.06, 42]],
+        "historicalBasis": "557年陈霸先受梁敬帝禅建立陈，梁朝终结；旧朝以建康朝廷交接区表示。",
+        "geometryBasis": "documented-abdication-capital-locality-envelope"
+      }
+    ],
+    "researched-137-577": [
+      {
+        "id": "curated-northern-qi-ye-surrender-577",
+        "polityId": "beiqi",
+        "nameZh": "北齐（邺城降附朝廷）",
+        "nameEn": "Northern Qi surrender court",
+        "polityDisplayNameZh": "北齐",
+        "representationLabelZh": "邺城降附与北齐终结区（示意）",
+        "sourceName": "Northern Qi court",
+        "polityRole": "surrendering-court",
+        "localities": [[114.49, 36.60, 52]],
+        "historicalBasis": "577年北周灭北齐，北齐朝廷终结；图层仅保留邺城政权交接核心。",
+        "geometryBasis": "documented-surrender-capital-locality-envelope"
+      }
+    ],
+    "researched-139-581": [
+      {
+        "id": "curated-northern-zhou-changan-abdication-581",
+        "polityId": "beizhou",
+        "nameZh": "北周（长安禅代朝廷）",
+        "nameEn": "Northern Zhou abdication court",
+        "polityDisplayNameZh": "北周",
+        "representationLabelZh": "长安禅代朝廷区（示意）",
+        "sourceName": "Northern Zhou abdication court",
+        "polityRole": "abdication-court",
+        "localities": [[108.95, 34.27, 42]],
+        "historicalBasis": "581年杨坚受周静帝禅建立隋，北周终结；旧朝只以长安朝廷交接区表示。",
+        "geometryBasis": "documented-abdication-capital-locality-envelope"
+      }
+    ],
+    "researched-144-589": [
+      {
+        "id": "curated-chen-jiankang-surrender-589",
+        "polityId": "nanchen",
+        "nameZh": "陈（建康降附朝廷）",
+        "nameEn": "Chen surrender court",
+        "polityDisplayNameZh": "陈",
+        "representationLabelZh": "建康降附与陈朝终结区（示意）",
+        "sourceName": "Chen court",
+        "polityRole": "surrendering-court",
+        "localities": [[118.78, 32.06, 52]],
+        "historicalBasis": "589年隋军入建康，陈后主降，南北分裂结束；陈朝仅以建康政权交接核心表示。",
+        "geometryBasis": "documented-surrender-capital-locality-envelope"
+      }
+    ],
+    "researched-194-960": [
+      {
+        "id": "curated-later-zhou-kaifeng-abdication-960",
+        "polityId": "houzhou",
+        "nameZh": "后周（开封禅代朝廷）",
+        "nameEn": "Later Zhou abdication court",
+        "polityDisplayNameZh": "后周",
+        "representationLabelZh": "开封陈桥兵变后的禅代朝廷区（示意）",
+        "sourceName": "Later Zhou abdication court",
+        "polityRole": "abdication-court",
+        "localities": [[114.31, 34.80, 42]],
+        "historicalBasis": "960年赵匡胤在陈桥兵变后入开封受禅，后周终结。来源底图只给出北宋等存续政权，故以后周京师交接核心表示旧朝，不虚构其已终结时的完整疆域。",
+        "geometryBasis": "documented-abdication-capital-locality-envelope"
+      }
+    ],
+    "researched-197-979": [
+      {
+        "id": "curated-northern-han-taiyuan-surrender-979",
+        "polityId": "beihan",
+        "nameZh": "北汉（太原降附核心）",
+        "nameEn": "Northern Han surrender core",
+        "polityDisplayNameZh": "北汉",
+        "representationLabelZh": "太原降附与北汉终结区（示意）",
+        "sourceName": "Northern Han court",
+        "polityRole": "surrendering-regime",
+        "localities": [[112.55, 37.87, 56]],
+        "historicalBasis": "979年宋军攻取太原，北汉亡。来源底图不保留同年北汉稳定多边形，故只标示太原及近畿的政权交接核心。",
+        "geometryBasis": "documented-surrender-capital-locality-envelope"
+      }
+    ],
+    "researched-218-1119": [
+      {
+        "id": "curated-songjiang-liangshan-uprising-1119",
+        "polityId": "songjiang_rebels",
+        "nameZh": "宋江起义军",
+        "nameEn": "Song Jiang rebel force",
+        "polityDisplayNameZh": "宋江起义军",
+        "representationLabelZh": "梁山泊起事活动区（示意）",
+        "sourceName": "Song Jiang rebels",
+        "polityRole": "revolt-core",
+        "localities": [[115.96, 35.76, 52]],
+        "historicalBasis": "北宋末年宋江等在梁山泊及山东一带起事；史料对其规模与范围记载有限，地图只表达梁山泊周边的起事活动核心，不视为独立稳定疆界。",
+        "geometryBasis": "documented-uprising-locality-envelope"
+      }
+    ],
+    "researched-219-1120": [
+      {
+        "id": "curated-fangla-jiangnan-uprising-1120",
+        "polityId": "fangla_rebels",
+        "nameZh": "方腊起义军",
+        "nameEn": "Fang La rebel force",
+        "polityDisplayNameZh": "方腊起义军",
+        "representationLabelZh": "睦州—杭州方向起事活动区（示意）",
+        "sourceName": "Fang La rebels",
+        "polityRole": "revolt-core",
+        "localities": [[119.05, 29.61, 60], [120.16, 30.25, 56]],
+        "historicalBasis": "1120年方腊在睦州起事，势力波及两浙并威胁杭州方向；图层只以起事和进军中心示意，不将短期叛乱误画成完整政权疆域。",
+        "geometryBasis": "documented-uprising-and-campaign-locality-envelope-union"
+      }
+    ],
+    "researched-223-1129": [
+      {
+        "id": "curated-miaoliu-hangzhou-mutiny-1129",
+        "polityId": "miao_liu_rebels",
+        "nameZh": "苗刘兵变势力",
+        "nameEn": "Miao-Liu mutineers",
+        "polityDisplayNameZh": "苗刘兵变势力",
+        "representationLabelZh": "杭州行在兵变控制核心（示意）",
+        "sourceName": "Miao-Liu mutineers",
+        "polityRole": "mutiny-core",
+        "localities": [[120.16, 30.25, 44]],
+        "historicalBasis": "1129年苗傅、刘正彦在杭州行在发动兵变，短期挟持南宋朝廷。该图仅表示行在与政变核心，不能与南宋持续疆域混同。",
+        "geometryBasis": "documented-capital-mutiny-locality-envelope"
+      }
+    ],
+    "researched-222-1127": [
+      {
+        "id": "curated-northern-song-kaifeng-jingkang-1127",
+        "polityId": "beisong",
+        "nameZh": "北宋（开封靖康政权终结）",
+        "nameEn": "Northern Song Jingkang court",
+        "polityDisplayNameZh": "北宋",
+        "representationLabelZh": "开封靖康政权终结区（示意）",
+        "sourceName": "Northern Song Jingkang court",
+        "polityRole": "surrendering-court",
+        "localities": [[114.31, 34.80, 48]],
+        "historicalBasis": "1127年金军俘徽、钦二帝，北宋终结；同年赵构南渡，来源底图以南宋为新政权。北宋仅以开封及近畿的靖康政权终结核心呈现，避免与南宋持续疆域混画。",
+        "geometryBasis": "documented-surrender-capital-locality-envelope"
+      }
+    ],
+    "researched-252-1279": [
+      {
+        "id": "curated-southern-song-yashan-surrender-1279",
+        "polityId": "nansong",
+        "nameZh": "南宋（崖山终结核心）",
+        "nameEn": "Southern Song Yashan terminal core",
+        "polityDisplayNameZh": "南宋",
+        "representationLabelZh": "崖山海战与南宋终结区（示意）",
+        "sourceName": "Southern Song Yashan terminal court",
+        "polityRole": "surrendering-regime",
+        "localities": [[113.10, 21.75, 46]],
+        "historicalBasis": "1279年崖山海战后宋军覆灭，南宋终结。来源底图只保留元朝稳定疆域，故南宋仅以崖山海域及终局行动核心表示，不再误画为完整南方疆域。",
+        "geometryBasis": "documented-terminal-battle-locality-envelope"
+      }
+    ],
+    "researched-275-1583": [
+      {
+        "id": "curated-jianzhou-jurchen-hetuala-1583",
+        "polityId": "jianzhou_jurchen",
+        "nameZh": "建州女真（赫图阿拉起兵核心）",
+        "nameEn": "Jianzhou Jurchen founding core",
+        "polityDisplayNameZh": "建州女真",
+        "representationLabelZh": "赫图阿拉与建州起兵核心区（示意）",
+        "sourceName": "Jianzhou Jurchen core",
+        "polityRole": "founding-regime",
+        "localities": [[124.34, 41.97, 58]],
+        "historicalBasis": "1583年努尔哈赤以赫图阿拉为根据地起兵，开始统一建州、海西诸部。来源底图仍以明朝为唯一中国政权，故仅表示建州女真的建国前军政核心，不预画后金或清朝疆域。",
+        "geometryBasis": "documented-founding-locality-envelope"
+      }
+    ],
+    "researched-288-1644": [
+      {
+        "id": "curated-southern-ming-nanjing-founding-1644",
+        "polityId": "nanming", "nameZh": "南明（南京弘光建政核心）", "nameEn": "Southern Ming founding core",
+        "polityDisplayNameZh": "南明", "representationLabelZh": "南京弘光建政核心区（示意）",
+        "sourceName": "Southern Ming Hongguang court", "polityRole": "founding-regime",
+        "localities": [[118.78, 32.06, 48]],
+        "historicalBasis": "1644年北京失守后，福王在南京即位为弘光帝，南明政权形成。来源底图尚未列出南明稳定疆域，故仅以南京建政核心表示，不预画后续南明各政权范围。",
+        "geometryBasis": "documented-founding-capital-locality-envelope"
+      }
+    ],
+    "researched-293-1683": [
+      {
+        "id": "curated-tungning-tainan-surrender-1683",
+        "polityId": "tungning", "nameZh": "东宁政权（台湾降附核心）", "nameEn": "Kingdom of Tungning surrender core",
+        "polityDisplayNameZh": "东宁政权", "representationLabelZh": "台湾安平降附与政权终结区（示意）",
+        "sourceName": "Kingdom of Tungning court", "polityRole": "surrendering-regime",
+        "localities": [[120.16, 23.00, 48]],
+        "historicalBasis": "1683年施琅攻取澎湖后，郑克塽降清，东宁政权终结。来源底图未给出东宁独立同年多边形，故只标示安平、台南一带的政权交接核心。",
+        "geometryBasis": "documented-surrender-capital-locality-envelope"
+      }
+    ],
+    "researched-291-1673": [
+      {
+        "id": "curated-tungning-tainan-1673",
+        "polityId": "tungning", "nameZh": "东宁政权", "nameEn": "Kingdom of Tungning",
+        "polityDisplayNameZh": "东宁政权", "representationLabelZh": "台湾安平主要控制核心（示意）",
+        "sourceName": "Kingdom of Tungning", "polityRole": "regional-control-regime",
+        "localities": [[120.16, 23.00, 52]],
+        "historicalBasis": "1673年郑氏东宁政权仍据台湾，清廷尚未平台。来源底图无其同年独立图层，故以安平、台南的主要控制核心表示。",
+        "geometryBasis": "documented-capital-locality-envelope"
+      }
+    ],
+    "researched-292-1680": [
+      {
+        "id": "curated-tungning-tainan-1680",
+        "polityId": "tungning", "nameZh": "东宁政权", "nameEn": "Kingdom of Tungning",
+        "polityDisplayNameZh": "东宁政权", "representationLabelZh": "台湾安平主要控制核心（示意）",
+        "sourceName": "Kingdom of Tungning", "polityRole": "regional-control-regime",
+        "localities": [[120.16, 23.00, 52]],
+        "historicalBasis": "1680年东宁政权仍持续控制台湾，至1683年郑克塽降清前不得从同期全局地图中消失。",
+        "geometryBasis": "documented-capital-locality-envelope"
+      }
+    ],
+    "researched-303-1796": [
+      {
+        "id": "curated-white-lotus-uprising-1796",
+        "polityId": "white_lotus_rebels", "nameZh": "白莲教起义军", "nameEn": "White Lotus rebel forces",
+        "polityDisplayNameZh": "白莲教起义军", "representationLabelZh": "川楚陕起事活动核心区（示意）",
+        "sourceName": "White Lotus rebels", "polityRole": "revolt-core",
+        "localities": [[109.50, 32.50, 74], [107.50, 31.00, 72], [111.30, 31.00, 66]],
+        "historicalBasis": "1796年白莲教起义在川、楚、陕交界爆发并延续多年；各部并非单一稳定国家，地图仅表示史料明确的主要起事活动区。",
+        "geometryBasis": "documented-uprising-locality-envelope-union"
+      }
+    ],
+    "researched-306-1851": [
+      {
+        "id": "curated-taiping-jintian-uprising-1851",
+        "polityId": "taiping", "nameZh": "太平天国（金田起义核心）", "nameEn": "Taiping founding core",
+        "polityDisplayNameZh": "太平天国", "representationLabelZh": "金田起义与广西活动核心区（示意）",
+        "sourceName": "Taiping Heavenly Kingdom founding core", "polityRole": "revolt-regime",
+        "localities": [[110.18, 23.37, 58]],
+        "historicalBasis": "1851年洪秀全在广西桂平金田起事，太平天国运动由此开始；尚未占领南京，地图不得把1853年后的天京政权范围倒灌到1851年。",
+        "geometryBasis": "documented-uprising-locality-envelope"
+      }
+    ],
+    "researched-346-1876-xinjiang-recovery": [
+      {
+        "id": "curated-yaqub-beg-kashgar-1876",
+        "polityId": "yaqub_beg_regime", "nameZh": "阿古柏政权（喀什核心）", "nameEn": "Yakub Beg regime core",
+        "polityDisplayNameZh": "阿古柏政权", "representationLabelZh": "喀什—库车主要控制核心（示意）",
+        "sourceName": "Yakub Beg regime", "polityRole": "regional-control-regime",
+        "localities": [[75.99, 39.47, 74], [82.97, 41.72, 66]],
+        "historicalBasis": "1876年左宗棠西征已收复乌鲁木齐等北疆据点，阿古柏势力仍以南疆喀什、库车方向为核心。来源底图缺少该区域政权的同年图层，故只表示可考的主要控制中心，不替代完整新疆疆界。",
+        "geometryBasis": "documented-regional-capital-and-oasis-locality-envelope-union"
+      }
+    ],
+    "researched-314-1900": [
+      {
+        "id": "curated-boxer-beijing-tianjin-1900",
+        "polityId": "boxer_movement", "nameZh": "义和团运动势力", "nameEn": "Boxer movement",
+        "polityDisplayNameZh": "义和团运动势力", "representationLabelZh": "直隶起义与京郊活动核心区（示意）",
+        "sourceName": "Boxer movement", "polityRole": "mass-movement",
+        "localities": [[115.47, 38.87, 46]],
+        "historicalBasis": "1900年义和团在直隶及京郊活动并卷入京津危机；为保持它与天津—北京八国联军行动区可分别定位，图层以保定方向的起事活动核心表示。义和团并非统一疆域国家。",
+        "geometryBasis": "documented-mass-movement-locality-envelope-union"
+      },
+      {
+        "id": "curated-eight-nation-beijing-tianjin-1900",
+        "polityId": "eight_nation_alliance", "nameZh": "八国联军（京津行动）", "nameEn": "Eight-Nation Alliance operation",
+        "polityDisplayNameZh": "八国联军", "representationLabelZh": "天津—北京联军作战与占领行动区（示意）",
+        "sourceName": "Eight-Nation Alliance", "polityRole": "coalition-operation",
+        "localities": [[117.20, 39.12, 52], [116.41, 39.90, 52]],
+        "historicalBasis": "1900年八国联军由天津向北京推进并占领北京；它是多国军事联盟而非主权国家，地图只表示作战和占领行动中心。",
+        "geometryBasis": "documented-coalition-operation-locality-envelope-union"
+      }
+    ],
+    "researched-315-1901": [
+      {
+        "id": "curated-eight-nation-beijing-1901",
+        "polityId": "eight_nation_alliance", "nameZh": "八国联军（北京占领与议约）", "nameEn": "Eight-Nation Alliance Beijing occupation",
+        "polityDisplayNameZh": "八国联军", "representationLabelZh": "北京占领与《辛丑条约》议约核心区（示意）",
+        "sourceName": "Eight-Nation Alliance", "polityRole": "coalition-occupation",
+        "localities": [[116.41, 39.90, 48]],
+        "historicalBasis": "1901年《辛丑条约》在北京议定，八国联军仍是直接缔约和占领一方；图层仅表示北京政治军事核心。",
+        "geometryBasis": "documented-coalition-occupation-locality-envelope"
+      }
+    ],
+    "researched-318-1911": [
+      {
+        "id": "curated-xinhai-wuchang-1911",
+        "polityId": "revolutionary_forces", "nameZh": "辛亥革命军（武昌起义核心）", "nameEn": "Xinhai revolutionary forces",
+        "polityDisplayNameZh": "辛亥革命军", "representationLabelZh": "武昌起义与南京临时政府形成区（示意）",
+        "sourceName": "Xinhai revolutionary forces", "polityRole": "revolutionary-coalition",
+        "localities": [[114.30, 30.58, 52], [118.78, 32.06, 46]],
+        "historicalBasis": "1911年武昌起义爆发，革命各省响应；年末南京临时政府筹建。该层表示革命控制与建政核心，非对全国完整疆域的宣称。",
+        "geometryBasis": "documented-revolutionary-uprising-and-government-locality-envelope-union"
+      }
+    ],
+    "researched-319-1912": [
+      {
+        "id": "curated-roc-nanjing-provisional-1912",
+        "polityId": "republic_of_china", "nameZh": "中华民国（南京临时政府）", "nameEn": "Republic of China provisional government",
+        "polityDisplayNameZh": "中华民国", "representationLabelZh": "南京临时政府建政核心区（示意）",
+        "sourceName": "Republic of China provisional government", "polityRole": "founding-regime",
+        "localities": [[118.78, 32.06, 52]],
+        "historicalBasis": "1912年中华民国临时政府以南京为中心运作；来源底图在清帝退位年未给出中国政权多边形，故以建政核心表示。",
+        "geometryBasis": "documented-founding-capital-locality-envelope"
+      },
+      {
+        "id": "curated-qing-forbidden-city-abdication-1912",
+        "polityId": "qing", "nameZh": "清（紫禁城退位朝廷）", "nameEn": "Qing abdication court",
+        "polityDisplayNameZh": "清", "representationLabelZh": "紫禁城退位与政权终结区（示意）",
+        "sourceName": "Qing abdication court", "polityRole": "abdication-court",
+        "localities": [[116.40, 39.92, 42]],
+        "historicalBasis": "1912年清帝退位诏书在北京发布，清朝终结。旧朝仅以紫禁城朝廷交接核心呈现，不在退位后继续伪作完整疆域。",
+        "geometryBasis": "documented-abdication-capital-locality-envelope"
+      }
+    ]
+  }
+}

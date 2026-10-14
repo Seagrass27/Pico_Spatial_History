@@ -1,0 +1,2210 @@
+[
+  {
+    "id": "warring_qi",
+    "nameZh": "齐国",
+    "nameEn": "Qi (Warring States)",
+    "startYear": -1046,
+    "endYear": -221,
+    "capital": "临淄",
+    "capitalCoords": [
+      118.31,
+      36.83
+    ],
+    "dynastyId": "qin",
+    "color": "#A06B3E",
+    "note": "战国七雄之一，前221年齐王建降秦，秦完成对六国的统一。"
+  },
+  {
+    "id": "warring_yan",
+    "nameZh": "燕国",
+    "nameEn": "Yan (Warring States)",
+    "startYear": -1046,
+    "endYear": -222,
+    "capital": "蓟、后迁辽东",
+    "capitalCoords": [
+      116.41,
+      39.9
+    ],
+    "dynastyId": "qin",
+    "color": "#8B713C",
+    "note": "战国七雄之一，燕王喜退守辽东后于前222年被秦所虏。"
+  },
+  {
+    "id": "warring_chu",
+    "nameZh": "楚国",
+    "nameEn": "Chu (Warring States)",
+    "startYear": -704,
+    "endYear": -223,
+    "capital": "寿春",
+    "capitalCoords": [
+      116.79,
+      32.58
+    ],
+    "dynastyId": "qin",
+    "color": "#4D7F65",
+    "note": "战国七雄之一，前223年楚王负刍被俘，楚亡于秦。"
+  },
+  {
+    "id": "warring_han",
+    "nameZh": "韩国",
+    "nameEn": "Han (Warring States)",
+    "startYear": -403,
+    "endYear": -230,
+    "capital": "新郑",
+    "capitalCoords": [
+      113.73,
+      34.4
+    ],
+    "dynastyId": "qin",
+    "color": "#8B6B46",
+    "note": "战国七雄之一，前230年为秦首先攻灭。"
+  },
+  {
+    "id": "warring_wei",
+    "nameZh": "魏国",
+    "nameEn": "Wei (Warring States)",
+    "startYear": -403,
+    "endYear": -225,
+    "capital": "大梁",
+    "capitalCoords": [
+      114.3,
+      34.8
+    ],
+    "dynastyId": "qin",
+    "color": "#3F6E8C",
+    "note": "战国七雄之一，前225年大梁陷落、魏王假降秦。"
+  },
+  {
+    "id": "warring_zhao",
+    "nameZh": "赵国",
+    "nameEn": "Zhao (Warring States)",
+    "startYear": -403,
+    "endYear": -228,
+    "capital": "邯郸",
+    "capitalCoords": [
+      114.49,
+      36.61
+    ],
+    "dynastyId": "qin",
+    "color": "#885A7A",
+    "note": "战国七雄之一，邯郸失守后本部亡于秦；赵嘉在代地维持残余政权至前222年。"
+  },
+  {
+    "id": "qin",
+    "nameZh": "秦",
+    "nameEn": "Qin Dynasty",
+    "startYear": -246,
+    "endYear": -206,
+    "capital": "咸阳",
+    "capitalCoords": [
+      108.71,
+      34.33
+    ],
+    "dynastyId": "qin",
+    "color": "#2F2B2B",
+    "note": "战国西部强国，前221年完成对六国的统一并建立秦帝国。"
+  },
+  {
+    "id": "dai_zhao",
+    "nameZh": "代国",
+    "nameEn": "Dai (Zhao remnant)",
+    "startYear": -228,
+    "endYear": -222,
+    "capital": "代地（今河北蔚县一带）",
+    "capitalCoords": [
+      114.57,
+      39.84
+    ],
+    "dynastyId": "qin",
+    "color": "#7D6A9A",
+    "note": "赵嘉在赵国本部覆亡后于代地建立的残余政权，前222年为秦所灭。地图仅显示有史料锚点的主要控制区推断。"
+  },
+  {
+    "id": "touman_xiongnu_confederation",
+    "nameZh": "头曼时期匈奴联盟",
+    "nameEn": "Xiongnu under Touman",
+    "startYear": -220,
+    "endYear": -209,
+    "capital": "漠北单于庭",
+    "capitalCoords": [
+      108.0,
+      45.0
+    ],
+    "dynastyId": "qin",
+    "color": "#6B7B8E",
+    "note": "头曼单于统领的草原部落联盟；前215年蒙恬北击后北徙，前209年冒顿杀头曼并重建匈奴单于政权。"
+  },
+  {
+    "id": "liubang_forces",
+    "nameZh": "刘邦军政集团",
+    "nameEn": "Liu Bang Forces",
+    "startYear": -209,
+    "endYear": -206,
+    "capital": "沛县、关中（行军政权）",
+    "dynastyId": "qin",
+    "color": "#C8A96E",
+    "note": "刘邦由沛公至入关阶段的军政集团；前206年受封汉王后由汉王政权承接。"
+  },
+  {
+    "id": "xiongnu",
+    "nameZh": "匈奴",
+    "nameEn": "Xiongnu",
+    "startYear": -209,
+    "endYear": 48,
+    "capital": "漠北单于庭",
+    "dynastyId": "han",
+    "color": "#6B7B8E",
+    "note": "冒顿统一后的匈奴单于政权；与汉初长期对峙。"
+  },
+  {
+    "id": "zhangchu",
+    "nameZh": "张楚政权",
+    "nameEn": "Zhang Chu",
+    "startYear": -209,
+    "endYear": -208,
+    "capital": "陈县",
+    "dynastyId": "qin",
+    "color": "#A24B3F",
+    "note": "陈胜起义建立的短暂反秦政权；没有稳定疆域，地图以秦末背景图呈现。"
+  },
+  {
+    "id": "restored_chu",
+    "nameZh": "楚怀王政权",
+    "nameEn": "Restored Chu",
+    "startYear": -208,
+    "endYear": -206,
+    "capital": "盱眙（楚怀王驻地）",
+    "dynastyId": "qin",
+    "color": "#8A5A63",
+    "note": "秦末复立的楚政权。项羽在巨鹿、鸿门阶段以诸侯联军主帅身份活动，其后才建立西楚。"
+  },
+  {
+    "id": "han_kingdom",
+    "nameZh": "汉王政权",
+    "nameEn": "Kingdom of Han",
+    "startYear": -206,
+    "endYear": -202,
+    "capital": "南郑（前206受封时）",
+    "dynastyId": "chu_han_transition",
+    "color": "#C8A96E",
+    "note": "刘邦受封汉王后形成的政权；其实际控制范围随楚汉战争迅速变化，疆域以事件地图帧为准。"
+  },
+  {
+    "id": "western_chu",
+    "nameZh": "西楚",
+    "nameEn": "Western Chu",
+    "startYear": -206,
+    "endYear": -202,
+    "capital": "彭城",
+    "dynastyId": "chu_han_transition",
+    "color": "#7E5B47",
+    "note": "项羽分封诸侯后建立的霸权政体；疆域与诸侯关系变化较快，疆域以事件地图帧为准。"
+  },
+  {
+    "id": "nanyue",
+    "nameZh": "南越国",
+    "nameEn": "Nanyue",
+    "startYear": -204,
+    "endYear": -111,
+    "capital": "番禺",
+    "capitalCoords": [
+      113.27,
+      23.13
+    ],
+    "dynastyId": "han",
+    "color": "#8D6E63",
+    "note": "秦末赵佗据岭南建立的南越国。前111年为汉武帝所灭，岭南改置郡县。"
+  },
+  {
+    "id": "minyue",
+    "nameZh": "闽越（东越）",
+    "nameEn": "Minyue (Eastern Yue)",
+    "startYear": -202,
+    "endYear": -110,
+    "capital": "冶县一带",
+    "capitalCoords": [
+      119.3,
+      26.08
+    ],
+    "dynastyId": "han",
+    "color": "#6D8C77",
+    "note": "西汉东南沿海的越人政权。前110年东越王馀善败亡，汉廷迁徙其民并改置郡县。"
+  },
+  {
+    "id": "xihan",
+    "nameZh": "西汉",
+    "nameEn": "Western Han",
+    "startYear": -202,
+    "endYear": 9,
+    "capital": "长安",
+    "capitalCoords": [
+      108.95,
+      34.27
+    ],
+    "dynastyId": "han",
+    "color": "#C8A96E"
+  },
+  {
+    "id": "wiman_joseon",
+    "nameZh": "卫氏朝鲜",
+    "nameEn": "Wiman Joseon",
+    "startYear": -195,
+    "endYear": -108,
+    "capital": "王险城",
+    "capitalCoords": [
+      125.75,
+      39.02
+    ],
+    "dynastyId": "han",
+    "color": "#64748B",
+    "note": "由卫满建立的朝鲜半岛北部政权。前108年为汉武帝所灭，汉朝设置乐浪等四郡。"
+  },
+  {
+    "id": "baekje",
+    "nameZh": "百济",
+    "nameEn": "Baekje",
+    "startYear": -18,
+    "endYear": 660,
+    "capital": "泗沘",
+    "capitalCoords": [
+      126.87,
+      36.28
+    ],
+    "dynastyId": "tang",
+    "color": "#917C65",
+    "note": "朝鲜半岛西南部政权。660年唐罗联军攻克泗沘，百济覆亡；唐设熊津都督府，后由新罗逐步控制其故地。"
+  },
+  {
+    "id": "xin",
+    "nameZh": "新莽",
+    "nameEn": "Xin Dynasty",
+    "startYear": 9,
+    "endYear": 23,
+    "capital": "长安",
+    "capitalCoords": [
+      108.95,
+      34.27
+    ],
+    "dynastyId": "xin",
+    "color": "#B99A5B",
+    "note": "王莽于9年建立的政权，23年为更始政权所取代。"
+  },
+  {
+    "id": "green_forest",
+    "nameZh": "绿林军",
+    "nameEn": "Green Forest forces",
+    "startYear": 17,
+    "endYear": 25,
+    "capital": "南阳一带",
+    "dynastyId": "xin",
+    "color": "#6C8A5A",
+    "note": "新莽末年重要反莽武装集团，后拥立刘玄。"
+  },
+  {
+    "id": "red_eyebrows",
+    "nameZh": "赤眉军",
+    "nameEn": "Red Eyebrows forces",
+    "startYear": 18,
+    "endYear": 27,
+    "capital": "关东、长安",
+    "dynastyId": "xin",
+    "color": "#A5664B",
+    "note": "新莽末年重要反莽武装集团；不等同于稳定疆域国家。"
+  },
+  {
+    "id": "gengshi_han",
+    "nameZh": "玄汉",
+    "nameEn": "Gengshi Han",
+    "startYear": 23,
+    "endYear": 25,
+    "capital": "长安",
+    "dynastyId": "xin",
+    "color": "#B8855C",
+    "note": "刘玄建立的更始政权，23年取代新朝，25年覆亡。"
+  },
+  {
+    "id": "wei_xiao_regime",
+    "nameZh": "隗嚣势力",
+    "nameEn": "Wei Xiao forces",
+    "startYear": 23,
+    "endYear": 33,
+    "capital": "天水",
+    "dynastyId": "han",
+    "color": "#8D735B",
+    "note": "东汉统一战争中的陇右割据势力。"
+  },
+  {
+    "id": "chengjia",
+    "nameZh": "成家",
+    "nameEn": "Chengjia",
+    "startYear": 25,
+    "endYear": 36,
+    "capital": "成都",
+    "dynastyId": "han",
+    "color": "#786352",
+    "note": "公孙述据蜀建立的政权，36年为东汉所灭。"
+  },
+  {
+    "id": "donghan",
+    "nameZh": "东汉",
+    "nameEn": "Eastern Han",
+    "startYear": 25,
+    "endYear": 220,
+    "capital": "洛阳",
+    "capitalCoords": [
+      112.45,
+      34.62
+    ],
+    "dynastyId": "han",
+    "color": "#D4B87A"
+  },
+  {
+    "id": "goguryeo",
+    "nameZh": "高句丽",
+    "nameEn": "Goguryeo",
+    "startYear": 37,
+    "endYear": 668,
+    "capital": "平壤城",
+    "capitalCoords": [
+      125.75,
+      39.03
+    ],
+    "dynastyId": "tang",
+    "color": "#5B7C9D",
+    "note": "东北亚古国，645年抵御唐太宗东征，668年为唐与新罗联军所灭。"
+  },
+  {
+    "id": "northern_xiongnu",
+    "nameZh": "北匈奴",
+    "nameEn": "Northern Xiongnu",
+    "startYear": 48,
+    "endYear": 91,
+    "capital": "漠北",
+    "dynastyId": "han",
+    "color": "#6B7B8E",
+    "note": "南北匈奴分裂后仍与东汉对峙的北匈奴集团。"
+  },
+  {
+    "id": "khotan",
+    "nameZh": "于阗国",
+    "nameEn": "Kingdom of Khotan",
+    "startYear": 56,
+    "endYear": 1006,
+    "capital": "于阗",
+    "capitalCoords": [
+      79.93,
+      37.11
+    ],
+    "dynastyId": "tang",
+    "color": "#7B8060",
+    "note": "塔里木盆地南缘绿洲王国；唐末仍存在，1006年为喀喇汗王朝征服。"
+  },
+  {
+    "id": "silla",
+    "nameZh": "新罗",
+    "nameEn": "Silla",
+    "startYear": 57,
+    "endYear": 935,
+    "capital": "金城（庆州）",
+    "capitalCoords": [
+      129.22,
+      35.86
+    ],
+    "dynastyId": "tang",
+    "color": "#7D8B62",
+    "note": "朝鲜半岛东南部政权；7世纪与唐联合灭百济、高句丽，后与唐争夺战后秩序。"
+  },
+  {
+    "id": "qiang_confederation",
+    "nameZh": "羌部联盟",
+    "nameEn": "Qiang groups",
+    "startYear": 107,
+    "endYear": 118,
+    "capital": "河湟、西北",
+    "dynastyId": "han",
+    "color": "#84725B",
+    "note": "东汉中期西北羌部反复起事所涉诸部，非单一稳定国家。"
+  },
+  {
+    "id": "yellow_turban",
+    "nameZh": "黄巾军",
+    "nameEn": "Yellow Turban Movement",
+    "startYear": 184,
+    "endYear": 205,
+    "capital": "冀州起兵地",
+    "dynastyId": "han",
+    "color": "#C99A2E",
+    "note": "张角领导的宗教与农民战争集团；无稳定全国性疆域。"
+  },
+  {
+    "id": "dongzhuo_regime",
+    "nameZh": "董卓势力",
+    "nameEn": "Dong Zhuo forces",
+    "startYear": 189,
+    "endYear": 192,
+    "capital": "洛阳（189—190）／长安（190—192）",
+    "dynastyId": "han",
+    "color": "#7D5E4B",
+    "note": "董卓以凉州军控制朝廷的实际军政势力；不等同于东汉的全部法统疆域。"
+  },
+  {
+    "id": "liubiao_regime",
+    "nameZh": "刘表荆州势力",
+    "nameEn": "Liu Biao's Jingzhou forces",
+    "startYear": 190,
+    "endYear": 208,
+    "capital": "襄阳",
+    "dynastyId": "han",
+    "color": "#7F8664",
+    "note": "刘表入主荆州后形成的地方军政势力；208年刘表卒、刘琮继任并降曹，政权随之瓦解。"
+  },
+  {
+    "id": "yuanshao_regime",
+    "nameZh": "袁绍势力",
+    "nameEn": "Yuan Shao forces",
+    "startYear": 190,
+    "endYear": 202,
+    "capital": "邺城（后期）",
+    "dynastyId": "han",
+    "color": "#936B5B",
+    "note": "东汉末年北方的重要军阀势力；关东诸侯联军与其后袁绍的北方根据地均以独立说明呈现。"
+  },
+  {
+    "id": "yizhou_liu_zhang_regime",
+    "nameZh": "刘璋益州政权",
+    "nameEn": "Liu Zhang's Yizhou regime",
+    "startYear": 194,
+    "endYear": 214,
+    "capital": "成都",
+    "dynastyId": "han",
+    "note": "刘璋据益州的地方军政政权；214年成都降于刘备后终结。"
+  },
+  {
+    "id": "sun_ce_regime",
+    "nameZh": "孙策江东势力",
+    "nameEn": "Sun Ce's Jiangdong forces",
+    "startYear": 195,
+    "endYear": 200,
+    "capital": "吴郡、会稽",
+    "dynastyId": "han",
+    "color": "#4E7A7A",
+    "note": "孙策渡江、经营江东至其遇刺身亡的军政势力；200年由孙权承继。"
+  },
+  {
+    "id": "cao_cao_regime",
+    "nameZh": "曹操势力",
+    "nameEn": "Cao Cao forces",
+    "startYear": 196,
+    "endYear": 220,
+    "capital": "许县（许都）",
+    "dynastyId": "han",
+    "color": "#806E58",
+    "note": "196年迎献帝后形成的北方实际军政势力；220年曹丕建魏后由曹魏承接。"
+  },
+  {
+    "id": "sun_wu_regime",
+    "nameZh": "孙权江东势力",
+    "nameEn": "Sun Quan's Jiangdong forces",
+    "startYear": 200,
+    "endYear": 222,
+    "capital": "建业（后期）",
+    "dynastyId": "han",
+    "color": "#3D7992",
+    "note": "孙权承继孙策旧部后形成的江东军政势力；222年脱离魏臣属、229年称帝建立孙吴。"
+  },
+  {
+    "id": "liubei_regime",
+    "nameZh": "刘备势力",
+    "nameEn": "Liu Bei forces",
+    "startYear": 201,
+    "endYear": 221,
+    "capital": "新野（201—208）／成都（214年后）",
+    "dynastyId": "han",
+    "color": "#B86952",
+    "note": "刘备自201年依附刘表、屯新野起形成独立军政集团；221年称帝建立蜀汉后由蜀汉承接。"
+  },
+  {
+    "id": "caowei",
+    "nameZh": "曹魏",
+    "nameEn": "Cao Wei",
+    "startYear": 220,
+    "endYear": 265,
+    "capital": "洛阳",
+    "capitalCoords": [
+      112.45,
+      34.62
+    ],
+    "dynastyId": "sanguo",
+    "color": "#6E5B4F",
+    "note": "220年曹丕受禅建魏；196—220年的北方实际军政主体另以“曹操势力”记录。"
+  },
+  {
+    "id": "shuhan",
+    "nameZh": "蜀汉",
+    "nameEn": "Shu Han",
+    "startYear": 221,
+    "endYear": 263,
+    "capital": "成都",
+    "capitalCoords": [
+      104.07,
+      30.57
+    ],
+    "dynastyId": "sanguo",
+    "color": "#8C5A3C"
+  },
+  {
+    "id": "dongwu",
+    "nameZh": "东吴",
+    "nameEn": "Eastern Wu",
+    "startYear": 222,
+    "endYear": 280,
+    "capital": "建业（今南京）",
+    "capitalCoords": [
+      118.79,
+      32.06
+    ],
+    "dynastyId": "sanguo",
+    "color": "#4A6E5B",
+    "note": "孙权于229年在建业称帝建国，与曹魏、蜀汉形成三国鼎立；280年东吴为西晋所灭。"
+  },
+  {
+    "id": "jin_principality",
+    "nameZh": "晋国",
+    "nameEn": "Kingdom of Jin",
+    "startYear": 264,
+    "endYear": 265,
+    "capital": "洛阳",
+    "dynastyId": "sanguo",
+    "color": "#756A50",
+    "note": "司马昭于264年进爵晋王所形成的政治实体；265年司马炎受禅建西晋后由西晋承接。"
+  },
+  {
+    "id": "xijin",
+    "nameZh": "西晋",
+    "nameEn": "Western Jin",
+    "startYear": 265,
+    "endYear": 316,
+    "capital": "洛阳",
+    "capitalCoords": [
+      112.45,
+      34.62
+    ],
+    "dynastyId": "jin",
+    "color": "#7A6A52"
+  },
+  {
+    "id": "tuyuhun",
+    "nameZh": "吐谷浑",
+    "nameEn": "Tuyuhun",
+    "startYear": 285,
+    "endYear": 663,
+    "capital": "伏俟城",
+    "capitalCoords": [
+      100.62,
+      36.3
+    ],
+    "dynastyId": "jin",
+    "color": "#607878",
+    "note": "鲜卑慕容部支系在青海高原建立的政权；两晋至唐初长期存在。"
+  },
+  {
+    "id": "cheng_han",
+    "nameZh": "成汉",
+    "nameEn": "Cheng Han",
+    "startYear": 304,
+    "endYear": 347,
+    "capital": "成都",
+    "capitalCoords": [
+      104.06,
+      30.67
+    ],
+    "dynastyId": "jin",
+    "color": "#806A49",
+    "note": "巴氐李氏在蜀地建立的政权；李雄于306年称帝，347年为东晋桓温所灭。"
+  },
+  {
+    "id": "han_zhao",
+    "nameZh": "汉赵",
+    "nameEn": "Han-Zhao",
+    "startYear": 304,
+    "endYear": 329,
+    "capital": "左国城、后迁平阳",
+    "capitalCoords": [
+      110.94,
+      37.74
+    ],
+    "dynastyId": "jin",
+    "color": "#9B5F4A",
+    "note": "刘渊于304年建国号汉，刘曜于319年改国号赵，史称汉赵或前赵，329年亡于后赵。"
+  },
+  {
+    "id": "dongjin",
+    "nameZh": "东晋",
+    "nameEn": "Eastern Jin",
+    "startYear": 317,
+    "endYear": 420,
+    "capital": "建康",
+    "capitalCoords": [
+      118.79,
+      32.06
+    ],
+    "dynastyId": "jin",
+    "color": "#5E6B75",
+    "note": "西晋宗室司马睿于317年在建康建立东晋，延续江南政权；420年刘裕受禅，东晋结束。"
+  },
+  {
+    "id": "former_liang",
+    "nameZh": "前凉",
+    "nameEn": "Former Liang",
+    "startYear": 301,
+    "endYear": 376,
+    "capital": "姑臧",
+    "capitalCoords": [
+      102.64,
+      37.93
+    ],
+    "dynastyId": "jin",
+    "color": "#7E7670",
+    "note": "张轨301年出镇凉州后，张氏在河西走廊形成持续地方军政控制；长期奉晋、东晋正朔，376年为前秦所灭。"
+  },
+  {
+    "id": "later_zhao",
+    "nameZh": "后赵",
+    "nameEn": "Later Zhao",
+    "startYear": 319,
+    "endYear": 351,
+    "capital": "襄国、邺",
+    "capitalCoords": [
+      114.5,
+      37.06
+    ],
+    "dynastyId": "jin",
+    "color": "#8A5C5C",
+    "note": "羯族石勒建立的北方政权；329年灭汉赵，351年内乱后瓦解。"
+  },
+  {
+    "id": "former_yan",
+    "nameZh": "前燕",
+    "nameEn": "Former Yan",
+    "startYear": 337,
+    "endYear": 370,
+    "capital": "龙城、邺",
+    "capitalCoords": [
+      120.45,
+      41.58
+    ],
+    "dynastyId": "jin",
+    "color": "#7A6B87",
+    "note": "鲜卑慕容氏建立的北方政权；370年为前秦所灭。"
+  },
+  {
+    "id": "former_qin",
+    "nameZh": "前秦",
+    "nameEn": "Former Qin",
+    "startYear": 351,
+    "endYear": 394,
+    "capital": "长安",
+    "capitalCoords": [
+      108.94,
+      34.34
+    ],
+    "dynastyId": "jin",
+    "color": "#8B704E",
+    "note": "氐族苻氏建立的北方政权；苻坚时期一度统一北方，淝水战后分裂。"
+  },
+  {
+    "id": "later_qin",
+    "nameZh": "后秦",
+    "nameEn": "Later Qin",
+    "startYear": 384,
+    "endYear": 417,
+    "capital": "长安",
+    "capitalCoords": [
+      108.94,
+      34.34
+    ],
+    "dynastyId": "jin",
+    "color": "#765B4B",
+    "note": "羌族姚氏建立的关中政权；417年刘裕攻克长安后灭亡。"
+  },
+  {
+    "id": "later_yan",
+    "nameZh": "后燕",
+    "nameEn": "Later Yan",
+    "startYear": 384,
+    "endYear": 407,
+    "capital": "中山、龙城",
+    "capitalCoords": [
+      114.47,
+      38.03
+    ],
+    "dynastyId": "jin",
+    "color": "#76688D",
+    "note": "鲜卑慕容垂建立的政权；407年内部分裂后被北燕取代其东北核心。"
+  },
+  {
+    "id": "beiwei",
+    "nameZh": "北魏",
+    "nameEn": "Northern Wei",
+    "startYear": 386,
+    "endYear": 534,
+    "capital": "平城",
+    "capitalCoords": [
+      113.3,
+      40.08
+    ],
+    "dynastyId": "nanbeichao",
+    "color": "#7F8C8D",
+    "note": "都平城（398），493年孝文帝迁都洛阳。"
+  },
+  {
+    "id": "beiliang",
+    "nameZh": "北凉",
+    "nameEn": "Northern Liang",
+    "startYear": 397,
+    "endYear": 439,
+    "capital": "姑臧",
+    "capitalCoords": [
+      102.64,
+      37.93
+    ],
+    "dynastyId": "nanbeichao",
+    "color": "#947C4A",
+    "note": "河西的北凉政权，439年姑臧陷落后终结。"
+  },
+  {
+    "id": "huan_chu",
+    "nameZh": "桓楚",
+    "nameEn": "Huan Chu",
+    "startYear": 403,
+    "endYear": 404,
+    "capital": "建康",
+    "capitalCoords": [
+      118.79,
+      32.06
+    ],
+    "dynastyId": "jin",
+    "color": "#6F566B",
+    "note": "桓玄于403年废晋安帝、自立为帝所建的短期政权；404年为刘裕等推翻，东晋复辟。"
+  },
+  {
+    "id": "huxia",
+    "nameZh": "胡夏",
+    "nameEn": "Hu Xia",
+    "startYear": 407,
+    "endYear": 431,
+    "capital": "统万城",
+    "capitalCoords": [
+      108.74,
+      38.56
+    ],
+    "dynastyId": "nanbeichao",
+    "color": "#8A6D3B",
+    "note": "赫连勃勃建立的夏国，431年为北魏所灭。"
+  },
+  {
+    "id": "liusong",
+    "nameZh": "刘宋",
+    "nameEn": "Liu Song",
+    "startYear": 420,
+    "endYear": 479,
+    "capital": "建康",
+    "capitalCoords": [
+      118.79,
+      32.06
+    ],
+    "dynastyId": "nanbeichao",
+    "color": "#8C4A3C"
+  },
+  {
+    "id": "nanqi",
+    "nameZh": "南齐",
+    "nameEn": "Southern Qi",
+    "startYear": 479,
+    "endYear": 502,
+    "capital": "建康",
+    "capitalCoords": [
+      118.79,
+      32.06
+    ],
+    "dynastyId": "nanbeichao",
+    "color": "#9C6A4C"
+  },
+  {
+    "id": "xiaoyan_regime",
+    "nameZh": "萧衍起兵势力",
+    "nameEn": "Xiao Yan's forces",
+    "startYear": 501,
+    "endYear": 502,
+    "capital": "襄阳",
+    "capitalCoords": [
+      112.15,
+      32.02
+    ],
+    "dynastyId": "nanbeichao",
+    "color": "#8C4A3C",
+    "note": "萧衍讨齐至受禅建梁前的军政力量，不等同于已建立的梁朝。"
+  },
+  {
+    "id": "nanliang",
+    "nameZh": "梁",
+    "nameEn": "Liang (Southern)",
+    "startYear": 502,
+    "endYear": 557,
+    "capital": "建康",
+    "capitalCoords": [
+      118.79,
+      32.06
+    ],
+    "dynastyId": "nanbeichao",
+    "color": "#A87C4E",
+    "note": "后期一度以江陵为都。"
+  },
+  {
+    "id": "six_garrison_rebels",
+    "nameZh": "六镇起义军",
+    "nameEn": "Six Garrisons rebels",
+    "startYear": 523,
+    "endYear": 525,
+    "capital": "沃野、怀朔等镇",
+    "capitalCoords": [
+      112.33,
+      40.72
+    ],
+    "dynastyId": "nanbeichao",
+    "color": "#9B5D3D",
+    "note": "北魏六镇军民起事形成的多支反叛力量，不作为连续稳定国家处理。"
+  },
+  {
+    "id": "erzhu_regime",
+    "nameZh": "尔朱荣势力",
+    "nameEn": "Erzhu clan forces",
+    "startYear": 528,
+    "endYear": 532,
+    "capital": "晋阳",
+    "capitalCoords": [
+      112.55,
+      37.87
+    ],
+    "dynastyId": "nanbeichao",
+    "color": "#735C53",
+    "note": "尔朱荣及尔朱氏控制北魏朝廷的军政集团；与北魏法统及全境不混同。"
+  },
+  {
+    "id": "gaohuan_regime",
+    "nameZh": "高欢势力",
+    "nameEn": "Gao Huan's forces",
+    "startYear": 532,
+    "endYear": 534,
+    "capital": "晋阳、邺城",
+    "capitalCoords": [
+      112.55,
+      37.87
+    ],
+    "dynastyId": "nanbeichao",
+    "color": "#655A6E",
+    "note": "高欢控制晋阳、拥立元修到东魏建立前的军政集团。"
+  },
+  {
+    "id": "guanzhong_yuwen_regime",
+    "nameZh": "关中宇文泰集团",
+    "nameEn": "Yuwen Tai's Guanzhong Regime",
+    "startYear": 534,
+    "endYear": 535,
+    "capital": "长安",
+    "capitalCoords": [
+      108.95,
+      34.27
+    ],
+    "dynastyId": "nanbeichao",
+    "color": "#756A4E",
+    "note": "534年孝武帝西奔关中后，宇文泰控制长安与关中军政；535年元宝炬即帝位后由西魏承接。"
+  },
+  {
+    "id": "dongwei",
+    "nameZh": "东魏",
+    "nameEn": "Eastern Wei",
+    "startYear": 534,
+    "endYear": 550,
+    "capital": "邺城",
+    "capitalCoords": [
+      114.62,
+      36.33
+    ],
+    "dynastyId": "nanbeichao",
+    "color": "#5C6E4A"
+  },
+  {
+    "id": "xiwei",
+    "nameZh": "西魏",
+    "nameEn": "Western Wei",
+    "startYear": 535,
+    "endYear": 557,
+    "capital": "长安",
+    "capitalCoords": [
+      108.95,
+      34.27
+    ],
+    "dynastyId": "nanbeichao",
+    "color": "#8A7A5C"
+  },
+  {
+    "id": "houjing_regime",
+    "nameZh": "侯景势力",
+    "nameEn": "Hou Jing's forces",
+    "startYear": 548,
+    "endYear": 552,
+    "capital": "建康",
+    "capitalCoords": [
+      118.78,
+      32.06
+    ],
+    "dynastyId": "nanbeichao",
+    "color": "#87544A",
+    "note": "侯景之乱中的叛军与建康僭位政权；仅以行动和控制核心表示。"
+  },
+  {
+    "id": "beiqi",
+    "nameZh": "北齐",
+    "nameEn": "Northern Qi",
+    "startYear": 550,
+    "endYear": 577,
+    "capital": "邺城",
+    "capitalCoords": [
+      114.62,
+      36.33
+    ],
+    "dynastyId": "nanbeichao",
+    "color": "#6E7C5A"
+  },
+  {
+    "id": "eastern_turkic",
+    "nameZh": "东突厥汗国",
+    "nameEn": "Eastern Göktürks",
+    "startYear": 552,
+    "endYear": 630,
+    "capital": "漠北牙帐",
+    "capitalCoords": [
+      111.7,
+      47.92
+    ],
+    "dynastyId": "tang",
+    "color": "#6F6E82",
+    "note": "突厥汗国东部政权；630年为唐所击溃，其汗国统治终结。"
+  },
+  {
+    "id": "turkic_khaganate",
+    "nameZh": "突厥汗国",
+    "nameEn": "Turkic Khaganate",
+    "startYear": 552,
+    "endYear": 630,
+    "capital": "漠北牙帐",
+    "capitalCoords": [
+      104.5,
+      47.8
+    ],
+    "dynastyId": "nanbeichao",
+    "color": "#667C91",
+    "note": "北齐、北周时期北方草原的突厥汗国；564年与北齐和亲互市。"
+  },
+  {
+    "id": "western_turkic",
+    "nameZh": "西突厥汗国",
+    "nameEn": "Western Göktürks",
+    "startYear": 552,
+    "endYear": 657,
+    "capital": "碎叶、千泉一带",
+    "capitalCoords": [
+      75.0,
+      42.82
+    ],
+    "dynastyId": "tang",
+    "color": "#6A7787",
+    "note": "突厥汗国西部政权；657年阿史那贺鲁败于唐军后失去汗国统治。"
+  },
+  {
+    "id": "beizhou",
+    "nameZh": "北周",
+    "nameEn": "Northern Zhou",
+    "startYear": 557,
+    "endYear": 581,
+    "capital": "长安",
+    "capitalCoords": [
+      108.95,
+      34.27
+    ],
+    "dynastyId": "nanbeichao",
+    "color": "#9A8A6C"
+  },
+  {
+    "id": "nanchen",
+    "nameZh": "陈",
+    "nameEn": "Chen (Southern)",
+    "startYear": 557,
+    "endYear": 589,
+    "capital": "建康",
+    "capitalCoords": [
+      118.79,
+      32.06
+    ],
+    "dynastyId": "nanbeichao",
+    "color": "#B08C5E"
+  },
+  {
+    "id": "sui",
+    "nameZh": "隋",
+    "nameEn": "Sui Dynasty",
+    "startYear": 581,
+    "endYear": 619,
+    "capital": "大兴",
+    "capitalCoords": [
+      108.95,
+      34.27
+    ],
+    "dynastyId": "sui",
+    "color": "#4F6D7A",
+    "note": "都大兴城（即长安），605年营建东都洛阳。"
+  },
+  {
+    "id": "li_yuan_rebel",
+    "nameZh": "李渊起兵集团",
+    "nameEn": "Li Yuan rebel coalition",
+    "startYear": 617,
+    "endYear": 618,
+    "capital": "太原",
+    "capitalCoords": [
+      112.55,
+      37.87
+    ],
+    "dynastyId": "tang",
+    "color": "#876A53",
+    "note": "李渊于617年太原起兵时的军政集团；618年建立唐朝后由唐政权接续。"
+  },
+  {
+    "id": "tang",
+    "nameZh": "唐",
+    "nameEn": "Tang Dynasty",
+    "startYear": 618,
+    "endYear": 907,
+    "capital": "长安",
+    "capitalCoords": [
+      108.95,
+      34.27
+    ],
+    "dynastyId": "tang",
+    "color": "#B05B3B"
+  },
+  {
+    "id": "tibetan_empire",
+    "nameZh": "吐蕃帝国",
+    "nameEn": "Tibetan Empire",
+    "startYear": 618,
+    "endYear": 842,
+    "capital": "逻些",
+    "capitalCoords": [
+      91.13,
+      29.65
+    ],
+    "dynastyId": "tang",
+    "color": "#735F87",
+    "note": "吐蕃赞普政权；7至9世纪控制青藏高原并与唐长期战争、和亲和会盟，842年后中央政权解体。"
+  },
+  {
+    "id": "wuzhou",
+    "nameZh": "武周",
+    "nameEn": "Wu Zhou",
+    "startYear": 690,
+    "endYear": 705,
+    "capital": "洛阳",
+    "capitalCoords": [
+      112.45,
+      34.62
+    ],
+    "dynastyId": "wuzhou",
+    "color": "#C77B4B",
+    "note": "武则天于690年改唐为周建立的政权，705年唐朝复辟。"
+  },
+  {
+    "id": "balhae",
+    "nameZh": "渤海国",
+    "nameEn": "Balhae",
+    "startYear": 698,
+    "endYear": 926,
+    "capital": "上京龙泉府",
+    "capitalCoords": [
+      129.0,
+      44.1
+    ],
+    "dynastyId": "liao",
+    "color": "#4E7D92",
+    "note": "东北亚并行政权；926年为辽所灭。"
+  },
+  {
+    "id": "nanzhao",
+    "nameZh": "南诏",
+    "nameEn": "Nanzhao",
+    "startYear": 738,
+    "endYear": 902,
+    "capital": "太和城",
+    "capitalCoords": [
+      100.18,
+      25.66
+    ],
+    "dynastyId": "tang",
+    "color": "#6C7B5A",
+    "note": "云南洱海地区政权；与唐、吐蕃之间多次结盟和冲突，902年为郑买嗣所取代。"
+  },
+  {
+    "id": "uyghur_khaganate",
+    "nameZh": "回鹘汗国",
+    "nameEn": "Uyghur Khaganate",
+    "startYear": 744,
+    "endYear": 840,
+    "capital": "斡耳朵八里",
+    "capitalCoords": [
+      102.79,
+      47.22
+    ],
+    "dynastyId": "tang",
+    "color": "#71845E",
+    "note": "漠北回鹘政权；安史之乱期间曾援唐，840年为黠戛斯所破。"
+  },
+  {
+    "id": "abbasid_caliphate",
+    "nameZh": "阿拔斯哈里发国",
+    "nameEn": "Abbasid Caliphate",
+    "startYear": 750,
+    "endYear": 1258,
+    "capital": "库法、后迁巴格达",
+    "capitalCoords": [
+      44.4,
+      32.04
+    ],
+    "dynastyId": "tang",
+    "color": "#827046",
+    "note": "750年建立的伊斯兰帝国；751年其军队在怛罗斯与唐军交战。"
+  },
+  {
+    "id": "anshi_yan",
+    "nameZh": "安史燕政权",
+    "nameEn": "Yan regime of the An-Shi rebellion",
+    "startYear": 756,
+    "endYear": 763,
+    "capital": "洛阳、范阳等",
+    "capitalCoords": [
+      112.45,
+      34.62
+    ],
+    "dynastyId": "tang",
+    "color": "#875C58",
+    "note": "安禄山756年称帝建燕，后由史思明、史朝义延续；763年覆亡。其战争阶段的控制范围变化很快，不能伪造为单一稳定国界。"
+  },
+  {
+    "id": "tibetan_regional_polities",
+    "nameZh": "吐蕃诸部",
+    "nameEn": "Tibetan regional polities",
+    "startYear": 842,
+    "endYear": 907,
+    "capital": "无统一首都",
+    "capitalCoords": [
+      91.13,
+      29.65
+    ],
+    "dynastyId": "tang",
+    "color": "#806C88",
+    "note": "吐蕃帝国崩解后高原各部与地方政权的概称；不是单一、统一的继承国家。"
+  },
+  {
+    "id": "qocho",
+    "nameZh": "高昌回鹘",
+    "nameEn": "Qocho Kingdom",
+    "startYear": 866,
+    "endYear": 1209,
+    "capital": "高昌",
+    "capitalCoords": [
+      89.53,
+      42.86
+    ],
+    "dynastyId": "tang",
+    "color": "#847855",
+    "note": "回鹘汗国崩解后在吐鲁番盆地形成的政权；1209年归附蒙古。"
+  },
+  {
+    "id": "ganzhou_uighur",
+    "nameZh": "甘州回鹘",
+    "nameEn": "Ganzhou Kingdom",
+    "startYear": 894,
+    "endYear": 1030,
+    "capital": "甘州",
+    "capitalCoords": [
+      100.45,
+      38.93
+    ],
+    "dynastyId": "tang",
+    "color": "#86765C",
+    "note": "河西走廊的回鹘政权；10世纪初形成，1030年为西夏所灭。"
+  },
+  {
+    "id": "dachanghe",
+    "nameZh": "大长和",
+    "nameEn": "Dachanghe",
+    "startYear": 902,
+    "endYear": 928,
+    "capital": "羊苴咩城",
+    "capitalCoords": [
+      100.22,
+      25.59
+    ],
+    "dynastyId": "tang",
+    "color": "#66805E",
+    "note": "郑买嗣灭南诏后建立的云南政权；928年为杨干贞所取代。"
+  },
+  {
+    "id": "yang_wu",
+    "nameZh": "吴（杨吴）",
+    "nameEn": "Yang Wu",
+    "startYear": 902,
+    "endYear": 937,
+    "capital": "广陵",
+    "capitalCoords": [
+      119.41,
+      32.39
+    ],
+    "dynastyId": "tang",
+    "color": "#5E7388",
+    "note": "杨行密集团在淮南建立的政权；907年后为十国中的吴，937年为南唐取代。"
+  },
+  {
+    "id": "former_shu",
+    "nameZh": "前蜀",
+    "nameEn": "Former Shu",
+    "startYear": 907,
+    "endYear": 925,
+    "capital": "成都",
+    "capitalCoords": [
+      104.07,
+      30.67
+    ],
+    "dynastyId": "wudai",
+    "color": "#9A714C",
+    "note": "五代十国时期割据于四川的政权；925年亡于后唐。"
+  },
+  {
+    "id": "hedong_jin_regime",
+    "nameZh": "河东晋势力",
+    "nameEn": "Hedong Jin regime",
+    "startYear": 907,
+    "endYear": 923,
+    "capital": "太原",
+    "capitalCoords": [
+      112.55,
+      37.87
+    ],
+    "dynastyId": "wudai",
+    "color": "#6A7895",
+    "note": "李克用、李存勖据河东形成的军事政治势力；923年李存勖建立后唐后终止该阶段名称。"
+  },
+  {
+    "id": "houliang",
+    "nameZh": "后梁",
+    "nameEn": "Later Liang",
+    "startYear": 907,
+    "endYear": 923,
+    "capital": "开封",
+    "capitalCoords": [
+      114.31,
+      34.8
+    ],
+    "dynastyId": "wudai",
+    "color": "#8B6F47"
+  },
+  {
+    "id": "jin_five_dynasties",
+    "nameZh": "晋",
+    "nameEn": "Jin of the Five Dynasties",
+    "startYear": 907,
+    "endYear": 923,
+    "capital": "太原",
+    "capitalCoords": [
+      112.55,
+      37.87
+    ],
+    "dynastyId": "tang",
+    "color": "#776A87",
+    "note": "李克用、李存勖父子据河东形成的政权；923年建后唐。"
+  },
+  {
+    "id": "khitan_pre_liao",
+    "nameZh": "契丹政权",
+    "nameEn": "Khitan polity",
+    "startYear": 907,
+    "endYear": 915,
+    "capital": "契丹牙帐",
+    "capitalCoords": [
+      120.95,
+      43.7
+    ],
+    "dynastyId": "liao",
+    "color": "#6E8B74",
+    "note": "耶律阿保机于916年建辽前的契丹政权阶段；与916年后的辽朝国号分列。"
+  },
+  {
+    "id": "khitan_regime",
+    "nameZh": "契丹",
+    "nameEn": "Khitan",
+    "startYear": 907,
+    "endYear": 916,
+    "capital": "临潢一带",
+    "capitalCoords": [
+      118.9,
+      43.6
+    ],
+    "dynastyId": "tang",
+    "color": "#727286",
+    "note": "耶律阿保机统一契丹诸部后的政权阶段；916年正式建国号契丹，后称辽。"
+  },
+  {
+    "id": "ma_chu",
+    "nameZh": "楚（马楚）",
+    "nameEn": "Ma Chu",
+    "startYear": 907,
+    "endYear": 951,
+    "capital": "长沙",
+    "capitalCoords": [
+      112.94,
+      28.23
+    ],
+    "dynastyId": "tang",
+    "color": "#72805B",
+    "note": "马殷据湖南建立的十国政权；951年内乱后为南唐所并。"
+  },
+  {
+    "id": "qi_li_maozhen",
+    "nameZh": "岐国",
+    "nameEn": "Qi of Li Maozhen",
+    "startYear": 907,
+    "endYear": 924,
+    "capital": "凤翔",
+    "capitalCoords": [
+      107.39,
+      34.52
+    ],
+    "dynastyId": "tang",
+    "color": "#866A5B",
+    "note": "李茂贞据凤翔建立的十国政权；924年降后唐。"
+  },
+  {
+    "id": "wuyue",
+    "nameZh": "吴越",
+    "nameEn": "Wuyue",
+    "startYear": 907,
+    "endYear": 978,
+    "capital": "杭州",
+    "capitalCoords": [
+      120.16,
+      30.25
+    ],
+    "dynastyId": "tang",
+    "color": "#607D87",
+    "note": "钱镠据两浙建立的十国政权；978年归宋。"
+  },
+  {
+    "id": "liao",
+    "nameZh": "辽",
+    "nameEn": "Liao Dynasty",
+    "startYear": 916,
+    "endYear": 1125,
+    "capital": "上京临潢府",
+    "capitalCoords": [
+      119.36,
+      43.96
+    ],
+    "dynastyId": "liao",
+    "color": "#7A5C8D",
+    "note": "并行政权；后增设中京大定府、南京析津府等五京。"
+  },
+  {
+    "id": "houtang",
+    "nameZh": "后唐",
+    "nameEn": "Later Tang",
+    "startYear": 923,
+    "endYear": 936,
+    "capital": "洛阳",
+    "capitalCoords": [
+      112.45,
+      34.62
+    ],
+    "dynastyId": "wudai",
+    "color": "#9B7F57"
+  },
+  {
+    "id": "houjin",
+    "nameZh": "后晋",
+    "nameEn": "Later Jin",
+    "startYear": 936,
+    "endYear": 947,
+    "capital": "开封",
+    "capitalCoords": [
+      114.31,
+      34.8
+    ],
+    "dynastyId": "wudai",
+    "color": "#A88F5E"
+  },
+  {
+    "id": "nantang",
+    "nameZh": "南唐",
+    "nameEn": "Southern Tang",
+    "startYear": 937,
+    "endYear": 975,
+    "capital": "金陵",
+    "capitalCoords": [
+      118.78,
+      32.06
+    ],
+    "dynastyId": "wudai",
+    "color": "#8C6C4A",
+    "note": "江南十国之一，975年降宋。"
+  },
+  {
+    "id": "houhan",
+    "nameZh": "后汉",
+    "nameEn": "Later Han",
+    "startYear": 947,
+    "endYear": 950,
+    "capital": "开封",
+    "capitalCoords": [
+      114.31,
+      34.8
+    ],
+    "dynastyId": "wudai",
+    "color": "#B89A64"
+  },
+  {
+    "id": "beihan",
+    "nameZh": "北汉",
+    "nameEn": "Northern Han",
+    "startYear": 951,
+    "endYear": 979,
+    "capital": "太原",
+    "capitalCoords": [
+      112.55,
+      37.87
+    ],
+    "dynastyId": "wudai",
+    "color": "#7A6570",
+    "note": "十国中最后为北宋所灭的政权，979年太原降宋。"
+  },
+  {
+    "id": "houzhou",
+    "nameZh": "后周",
+    "nameEn": "Later Zhou",
+    "startYear": 951,
+    "endYear": 960,
+    "capital": "开封",
+    "capitalCoords": [
+      114.31,
+      34.8
+    ],
+    "dynastyId": "wudai",
+    "color": "#D8B978"
+  },
+  {
+    "id": "beisong",
+    "nameZh": "北宋",
+    "nameEn": "Northern Song",
+    "startYear": 960,
+    "endYear": 1127,
+    "capital": "开封",
+    "capitalCoords": [
+      114.31,
+      34.8
+    ],
+    "dynastyId": "song",
+    "color": "#6A8F6B"
+  },
+  {
+    "id": "tangut_li_regime",
+    "nameZh": "李元昊政权",
+    "nameEn": "Li Yuanhao Tangut regime",
+    "startYear": 1032,
+    "endYear": 1037,
+    "capital": "兴庆府",
+    "capitalCoords": [
+      106.28,
+      38.47
+    ],
+    "dynastyId": "xixia",
+    "color": "#9B6B47",
+    "note": "李元昊继位后至1038年称帝、国称大夏前的党项政权阶段。"
+  },
+  {
+    "id": "xixia",
+    "nameZh": "西夏",
+    "nameEn": "Western Xia",
+    "startYear": 1038,
+    "endYear": 1227,
+    "capital": "兴庆府",
+    "capitalCoords": [
+      106.27,
+      38.47
+    ],
+    "dynastyId": "xixia",
+    "color": "#B0794B",
+    "note": "并行政权。"
+  },
+  {
+    "id": "tibetan_regimes",
+    "nameZh": "吐蕃诸部",
+    "nameEn": "Tibetan regimes",
+    "startYear": 1060,
+    "endYear": 1099,
+    "capital": "青唐地区",
+    "capitalCoords": [
+      101.78,
+      36.62
+    ],
+    "dynastyId": "xixia",
+    "color": "#6A7A84",
+    "note": "河湟、青唐地区的吐蕃诸部并非单一君主制国家；1060—1099年与西夏、北宋在河湟互动时以区域政治主体呈现。"
+  },
+  {
+    "id": "khwarezmid_empire",
+    "nameZh": "花剌子模帝国",
+    "nameEn": "Khwarezmid Empire",
+    "startYear": 1077,
+    "endYear": 1231,
+    "capital": "玉龙杰赤",
+    "capitalCoords": [
+      59.61,
+      41.55
+    ],
+    "dynastyId": "yuan",
+    "color": "#7B6A4D",
+    "note": "中亚伊斯兰政权；1219年蒙古西征时为穆罕默德二世统治，1231年亡于蒙古征服。"
+  },
+  {
+    "id": "wanyan_jurchen_regime",
+    "nameZh": "完颜部女真政权",
+    "nameEn": "Wanyan Jurchen regime",
+    "startYear": 1114,
+    "endYear": 1114,
+    "capital": "会宁府旧址一带",
+    "capitalCoords": [
+      126.62,
+      45.74
+    ],
+    "dynastyId": "jindyn",
+    "color": "#8A5C3B",
+    "note": "1114年完颜阿骨打以都勃极烈身份反辽、取宁江州的初创女真政治集团；1115年称帝建金后由金朝承继。"
+  },
+  {
+    "id": "jindyn",
+    "nameZh": "金",
+    "nameEn": "Jin Dynasty (Jurchen)",
+    "startYear": 1115,
+    "endYear": 1234,
+    "capital": "中都",
+    "capitalCoords": [
+      116.4,
+      39.9
+    ],
+    "dynastyId": "jindyn",
+    "color": "#9A7B4B",
+    "note": "并行政权；1153年迁中都（今北京），后迁南京开封府。id 用 jindyn 以避免与晋朝混淆。"
+  },
+  {
+    "id": "songjiang_rebels",
+    "nameZh": "宋江起义军",
+    "nameEn": "Song Jiang rebel force",
+    "startYear": 1119,
+    "endYear": 1121,
+    "capital": "梁山泊",
+    "capitalCoords": [
+      115.96,
+      35.76
+    ],
+    "dynastyId": "song",
+    "color": "#915B42",
+    "note": "北宋末年以梁山泊一带为活动核心的起事力量；不作为连续稳定国家。"
+  },
+  {
+    "id": "fangla_rebels",
+    "nameZh": "方腊起义军",
+    "nameEn": "Fang La rebel force",
+    "startYear": 1120,
+    "endYear": 1121,
+    "capital": "睦州",
+    "capitalCoords": [
+      119.05,
+      29.61
+    ],
+    "dynastyId": "song",
+    "color": "#9B5A3E",
+    "note": "1120年起于两浙的短期农民起义力量；不作为连续稳定国家。"
+  },
+  {
+    "id": "nansong",
+    "nameZh": "南宋",
+    "nameEn": "Southern Song",
+    "startYear": 1127,
+    "endYear": 1279,
+    "capital": "临安",
+    "capitalCoords": [
+      120.15,
+      30.27
+    ],
+    "dynastyId": "song",
+    "color": "#5A8F7B"
+  },
+  {
+    "id": "miao_liu_rebels",
+    "nameZh": "苗刘兵变势力",
+    "nameEn": "Miao-Liu mutineers",
+    "startYear": 1129,
+    "endYear": 1129,
+    "capital": "杭州",
+    "capitalCoords": [
+      120.16,
+      30.25
+    ],
+    "dynastyId": "song",
+    "color": "#8B5E54",
+    "note": "1129年杭州行在的短期兵变集团；不与南宋法统和疆域混同。"
+  },
+  {
+    "id": "kamakura_shogunate",
+    "nameZh": "镰仓幕府",
+    "nameEn": "Kamakura Shogunate",
+    "startYear": 1185,
+    "endYear": 1333,
+    "capital": "镰仓",
+    "capitalCoords": [
+      139.55,
+      35.32
+    ],
+    "dynastyId": "yuan",
+    "color": "#856553",
+    "note": "日本武家政权；两次抵御元军来袭，1281年弘安之役后元军撤退。"
+  },
+  {
+    "id": "mongol_empire",
+    "nameZh": "蒙古帝国",
+    "nameEn": "Mongol Empire",
+    "startYear": 1206,
+    "endYear": 1271,
+    "capital": "漠北汗廷",
+    "capitalCoords": [
+      104.5,
+      47.8
+    ],
+    "dynastyId": "yuan",
+    "color": "#5C7A8D",
+    "note": "1206年成吉思汗建国至1271年国号改为大元前的蒙古帝国。"
+  },
+  {
+    "id": "yuan",
+    "nameZh": "元",
+    "nameEn": "Yuan Dynasty",
+    "startYear": 1271,
+    "endYear": 1368,
+    "capital": "大都",
+    "capitalCoords": [
+      116.4,
+      39.9
+    ],
+    "dynastyId": "yuan",
+    "color": "#5C7A8D",
+    "note": "国号大元始于1271年；1206—1271年的蒙古帝国另列，避免名称与政权阶段混同。"
+  },
+  {
+    "id": "ming",
+    "nameZh": "明",
+    "nameEn": "Ming Dynasty",
+    "startYear": 1368,
+    "endYear": 1644,
+    "capital": "北京",
+    "capitalCoords": [
+      116.4,
+      39.9
+    ],
+    "dynastyId": "ming",
+    "color": "#A33E3E",
+    "note": "初都应天府（南京），1421年迁都北京。"
+  },
+  {
+    "id": "northern_yuan",
+    "nameZh": "北元",
+    "nameEn": "Northern Yuan",
+    "startYear": 1368,
+    "endYear": 1635,
+    "capital": "上都、应昌等北方行在",
+    "capitalCoords": [
+      116.18,
+      42.24
+    ],
+    "dynastyId": "yuan",
+    "color": "#627582",
+    "note": "1368年元顺帝北撤后在蒙古高原延续的蒙古政权；其在中原的元朝统治至此结束。"
+  },
+  {
+    "id": "joseon",
+    "nameZh": "朝鲜王朝",
+    "nameEn": "Joseon",
+    "startYear": 1392,
+    "endYear": 1897,
+    "capital": "汉城",
+    "capitalCoords": [
+      126.98,
+      37.57
+    ],
+    "dynastyId": "ming",
+    "color": "#4E7390",
+    "note": "朝鲜半岛王朝。1592年壬辰战争中与明军共同抵抗丰臣政权的入侵。"
+  },
+  {
+    "id": "four_oirats",
+    "nameZh": "四卫拉特",
+    "nameEn": "Four Oirats",
+    "startYear": 1402,
+    "endYear": 1467,
+    "capital": "不设固定首都",
+    "capitalCoords": [
+      101.0,
+      46.0
+    ],
+    "dynastyId": "ming",
+    "color": "#6C7A8B",
+    "note": "15世纪蒙古高原西部的卫拉特诸部联盟。1449年也先率军俘获明英宗；地图使用同时期来源所载联盟范围，而非把它误作北元。"
+  },
+  {
+    "id": "mongol_khanate",
+    "nameZh": "蒙古汗国",
+    "nameEn": "Mongol Khanate",
+    "startYear": 1468,
+    "endYear": 1635,
+    "capital": "蒙古高原行帐",
+    "capitalCoords": [
+      112.0,
+      46.5
+    ],
+    "dynastyId": "ming",
+    "color": "#7C735A",
+    "note": "北元之后蒙古高原的汗权与诸部政治共同体。1571年俺答封贡的直接行动者为土默特部领袖俺答汗，地图以其所属蒙古政治共同体的来源范围表示，不把该范围误称为土默特单独国界。"
+  },
+  {
+    "id": "tsardom_of_russia",
+    "nameZh": "俄罗斯沙皇国",
+    "nameEn": "Tsardom of Russia",
+    "startYear": 1547,
+    "endYear": 1721,
+    "capital": "莫斯科",
+    "capitalCoords": [
+      37.62,
+      55.75
+    ],
+    "dynastyId": "qing",
+    "color": "#6C7890",
+    "note": "雅克萨战争与《尼布楚条约》时期的俄罗斯国家形态；1721年后由俄罗斯帝国接续。"
+  },
+  {
+    "id": "khoshut_oiraat",
+    "nameZh": "和硕特部（卫拉特）",
+    "nameEn": "Khoshut Oirat group",
+    "startYear": 1580,
+    "endYear": 1642,
+    "capital": "游牧行帐",
+    "capitalCoords": [
+      92.0,
+      39.0
+    ],
+    "dynastyId": "ming",
+    "color": "#77715A",
+    "note": "卫拉特和硕特部的早期阶段。1642年固始汗在青海取得政权后才形成通常所称和硕特汗国；此前地图不得提前使用“汗国”国号。"
+  },
+  {
+    "id": "jianzhou_jurchen",
+    "nameZh": "建州女真",
+    "nameEn": "Jianzhou Jurchen",
+    "startYear": 1583,
+    "endYear": 1616,
+    "capital": "赫图阿拉",
+    "capitalCoords": [
+      124.34,
+      41.97
+    ],
+    "dynastyId": "ming",
+    "color": "#846447",
+    "note": "努尔哈赤起兵并统一女真诸部的早期军政阶段；1616年建后金后结束。"
+  },
+  {
+    "id": "warring_states_japan",
+    "nameZh": "丰臣政权时期的日本",
+    "nameEn": "Japan under the Toyotomi regime",
+    "startYear": 1585,
+    "endYear": 1598,
+    "capital": "大阪城",
+    "capitalCoords": [
+      135.52,
+      34.69
+    ],
+    "dynastyId": "ming",
+    "color": "#96695E",
+    "note": "丰臣秀吉掌权时期的日本政治军事体制。地图沿用来源的“日本战国时代”同年范围，事件人物与叙述明确为丰臣政权发动朝鲜战争。"
+  },
+  {
+    "id": "later_jin",
+    "nameZh": "后金",
+    "nameEn": "Later Jin",
+    "startYear": 1616,
+    "endYear": 1636,
+    "capital": "赫图阿拉、沈阳",
+    "capitalCoords": [
+      123.43,
+      41.8
+    ],
+    "dynastyId": "ming",
+    "color": "#6A5B46",
+    "note": "1616年建国，1636年改国号大清；不与清朝国号阶段混写。"
+  },
+  {
+    "id": "dzungar",
+    "nameZh": "准噶尔汗国",
+    "nameEn": "Dzungar Khanate",
+    "startYear": 1635,
+    "endYear": 1759,
+    "capital": "伊犁",
+    "capitalCoords": [
+      81.32,
+      43.92
+    ],
+    "dynastyId": "qing",
+    "color": "#6A7890",
+    "note": "天山以北的准噶尔汗国，1755--1759年为清所平定。"
+  },
+  {
+    "id": "dashun",
+    "nameZh": "大顺",
+    "nameEn": "Great Shun",
+    "startYear": 1636,
+    "endYear": 1645,
+    "capital": "西安、北京",
+    "capitalCoords": [
+      108.95,
+      34.27
+    ],
+    "dynastyId": "ming",
+    "color": "#8E4F3F",
+    "note": "李自成建立的大顺政权，1644年入北京后迅速败于清军与明旧部。"
+  },
+  {
+    "id": "qing",
+    "nameZh": "清",
+    "nameEn": "Qing Dynasty",
+    "startYear": 1636,
+    "endYear": 1912,
+    "capital": "北京",
+    "capitalCoords": [
+      116.4,
+      39.9
+    ],
+    "dynastyId": "qing",
+    "color": "#3E5C76",
+    "note": "1636年皇太极改国号大清；1616--1636年的后金另列。"
+  },
+  {
+    "id": "nanming",
+    "nameZh": "南明",
+    "nameEn": "Southern Ming",
+    "startYear": 1644,
+    "endYear": 1662,
+    "capital": "南京",
+    "capitalCoords": [
+      118.79,
+      32.06
+    ],
+    "dynastyId": "ming",
+    "color": "#C25E5E",
+    "note": "明朝覆亡后南方延续的多个抗清政权的统称，主要存续于1644年至1662年。"
+  },
+  {
+    "id": "tungning",
+    "nameZh": "东宁政权",
+    "nameEn": "Kingdom of Tungning",
+    "startYear": 1661,
+    "endYear": 1683,
+    "capital": "承天府（台南）",
+    "capitalCoords": [
+      120.16,
+      23.0
+    ],
+    "dynastyId": "qing",
+    "color": "#657B6F",
+    "note": "郑氏在台湾建立的东宁政权，1683年郑克塽降清。"
+  },
+  {
+    "id": "san_fan",
+    "nameZh": "三藩势力",
+    "nameEn": "Three Feudatories",
+    "startYear": 1673,
+    "endYear": 1681,
+    "capital": "昆明等",
+    "capitalCoords": [
+      102.83,
+      24.88
+    ],
+    "dynastyId": "qing",
+    "color": "#815A4A",
+    "note": "吴三桂等藩镇叛清的联合势力；地图只表示其阶段性控制区。"
+  },
+  {
+    "id": "british_empire",
+    "nameZh": "大英帝国",
+    "nameEn": "British Empire",
+    "startYear": 1707,
+    "endYear": 1997,
+    "capital": "伦敦",
+    "capitalCoords": [
+      -0.13,
+      51.51
+    ],
+    "dynastyId": "qing",
+    "color": "#4A6D8C",
+    "note": "鸦片战争、第二次鸦片战争及晚清外交中的英国国家主体。"
+  },
+  {
+    "id": "russian_empire",
+    "nameZh": "俄罗斯帝国",
+    "nameEn": "Russian Empire",
+    "startYear": 1721,
+    "endYear": 1917,
+    "capital": "圣彼得堡",
+    "capitalCoords": [
+      30.34,
+      59.93
+    ],
+    "dynastyId": "qing",
+    "color": "#6A7890",
+    "note": "尼布楚条约、晚清租借危机及八国联军时期的俄国国家主体。"
+  },
+  {
+    "id": "white_lotus_rebels",
+    "nameZh": "白莲教起义军",
+    "nameEn": "White Lotus rebel forces",
+    "startYear": 1796,
+    "endYear": 1804,
+    "capital": "川楚陕活动区",
+    "capitalCoords": [
+      109.5,
+      32.5
+    ],
+    "dynastyId": "qing",
+    "color": "#975B43",
+    "note": "川楚陕地区多支白莲教起义力量，非单一稳定国家。"
+  },
+  {
+    "id": "taiping",
+    "nameZh": "太平天国",
+    "nameEn": "Taiping Heavenly Kingdom",
+    "startYear": 1851,
+    "endYear": 1864,
+    "capital": "天京",
+    "capitalCoords": [
+      118.78,
+      32.06
+    ],
+    "dynastyId": "qing",
+    "color": "#9A4D42",
+    "note": "1851年金田起义，1853年定都天京，1864年覆亡。"
+  },
+  {
+    "id": "french_second_empire",
+    "nameZh": "法兰西第二帝国",
+    "nameEn": "Second French Empire",
+    "startYear": 1852,
+    "endYear": 1870,
+    "capital": "巴黎",
+    "capitalCoords": [
+      2.35,
+      48.86
+    ],
+    "dynastyId": "qing",
+    "color": "#6D779A",
+    "note": "第二次鸦片战争中与英国联合出兵的法国政权。"
+  },
+  {
+    "id": "yaqub_beg_regime",
+    "nameZh": "阿古柏政权",
+    "nameEn": "Yakub Beg regime",
+    "startYear": 1865,
+    "endYear": 1878,
+    "capital": "喀什",
+    "capitalCoords": [
+      75.99,
+      39.47
+    ],
+    "dynastyId": "qing",
+    "color": "#806C4B",
+    "note": "阿古柏在南疆建立的区域政权；1876--1878年清军西征收复新疆时终结。"
+  },
+  {
+    "id": "japanese_empire",
+    "nameZh": "日本帝国",
+    "nameEn": "Empire of Japan",
+    "startYear": 1868,
+    "endYear": 1947,
+    "capital": "东京",
+    "capitalCoords": [
+      139.69,
+      35.69
+    ],
+    "dynastyId": "qing",
+    "color": "#80644F",
+    "note": "甲午战争与八国联军时期的日本国家主体。"
+  },
+  {
+    "id": "french_third_republic",
+    "nameZh": "法兰西第三共和国",
+    "nameEn": "French Third Republic",
+    "startYear": 1870,
+    "endYear": 1940,
+    "capital": "巴黎",
+    "capitalCoords": [
+      2.35,
+      48.86
+    ],
+    "dynastyId": "qing",
+    "color": "#5D7192",
+    "note": "中法战争、1890年代租借危机及八国联军时期的法国国家主体。"
+  },
+  {
+    "id": "german_empire",
+    "nameZh": "德意志帝国",
+    "nameEn": "German Empire",
+    "startYear": 1871,
+    "endYear": 1918,
+    "capital": "柏林",
+    "capitalCoords": [
+      13.4,
+      52.52
+    ],
+    "dynastyId": "qing",
+    "color": "#596B78",
+    "note": "1897年强占胶州湾、租借危机和八国联军时期的德国国家主体。"
+  },
+  {
+    "id": "boxer_movement",
+    "nameZh": "义和团运动势力",
+    "nameEn": "Boxer movement",
+    "startYear": 1899,
+    "endYear": 1901,
+    "capital": "直隶活动区",
+    "capitalCoords": [
+      115.47,
+      38.87
+    ],
+    "dynastyId": "qing",
+    "color": "#9A5B43",
+    "note": "分散的民间运动，不能表述为统一稳定国家。"
+  },
+  {
+    "id": "eight_nation_alliance",
+    "nameZh": "八国联军",
+    "nameEn": "Eight-Nation Alliance",
+    "startYear": 1900,
+    "endYear": 1901,
+    "capital": "天津—北京行动区",
+    "capitalCoords": [
+      117.2,
+      39.12
+    ],
+    "dynastyId": "qing",
+    "color": "#657B8B",
+    "note": "1900--1901年由多国组成的军事联盟；以联盟行动区而非虚构主权疆域表示。"
+  },
+  {
+    "id": "revolutionary_forces",
+    "nameZh": "辛亥革命军",
+    "nameEn": "Xinhai revolutionary forces",
+    "startYear": 1911,
+    "endYear": 1912,
+    "capital": "武昌、南京",
+    "capitalCoords": [
+      114.3,
+      30.58
+    ],
+    "dynastyId": "qing",
+    "color": "#9A4A40",
+    "note": "辛亥革命各省起义和临时政府筹建阶段的革命政治力量。"
+  },
+  {
+    "id": "republic_of_china",
+    "nameZh": "中华民国",
+    "nameEn": "Republic of China",
+    "startYear": 1912,
+    "endYear": 1949,
+    "capital": "南京",
+    "capitalCoords": [
+      118.78,
+      32.06
+    ],
+    "dynastyId": "qing",
+    "color": "#567A69",
+    "note": "1912年建立的中华民国临时政府；清帝退位后接续国家法统。"
+  },
+  {
+    "id": "dayuan",
+    "nameZh": "大宛",
+    "nameEn": "Dayuan",
+    "startYear": -130,
+    "endYear": -100,
+    "capital": "贵山（地望有争议）",
+    "capitalCoords": [
+      69.6,
+      40.29
+    ],
+    "dynastyId": "han",
+    "color": "#7A6D4F",
+    "note": "汉代史籍所称中亚费尔干纳盆地政权。其精确边界与首府位置存在学术争议，地图仅呈现有明确说明的区域控制推断。"
+  },
+  {
+    "id": "zhanglu_hanzhong_regime",
+    "nameZh": "张鲁汉中政权",
+    "nameEn": "Zhang Lu's Hanzhong regime",
+    "startYear": 190,
+    "endYear": 215,
+    "capital": "南郑",
+    "capitalCoords": [
+      107.03,
+      33.07
+    ],
+    "dynastyId": "han",
+    "color": "#886C52",
+    "note": "张鲁据汉中形成的地方军政与宗教组织，215年曹操攻汉中后张鲁降，政权终结。"
+  },
+  {
+    "id": "gongsun_yuan_liaodong_regime",
+    "nameZh": "公孙渊辽东政权",
+    "nameEn": "Gongsun Yuan's Liaodong regime",
+    "startYear": 237,
+    "endYear": 238,
+    "capital": "襄平",
+    "capitalCoords": [
+      123.18,
+      41.27
+    ],
+    "dynastyId": "sanguo",
+    "color": "#7E6654",
+    "note": "公孙渊据辽东割据，237年自立燕王，238年司马懿围襄平后被平定。"
+  },
+  {
+    "id": "xiyu_duhufu",
+    "nameZh": "西域都护府",
+    "nameEn": "Protectorate of the Western Regions",
+    "startYear": -60,
+    "endYear": 107,
+    "dynastyId": "han",
+    "color": "#8A7F4D",
+    "note": "西汉前60年设置、东汉经班超经营一度恢复的西域军政机构。地图中作为 frontier/protectorate 状态显示，不等同内地郡县核心疆域。"
+  }
+]

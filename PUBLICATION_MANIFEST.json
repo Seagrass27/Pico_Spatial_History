@@ -1,0 +1,26 @@
+{
+  "sourceCommit": "e7a044f53068f4ae0f29e115f64ac186d9d12f9a",
+  "publicationMode": "current-source-snapshot-without-local-git-history",
+  "excludedLocalReferenceFiles": [
+    "app/src/main/assets/basemap/v4_1997_prov_pgn_utf.geojson",
+    "app/src/main/assets/chgis_supplement.geojson",
+    "app/src/main/assets/map_index.json",
+    "assets/basemap/v4_1997_prov_pgn_utf.geojson",
+    "assets/chgis_supplement.geojson"
+  ],
+  "removedReferenceFieldNames": [
+    "chgisRegions",
+    "chgisTimeFilter"
+  ],
+  "referenceFieldsRemovedFrom": [
+    "app/src/main/assets/polities_full.json",
+    "assets/polities_full.json"
+  ],
+  "compressedCatalog": {
+    "sourcePath": "app/src/main/assets/territories_gpt_compact.json",
+    "publishedPath": "tools/data/territories_gpt_compact.json.gz",
+    "uncompressedSha256": "abdc25bac29e257e655983ab170c9ee27b35be5a41284091a7af1e962db8ced5",
+    "uncompressedBytes": 167576770,
+    "compressedBytes": 47672675
+  }
+}

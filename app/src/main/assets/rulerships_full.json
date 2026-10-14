@@ -1,0 +1,7871 @@
+[
+  {
+    "id": "ruler_warring_qi_jian",
+    "figureId": "warring_qi_king_jian",
+    "polityId": "warring_qi",
+    "authorityType": "sovereign",
+    "nameZh": "齐王建",
+    "titleZh": "齐国君主",
+    "startYear": -264,
+    "endYear": -221,
+    "eraNames": [],
+    "tags": [
+      "齐国末王"
+    ],
+    "shortDesc": "前221年为秦所俘。",
+    "achievements": [
+      "统治齐国末期"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_warring_yan_xi",
+    "figureId": "warring_yan_king_xi",
+    "polityId": "warring_yan",
+    "authorityType": "sovereign",
+    "nameZh": "燕王喜",
+    "titleZh": "燕国君主",
+    "startYear": -255,
+    "endYear": -222,
+    "eraNames": [],
+    "tags": [
+      "燕国末王"
+    ],
+    "shortDesc": "退守辽东后为秦所俘。",
+    "achievements": [
+      "统治燕国末期"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_qin_yingzheng_king",
+    "figureId": "qin_yingzheng",
+    "polityId": "qin",
+    "authorityType": "sovereign",
+    "nameZh": "嬴政",
+    "titleZh": "秦王",
+    "startYear": -246,
+    "endYear": -221,
+    "eraNames": [],
+    "tags": [
+      "秦王",
+      "统一六国"
+    ],
+    "shortDesc": "前246年即秦王，至前221年完成灭齐前一直以秦王身份主持统一战争。",
+    "achievements": [
+      "主持统一六国战争"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_warring_han_an",
+    "figureId": "warring_han_king_an",
+    "polityId": "warring_han",
+    "authorityType": "sovereign",
+    "nameZh": "韩王安",
+    "titleZh": "韩国君主",
+    "startYear": -238,
+    "endYear": -230,
+    "eraNames": [],
+    "tags": [
+      "韩国末王"
+    ],
+    "shortDesc": "韩国末王，前230年降秦。",
+    "achievements": [
+      "统治韩国末期"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_warring_zhao_qian",
+    "figureId": "warring_zhao_king_qian",
+    "polityId": "warring_zhao",
+    "authorityType": "sovereign",
+    "nameZh": "赵王迁",
+    "titleZh": "赵幽缪王",
+    "startYear": -236,
+    "endYear": -228,
+    "eraNames": [],
+    "tags": [
+      "赵国末王"
+    ],
+    "shortDesc": "前228年为秦所俘。",
+    "achievements": [
+      "统治赵国末期"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_dai_jia",
+    "figureId": "dai_king_jia",
+    "polityId": "dai_zhao",
+    "authorityType": "sovereign",
+    "nameZh": "代王嘉",
+    "titleZh": "代王",
+    "startYear": -228,
+    "endYear": -222,
+    "eraNames": [],
+    "tags": [
+      "赵国残余"
+    ],
+    "shortDesc": "赵嘉在代地建立的残余政权君主。",
+    "achievements": [
+      "维持代地抗秦政权"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_warring_chu_fuchu",
+    "figureId": "warring_chu_king_fuchu",
+    "polityId": "warring_chu",
+    "authorityType": "sovereign",
+    "nameZh": "楚王负刍",
+    "titleZh": "楚国君主",
+    "startYear": -227,
+    "endYear": -223,
+    "eraNames": [],
+    "tags": [
+      "楚国末王"
+    ],
+    "shortDesc": "前223年为秦军所俘。",
+    "achievements": [
+      "统治楚国末期"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_warring_wei_jia",
+    "figureId": "warring_wei_king_jia",
+    "polityId": "warring_wei",
+    "authorityType": "sovereign",
+    "nameZh": "魏王假",
+    "titleZh": "魏国君主",
+    "startYear": -227,
+    "endYear": -225,
+    "eraNames": [],
+    "tags": [
+      "魏国末王"
+    ],
+    "shortDesc": "大梁城破后降秦。",
+    "achievements": [
+      "统治魏国末期"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_qin_001",
+    "figureId": "qin_yingzheng",
+    "polityId": "qin",
+    "authorityType": "emperor",
+    "nameZh": "嬴政",
+    "titleZh": "始皇帝",
+    "startYear": -221,
+    "endYear": -210,
+    "eraNames": [],
+    "tags": [
+      "开国皇帝",
+      "统一六国"
+    ],
+    "shortDesc": "秦庄襄王之子，先为秦王后并吞六国称皇帝，建立中国首个大一统皇朝，推行中央集权与标准化制度。",
+    "achievements": [
+      "统一六国，结束长期战国割据",
+      "创立皇帝制度与中央集权官僚体系",
+      "推行郡县制、统一文字度量衡与车轨",
+      "北击匈奴、南征百越并修筑长城与驰道"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_touman_xiongnu",
+    "figureId": "xiongnu_touman",
+    "polityId": "touman_xiongnu_confederation",
+    "authorityType": "sovereign",
+    "nameZh": "头曼",
+    "titleZh": "匈奴单于",
+    "startYear": -220,
+    "endYear": -209,
+    "eraNames": [],
+    "tags": [
+      "匈奴"
+    ],
+    "shortDesc": "前215年蒙恬北击时的匈奴单于。",
+    "achievements": [
+      "统领前冒顿时期匈奴联盟"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_qin_002",
+    "figureId": "qin_huhai",
+    "polityId": "qin",
+    "authorityType": "emperor",
+    "nameZh": "胡亥",
+    "titleZh": "秦二世",
+    "startYear": -210,
+    "endYear": -207,
+    "eraNames": [],
+    "tags": [
+      "亡国之君"
+    ],
+    "shortDesc": "秦始皇少子，在赵高、李斯运作下即位。统治期间刑政愈酷，民变四起，秦帝国迅速崩解。",
+    "achievements": [
+      "继续沿用秦中央官制与郡县体系"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_liubang_forces",
+    "figureId": "han_liubang",
+    "polityId": "liubang_forces",
+    "authorityType": "leader",
+    "nameZh": "刘邦",
+    "titleZh": "沛公",
+    "startYear": -209,
+    "endYear": -206,
+    "eraNames": [],
+    "tags": [
+      "反秦",
+      "入关"
+    ],
+    "shortDesc": "刘邦在受封汉王前的军政集团领袖。",
+    "achievements": [
+      "先入关中",
+      "促成秦王子婴投降"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_xiongnu_modu",
+    "figureId": "xiongnu_modu",
+    "polityId": "xiongnu",
+    "authorityType": "sovereign",
+    "nameZh": "冒顿",
+    "titleZh": "匈奴单于",
+    "startYear": -209,
+    "endYear": -174,
+    "eraNames": [],
+    "tags": [
+      "白登"
+    ],
+    "shortDesc": "汉初匈奴最高统治者。",
+    "achievements": [
+      "统一草原诸部"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_zhangchu_chensheng",
+    "figureId": "qin_chensheng",
+    "polityId": "zhangchu",
+    "authorityType": "sovereign",
+    "nameZh": "陈胜",
+    "titleZh": "张楚王",
+    "startYear": -209,
+    "endYear": -208,
+    "eraNames": [],
+    "tags": [
+      "张楚"
+    ],
+    "shortDesc": "陈胜起义后建立张楚政权。",
+    "achievements": [
+      "发动中国历史上著名的秦末起义"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_restored_chu_huai_ii",
+    "figureId": "chu_huai_ii",
+    "polityId": "restored_chu",
+    "authorityType": "sovereign",
+    "nameZh": "熊心",
+    "titleZh": "楚怀王",
+    "startYear": -208,
+    "endYear": -206,
+    "eraNames": [],
+    "tags": [
+      "反秦诸侯"
+    ],
+    "shortDesc": "秦末复立楚政权的名义领袖。",
+    "achievements": [
+      "提供反秦共同政治名义"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_qin_003",
+    "figureId": "qin_ziying",
+    "polityId": "qin",
+    "authorityType": "emperor",
+    "nameZh": "子婴",
+    "titleZh": "秦王子婴",
+    "startYear": -207,
+    "endYear": -206,
+    "eraNames": [],
+    "tags": [
+      "短命君主",
+      "秦亡前夕"
+    ],
+    "shortDesc": "秦宗室成员，诛赵高后被拥立为秦王。其时秦政权已无力回天，旋即向刘邦投降，秦朝灭亡。",
+    "achievements": [
+      "诛杀赵高，短暂稳定朝局"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_restored_chu_xiangyu",
+    "figureId": "qin_xiangyu",
+    "polityId": "restored_chu",
+    "authorityType": "leader",
+    "nameZh": "项羽",
+    "titleZh": "诸侯联军主帅",
+    "startYear": -207,
+    "endYear": -206,
+    "eraNames": [],
+    "tags": [
+      "巨鹿",
+      "鸿门"
+    ],
+    "shortDesc": "项羽在西楚建立前的诸侯联军军事与政治领袖。",
+    "achievements": [
+      "巨鹿破秦",
+      "主导入关后诸侯格局"
+    ],
+    "note": "用于前206年正式称西楚霸王之前的事件。"
+  },
+  {
+    "id": "rulership_han_kingdom_liubang",
+    "figureId": "han_liubang",
+    "polityId": "han_kingdom",
+    "authorityType": "sovereign",
+    "nameZh": "刘邦",
+    "titleZh": "汉王",
+    "startYear": -206,
+    "endYear": -202,
+    "eraNames": [],
+    "tags": [
+      "汉高祖",
+      "楚汉战争",
+      "开国皇帝"
+    ],
+    "shortDesc": "沛县人，秦末起兵，先后受封汉王、击败项羽，前202年即皇帝位，建立西汉。",
+    "achievements": [
+      "先入关中并约法三章",
+      "联合韩信、彭越等人在楚汉战争中获胜",
+      "建立西汉并奠定汉初政治格局"
+    ],
+    "note": "刘邦受封汉王后据汉中、关中，与西楚展开楚汉战争。"
+  },
+  {
+    "id": "rulership_western_chu_xiangyu",
+    "figureId": "qin_xiangyu",
+    "polityId": "western_chu",
+    "authorityType": "sovereign",
+    "nameZh": "项羽",
+    "titleZh": "西楚霸王",
+    "startYear": -206,
+    "endYear": -202,
+    "eraNames": [],
+    "tags": [
+      "西楚霸王",
+      "巨鹿之战",
+      "破釜沉舟"
+    ],
+    "shortDesc": "楚国名将项燕之孙。率楚军巨鹿之战破釜沉舟大破秦军主力，成灭秦第一功。分封诸侯自号西楚霸王，后于楚汉战争中败于刘邦，垓下自刎。",
+    "achievements": [
+      "巨鹿之战破秦军主力",
+      "率诸侯灭秦入咸阳",
+      "楚汉战争败亡垓下"
+    ],
+    "note": "项羽灭秦后分封诸侯，自立西楚霸王，至垓下败亡。"
+  },
+  {
+    "id": "emperor_xihan_001",
+    "figureId": "han_liubang",
+    "polityId": "xihan",
+    "authorityType": "emperor",
+    "nameZh": "刘邦",
+    "titleZh": "汉高祖",
+    "startYear": -202,
+    "endYear": -195,
+    "eraNames": [],
+    "tags": [
+      "开国皇帝"
+    ],
+    "shortDesc": "沛县亭长出身，经楚汉战争击败项羽建立西汉。其统治以恢复生产、削平异姓诸侯、奠定汉家制度为主。",
+    "achievements": [
+      "建立西汉王朝并统一天下",
+      "采取与民休息政策恢复经济",
+      "剪除异姓王，重建中央权威"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_xihan_002",
+    "figureId": "han_liuying",
+    "polityId": "xihan",
+    "authorityType": "emperor",
+    "nameZh": "刘盈",
+    "titleZh": "汉惠帝",
+    "startYear": -195,
+    "endYear": -188,
+    "eraNames": [],
+    "tags": [
+      "守成皇帝"
+    ],
+    "shortDesc": "汉高祖嫡子，即位后朝政多受吕后主导。其在位时间不长，但大体延续轻徭薄赋与休养生息政策。",
+    "achievements": [
+      "延续高祖以来休养生息政策",
+      "维持西汉初年政局基本稳定"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_xihan_lvzhi",
+    "figureId": "han_lvhou",
+    "polityId": "xihan",
+    "authorityType": "leader",
+    "nameZh": "吕雉",
+    "titleZh": "皇太后、临朝称制者",
+    "startYear": -188,
+    "endYear": -180,
+    "eraNames": [],
+    "tags": [],
+    "shortDesc": "汉惠帝死后临朝称制的西汉实际执政者。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_xihan_003",
+    "figureId": "han_liuheng",
+    "polityId": "xihan",
+    "authorityType": "emperor",
+    "nameZh": "刘恒",
+    "titleZh": "汉文帝",
+    "startYear": -180,
+    "endYear": -157,
+    "eraNames": [],
+    "tags": [
+      "文景之治"
+    ],
+    "shortDesc": "汉高祖之子，因诸吕被诛后入承大统。崇尚节俭、轻刑薄赋，开启西汉最著名的治世阶段。",
+    "achievements": [
+      "实行轻徭薄赋与减刑政策",
+      "整顿吏治，强化中央财政与治安",
+      "与景帝共同开创文景之治"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_xiongnu_junchen",
+    "figureId": "xiongnu_junchen_chanyu",
+    "polityId": "xiongnu",
+    "authorityType": "sovereign",
+    "nameZh": "军臣单于",
+    "titleZh": "匈奴单于",
+    "startYear": -161,
+    "endYear": -126,
+    "eraNames": [],
+    "tags": [
+      "匈奴"
+    ],
+    "shortDesc": "马邑之谋时的匈奴单于。",
+    "achievements": [],
+    "note": "年代为通行纪年范围。"
+  },
+  {
+    "id": "emperor_xihan_004",
+    "figureId": "han_liuqi",
+    "polityId": "xihan",
+    "authorityType": "emperor",
+    "nameZh": "刘启",
+    "titleZh": "汉景帝",
+    "startYear": -157,
+    "endYear": -141,
+    "eraNames": [],
+    "tags": [
+      "文景之治"
+    ],
+    "shortDesc": "汉文帝之子，继续奉行黄老与轻徭政策，同时通过平定七国之乱大幅削弱诸侯王势力。",
+    "achievements": [
+      "平定七国之乱，巩固中央集权",
+      "延续文景之治，社会经济继续发展",
+      "推动削藩，奠定武帝加强皇权基础"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_xihan_005",
+    "figureId": "han_liuche",
+    "polityId": "xihan",
+    "authorityType": "emperor",
+    "nameZh": "刘彻",
+    "titleZh": "汉武帝",
+    "startYear": -141,
+    "endYear": -87,
+    "eraNames": [
+      "建元",
+      "元光",
+      "元朔",
+      "元狩",
+      "元鼎",
+      "元封",
+      "太初",
+      "天汉",
+      "太始",
+      "征和",
+      "后元"
+    ],
+    "tags": [
+      "雄主",
+      "年号制度"
+    ],
+    "shortDesc": "汉景帝之子，在位五十四年。对内强化皇权、推尊儒术，对外大举经营四方，使西汉达到鼎盛。",
+    "achievements": [
+      "首创成熟年号制度，强化皇权运作",
+      "独尊儒术并完善察举等制度",
+      "大规模反击匈奴，开拓河西与西域通道",
+      "推行盐铁官营、均输平准等财政政策"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_wiman_joseon_uggeo",
+    "figureId": "wiman_joseon_uggeo",
+    "polityId": "wiman_joseon",
+    "authorityType": "sovereign",
+    "nameZh": "右渠王",
+    "titleZh": "卫氏朝鲜王",
+    "startYear": -141,
+    "endYear": -108,
+    "eraNames": [],
+    "tags": [
+      "卫氏朝鲜"
+    ],
+    "shortDesc": "卫氏朝鲜末王。",
+    "achievements": [],
+    "note": "起始年采用通行约年；前108年为汉所灭。"
+  },
+  {
+    "id": "ruler_minyue_zou_yushan",
+    "figureId": "minyue_zou_yushan",
+    "polityId": "minyue",
+    "authorityType": "sovereign",
+    "nameZh": "驺余善",
+    "titleZh": "东越王",
+    "startYear": -135,
+    "endYear": -110,
+    "eraNames": [],
+    "tags": [
+      "闽越"
+    ],
+    "shortDesc": "闽越（东越）末期统治者。",
+    "achievements": [],
+    "note": "前110年政权终结。"
+  },
+  {
+    "id": "ruler_nanyue_zhaojiande",
+    "figureId": "nanyue_zhaojiande",
+    "polityId": "nanyue",
+    "authorityType": "sovereign",
+    "nameZh": "赵建德",
+    "titleZh": "南越王",
+    "startYear": -112,
+    "endYear": -111,
+    "eraNames": [],
+    "tags": [
+      "南越"
+    ],
+    "shortDesc": "南越末代君主。",
+    "achievements": [],
+    "note": "吕嘉政变后被拥立。"
+  },
+  {
+    "id": "emperor_xihan_006",
+    "figureId": "han_liufuling",
+    "polityId": "xihan",
+    "authorityType": "emperor",
+    "nameZh": "刘弗陵",
+    "titleZh": "汉昭帝",
+    "startYear": -87,
+    "endYear": -74,
+    "eraNames": [
+      "始元",
+      "元凤",
+      "元平"
+    ],
+    "tags": [
+      "幼主"
+    ],
+    "shortDesc": "汉武帝少子，幼年即位，由霍光等辅政。其时停止部分穷兵黩武政策，政治趋向稳健，为昭宣中兴奠基。",
+    "achievements": [
+      "在霍光辅政下稳定武帝末年局势",
+      "减轻赋役，促进社会恢复"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_xihan_007",
+    "figureId": null,
+    "polityId": "xihan",
+    "authorityType": "emperor",
+    "nameZh": "刘贺",
+    "titleZh": "昌邑王",
+    "startYear": -74,
+    "endYear": -74,
+    "eraNames": [],
+    "tags": [
+      "短命君主"
+    ],
+    "shortDesc": "昌邑王，汉昭帝死后被迎立，仅二十余日即因失德与礼制紊乱被霍光废黜，是西汉著名短命皇帝。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_xihan_008",
+    "figureId": "han_liuxun",
+    "polityId": "xihan",
+    "authorityType": "emperor",
+    "nameZh": "刘询",
+    "titleZh": "汉宣帝",
+    "startYear": -74,
+    "endYear": -49,
+    "eraNames": [
+      "本始",
+      "地节",
+      "元康",
+      "神爵",
+      "五凤",
+      "甘露",
+      "黄龙"
+    ],
+    "tags": [
+      "中兴之主"
+    ],
+    "shortDesc": "戾太子之后，幼年历经巫蛊之祸，后由霍光迎立。亲政后重视吏治与边防，形成昭宣中兴局面。",
+    "achievements": [
+      "结束权臣专政并亲掌朝政",
+      "整饬吏治，稳定边疆秩序",
+      "促成昭宣中兴，国力恢复强盛"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_xihan_009",
+    "figureId": "han_liushi",
+    "polityId": "xihan",
+    "authorityType": "emperor",
+    "nameZh": "刘奭",
+    "titleZh": "汉元帝",
+    "startYear": -49,
+    "endYear": -33,
+    "eraNames": [
+      "初元",
+      "永光",
+      "建昭",
+      "竟宁"
+    ],
+    "tags": [
+      "儒臣政治"
+    ],
+    "shortDesc": "汉宣帝之子，性宽柔，好经术。其朝政务多委儒臣与外戚，虽有和亲与文化发展，但皇权渐趋衰弱。",
+    "achievements": [
+      "延续西汉中后期安定局面",
+      "推动儒学政治进一步强化"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_xihan_010",
+    "figureId": null,
+    "polityId": "xihan",
+    "authorityType": "emperor",
+    "nameZh": "刘骜",
+    "titleZh": "汉成帝",
+    "startYear": -33,
+    "endYear": -7,
+    "eraNames": [
+      "建始",
+      "河平",
+      "阳朔",
+      "鸿嘉",
+      "永始",
+      "元延",
+      "绥和"
+    ],
+    "tags": [
+      "外戚专权"
+    ],
+    "shortDesc": "汉元帝之子，在位日久而多委政外戚。王氏家族势力坐大，西汉由盛转衰的趋势进一步加深。",
+    "achievements": [
+      "维持帝国表面安定与制度运转"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_xihan_011",
+    "figureId": null,
+    "polityId": "xihan",
+    "authorityType": "emperor",
+    "nameZh": "刘欣",
+    "titleZh": "汉哀帝",
+    "startYear": -7,
+    "endYear": 1,
+    "eraNames": [
+      "建平",
+      "元寿"
+    ],
+    "tags": [
+      "中衰时期"
+    ],
+    "shortDesc": "汉成帝侄，入继大统后试图压制外戚并倚重近臣，但朝局纷争不断，未能扭转西汉衰局。",
+    "achievements": [
+      "尝试削弱部分外戚势力"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_xihan_012",
+    "figureId": null,
+    "polityId": "xihan",
+    "authorityType": "emperor",
+    "nameZh": "刘衎",
+    "titleZh": "汉平帝",
+    "startYear": 1,
+    "endYear": 6,
+    "eraNames": [
+      "元始"
+    ],
+    "tags": [
+      "外戚摄政"
+    ],
+    "shortDesc": "年幼即位，政权实由王莽掌握。其朝名义上仍属西汉，但皇权已被外戚摄政架空。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_xihan_013",
+    "figureId": "han_ruziying",
+    "polityId": "xihan",
+    "authorityType": "emperor",
+    "nameZh": "刘婴",
+    "titleZh": "孺子婴",
+    "startYear": 6,
+    "endYear": 9,
+    "eraNames": [],
+    "tags": [
+      "傀儡皇帝",
+      "西汉末帝"
+    ],
+    "shortDesc": "西汉宗室幼童，被王莽拥立为名义上的皇帝或皇太子。朝政尽归王莽，终为新朝取代。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_xin_001",
+    "figureId": "xin_wangmang",
+    "polityId": "xin",
+    "authorityType": "emperor",
+    "nameZh": "王莽",
+    "titleZh": "王莽（新帝）",
+    "startYear": 9,
+    "endYear": 23,
+    "eraNames": [
+      "始建国",
+      "天凤",
+      "地皇"
+    ],
+    "tags": [
+      "篡位者",
+      "改制"
+    ],
+    "shortDesc": "西汉外戚王氏成员，以摄政名义长期执政，后正式称帝建立新朝，推行激进复古改制，终引发全国性崩溃。",
+    "achievements": [
+      "建立新朝并全面推行托古改制"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_green_forest_wangkuang",
+    "figureId": "han_wangkuang",
+    "polityId": "green_forest",
+    "authorityType": "leader",
+    "nameZh": "王匡",
+    "titleZh": "绿林军首领",
+    "startYear": 17,
+    "endYear": 25,
+    "eraNames": [],
+    "tags": [],
+    "shortDesc": "绿林军主要领袖之一。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_red_eyebrows_fanchong",
+    "figureId": "han_fanchong",
+    "polityId": "red_eyebrows",
+    "authorityType": "leader",
+    "nameZh": "樊崇",
+    "titleZh": "赤眉军首领",
+    "startYear": 18,
+    "endYear": 27,
+    "eraNames": [],
+    "tags": [],
+    "shortDesc": "赤眉军首领。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_gengshi_liuxuan",
+    "figureId": "han_liuxuan",
+    "polityId": "gengshi_han",
+    "authorityType": "emperor",
+    "nameZh": "刘玄",
+    "titleZh": "更始帝",
+    "startYear": 23,
+    "endYear": 25,
+    "eraNames": [],
+    "tags": [],
+    "shortDesc": "23年建立玄汉的统治者。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_weixiao",
+    "figureId": "han_weiao",
+    "polityId": "wei_xiao_regime",
+    "authorityType": "leader",
+    "nameZh": "隗嚣",
+    "titleZh": "陇右割据领袖",
+    "startYear": 23,
+    "endYear": 33,
+    "eraNames": [],
+    "tags": [],
+    "shortDesc": "东汉统一战争中的陇右割据者。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_donghan_001",
+    "figureId": "han_liuxiu",
+    "polityId": "donghan",
+    "authorityType": "emperor",
+    "nameZh": "刘秀",
+    "titleZh": "光武帝",
+    "startYear": 25,
+    "endYear": 57,
+    "eraNames": [
+      "建武",
+      "建武中元"
+    ],
+    "tags": [
+      "中兴之主"
+    ],
+    "shortDesc": "南阳宗室出身，乘新莽末年大乱而起兵，击败群雄重建汉室，实行较为节制的统治，史称光武中兴。",
+    "achievements": [
+      "重建汉朝并统一全国",
+      "定都洛阳，确立东汉政治格局",
+      "整顿吏治与赋役，恢复社会经济"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_chengjia_gongsunshu",
+    "figureId": "han_gongsunshu",
+    "polityId": "chengjia",
+    "authorityType": "emperor",
+    "nameZh": "公孙述",
+    "titleZh": "成家皇帝",
+    "startYear": 25,
+    "endYear": 36,
+    "eraNames": [],
+    "tags": [],
+    "shortDesc": "据蜀建立成家政权的统治者。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_donghan_002",
+    "figureId": "han_liuzhuang",
+    "polityId": "donghan",
+    "authorityType": "emperor",
+    "nameZh": "刘庄",
+    "titleZh": "汉明帝",
+    "startYear": 57,
+    "endYear": 75,
+    "eraNames": [
+      "永平"
+    ],
+    "tags": [
+      "守成皇帝"
+    ],
+    "shortDesc": "光武帝之子，承接中兴之势，继续强化东汉秩序，对西域经营与佛教东来传说多与其朝相关。",
+    "achievements": [
+      "延续光武中兴成果",
+      "重新经营西域交通与影响",
+      "其时佛教传播开始制度化进入中原"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_donghan_003",
+    "figureId": "han_liuda",
+    "polityId": "donghan",
+    "authorityType": "emperor",
+    "nameZh": "刘炟",
+    "titleZh": "汉章帝",
+    "startYear": 75,
+    "endYear": 88,
+    "eraNames": [
+      "建初",
+      "元和",
+      "章和"
+    ],
+    "tags": [
+      "章和之治"
+    ],
+    "shortDesc": "汉明帝之子，在位期间总体宽和，延续明帝时期的稳定局面，学术文化亦较活跃。",
+    "achievements": [
+      "延续明帝时期安定局面",
+      "支持经学与史学发展"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_donghan_004",
+    "figureId": "han_liuzhao",
+    "polityId": "donghan",
+    "authorityType": "emperor",
+    "nameZh": "刘肇",
+    "titleZh": "汉和帝",
+    "startYear": 88,
+    "endYear": 105,
+    "eraNames": [
+      "永元",
+      "元兴"
+    ],
+    "tags": [
+      "中后期转折"
+    ],
+    "shortDesc": "幼年即位，前期由窦太后临朝，后亲政诛窦氏。其时班超经营西域、窦宪破北匈奴，东汉国势尚强。",
+    "achievements": [
+      "诛窦氏，恢复皇权",
+      "支持西域经营与对匈奴战争"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_donghan_005",
+    "figureId": null,
+    "polityId": "donghan",
+    "authorityType": "emperor",
+    "nameZh": "刘隆",
+    "titleZh": "汉殇帝",
+    "startYear": 105,
+    "endYear": 106,
+    "eraNames": [
+      "延平"
+    ],
+    "tags": [
+      "婴儿皇帝"
+    ],
+    "shortDesc": "出生百余日即位，未及亲政即夭折。其短促在位使东汉再次进入太后与外戚主导的摄政阶段。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_donghan_006",
+    "figureId": "han_liuhu",
+    "polityId": "donghan",
+    "authorityType": "emperor",
+    "nameZh": "刘祜",
+    "titleZh": "汉安帝",
+    "startYear": 106,
+    "endYear": 125,
+    "eraNames": [
+      "永初",
+      "元初",
+      "永宁",
+      "建光",
+      "延光"
+    ],
+    "tags": [
+      "外戚宦官政治"
+    ],
+    "shortDesc": "幼年继位，邓太后临朝多年。亲政后政局多变，边患与内乱频仍，东汉中后期衰势逐渐明显。",
+    "achievements": [
+      "在邓太后主政时期维持大局运转"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_donghan_007",
+    "figureId": null,
+    "polityId": "donghan",
+    "authorityType": "emperor",
+    "nameZh": "刘懿",
+    "titleZh": "少帝",
+    "startYear": 125,
+    "endYear": 125,
+    "eraNames": [],
+    "tags": [
+      "短命君主"
+    ],
+    "shortDesc": "汉安帝死后由阎后拥立即位，在位时间极短即病死，成为东汉宫廷斗争中的过渡性皇帝。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_donghan_008",
+    "figureId": "han_liubao",
+    "polityId": "donghan",
+    "authorityType": "emperor",
+    "nameZh": "刘保",
+    "titleZh": "汉顺帝",
+    "startYear": 125,
+    "endYear": 144,
+    "eraNames": [
+      "永建",
+      "阳嘉",
+      "永和",
+      "汉安",
+      "建康"
+    ],
+    "tags": [
+      "宦官渐盛"
+    ],
+    "shortDesc": "因宦官政变得立，故即位后更倚重宦官。其朝外戚与宦官相互倾轧，地方社会矛盾加深。",
+    "achievements": [
+      "恢复被废皇太子系统的合法继承"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_donghan_009",
+    "figureId": null,
+    "polityId": "donghan",
+    "authorityType": "emperor",
+    "nameZh": "刘炳",
+    "titleZh": "汉冲帝",
+    "startYear": 144,
+    "endYear": 145,
+    "eraNames": [
+      "永嘉"
+    ],
+    "tags": [
+      "幼主"
+    ],
+    "shortDesc": "年幼即位，不久夭折。东汉皇统频繁幼主化，进一步加剧外戚与宦官干政。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_donghan_010",
+    "figureId": null,
+    "polityId": "donghan",
+    "authorityType": "emperor",
+    "nameZh": "刘缵",
+    "titleZh": "汉质帝",
+    "startYear": 145,
+    "endYear": 146,
+    "eraNames": [
+      "本初"
+    ],
+    "tags": [
+      "短命君主"
+    ],
+    "shortDesc": "童年即位，因称大将军梁冀为“跋扈将军”而遭毒杀，显示东汉后期权臣操控皇位已极为严重。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_donghan_011",
+    "figureId": "han_liuzhi",
+    "polityId": "donghan",
+    "authorityType": "emperor",
+    "nameZh": "刘志",
+    "titleZh": "汉桓帝",
+    "startYear": 146,
+    "endYear": 167,
+    "eraNames": [
+      "建和",
+      "和平",
+      "元嘉",
+      "永兴",
+      "永寿",
+      "延熹",
+      "永康"
+    ],
+    "tags": [
+      "党锢之祸"
+    ],
+    "shortDesc": "在梁冀控制下入继皇位，后诛梁冀而亲政，但转而重用宦官，士人与朝廷冲突激化，党锢之祸由此兴起。",
+    "achievements": [
+      "诛灭梁冀集团，暂时削弱外戚权势"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_donghan_012",
+    "figureId": "han_liuhong",
+    "polityId": "donghan",
+    "authorityType": "emperor",
+    "nameZh": "刘宏",
+    "titleZh": "汉灵帝",
+    "startYear": 168,
+    "endYear": 189,
+    "eraNames": [
+      "建宁",
+      "熹平",
+      "光和",
+      "中平"
+    ],
+    "tags": [
+      "东汉乱源"
+    ],
+    "shortDesc": "即位后依赖宦官，卖官鬻爵，财政与军政秩序败坏。其末年黄巾大起，东汉中央权威迅速瓦解。",
+    "achievements": [
+      "熹平石经刊立，对经学传播有影响"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_yellow_turban_zhangjue",
+    "figureId": "han_zhangjue",
+    "polityId": "yellow_turban",
+    "authorityType": "leader",
+    "nameZh": "张角",
+    "titleZh": "天公将军",
+    "startYear": 184,
+    "endYear": 184,
+    "eraNames": [],
+    "tags": [
+      "太平道",
+      "黄巾"
+    ],
+    "shortDesc": "黄巾起义领导者。",
+    "achievements": [
+      "组织黄巾起义"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_donghan_013",
+    "figureId": "han_liubian",
+    "polityId": "donghan",
+    "authorityType": "emperor",
+    "nameZh": "刘辩",
+    "titleZh": "少帝",
+    "startYear": 189,
+    "endYear": 189,
+    "eraNames": [
+      "光熹",
+      "昭宁"
+    ],
+    "tags": [
+      "废帝"
+    ],
+    "shortDesc": "汉灵帝长子，何进集团拥立即位后旋遭董卓废黜。其短命统治标志东汉宫廷完全沦入军阀政治。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_donghan_014",
+    "figureId": "han_liuxie",
+    "polityId": "donghan",
+    "authorityType": "emperor",
+    "nameZh": "刘协",
+    "titleZh": "汉献帝",
+    "startYear": 189,
+    "endYear": 220,
+    "eraNames": [
+      "初平",
+      "兴平",
+      "建安",
+      "延康"
+    ],
+    "tags": [
+      "末代皇帝"
+    ],
+    "shortDesc": "汉灵帝次子，先后受董卓、曹操等强臣控制。虽名义上仍为皇帝，但东汉实权尽失，最终禅让于曹魏。",
+    "achievements": [
+      "在乱世中维持汉室法统名义延续"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_donghan_dongzhuo",
+    "figureId": "han_dongzhuo",
+    "polityId": "dongzhuo_regime",
+    "authorityType": "leader",
+    "nameZh": "董卓",
+    "titleZh": "相国、董卓势力实际执政者",
+    "startYear": 189,
+    "endYear": 192,
+    "eraNames": [],
+    "tags": [
+      "废立",
+      "迁都"
+    ],
+    "shortDesc": "189年至192年以凉州军控制东汉朝廷的实际执政者。",
+    "achievements": [
+      "控制东汉朝廷"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_liubiao_regime_liubiao",
+    "figureId": "han_liubiao",
+    "polityId": "liubiao_regime",
+    "authorityType": "leader",
+    "nameZh": "刘表",
+    "titleZh": "荆州牧、荆州军政领袖",
+    "startYear": 190,
+    "endYear": 208,
+    "eraNames": [],
+    "tags": [],
+    "shortDesc": "入主荆州并据有荆襄的地方军政领袖；208年病卒。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_yuanshao",
+    "figureId": "han_yuanshao",
+    "polityId": "yuanshao_regime",
+    "authorityType": "leader",
+    "nameZh": "袁绍",
+    "titleZh": "冀州牧、诸侯盟主",
+    "startYear": 190,
+    "endYear": 202,
+    "eraNames": [],
+    "tags": [
+      "关东联军",
+      "官渡"
+    ],
+    "shortDesc": "关东诸侯联盟的重要领袖，后据河北。",
+    "achievements": [
+      "组织关东诸侯讨董",
+      "控制河北"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_yizhou_liuzhang",
+    "figureId": "han_liuzhang_yizhou",
+    "polityId": "yizhou_liu_zhang_regime",
+    "authorityType": "leader",
+    "nameZh": "刘璋",
+    "titleZh": "益州牧、益州军政领袖",
+    "startYear": 194,
+    "endYear": 214,
+    "eraNames": [],
+    "tags": [
+      "益州",
+      "成都"
+    ],
+    "shortDesc": "东汉末年据益州的地方军政领袖。",
+    "achievements": [
+      "据守益州",
+      "控制成都及巴蜀核心"
+    ],
+    "note": "214年向刘备降附；该任期只覆盖其实际掌握益州的阶段。"
+  },
+  {
+    "id": "ruler_sunce_regime_sunce",
+    "figureId": "han_sunce",
+    "polityId": "sun_ce_regime",
+    "authorityType": "leader",
+    "nameZh": "孙策",
+    "titleZh": "江东军政领袖",
+    "startYear": 195,
+    "endYear": 200,
+    "eraNames": [],
+    "tags": [],
+    "shortDesc": "渡江经营江东，200年遇刺后由孙权承继。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_cao_cao_regime_caocao",
+    "figureId": "han_caocao",
+    "polityId": "cao_cao_regime",
+    "authorityType": "leader",
+    "nameZh": "曹操",
+    "titleZh": "司空、丞相、实际执政者",
+    "startYear": 196,
+    "endYear": 220,
+    "eraNames": [],
+    "tags": [],
+    "shortDesc": "迎献帝后掌握东汉军政的实际领袖；不以曹魏名称称其生前政权。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_sunwu_sunquan",
+    "figureId": "wu_sunquan",
+    "polityId": "sun_wu_regime",
+    "authorityType": "leader",
+    "nameZh": "孙权",
+    "titleZh": "孙吴政权领袖",
+    "startYear": 200,
+    "endYear": 222,
+    "eraNames": [],
+    "tags": [
+      "江东",
+      "赤壁"
+    ],
+    "shortDesc": "孙策去世后主持江东军政。",
+    "achievements": [
+      "巩固江东",
+      "参与赤壁抗曹"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_liubei_regime",
+    "figureId": "shu_liubei",
+    "polityId": "liubei_regime",
+    "authorityType": "leader",
+    "nameZh": "刘备",
+    "titleZh": "客将、军政领袖",
+    "startYear": 201,
+    "endYear": 221,
+    "eraNames": [],
+    "tags": [],
+    "shortDesc": "201年依附刘表、屯新野后逐渐形成独立军政集团；221年称帝建蜀汉。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_liubiao_regime_liucong",
+    "figureId": "han_liucong",
+    "polityId": "liubiao_regime",
+    "authorityType": "leader",
+    "nameZh": "刘琮",
+    "titleZh": "荆州继任者",
+    "startYear": 208,
+    "endYear": 208,
+    "eraNames": [],
+    "tags": [],
+    "shortDesc": "208年刘表卒后继任，旋向曹操降附，刘表荆州势力随之瓦解。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_caowei_002",
+    "figureId": "han_caopi",
+    "polityId": "caowei",
+    "authorityType": "emperor",
+    "nameZh": "曹丕",
+    "titleZh": "魏文帝",
+    "startYear": 220,
+    "endYear": 226,
+    "eraNames": [
+      "黄初"
+    ],
+    "tags": [
+      "开国皇帝"
+    ],
+    "shortDesc": "受禅代汉建立曹魏，定都洛阳，初步整合北方政治与军事体系，并以数次南征确立魏吴对峙格局。",
+    "achievements": [
+      "禅让建魏，完成政权更替",
+      "整顿律令与官制，稳定新朝秩序",
+      "多次伐吴，巩固长江防线"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_shuhan_001",
+    "figureId": "shu_liubei",
+    "polityId": "shuhan",
+    "authorityType": "emperor",
+    "nameZh": "刘备",
+    "titleZh": "蜀汉昭烈帝",
+    "startYear": 221,
+    "endYear": 223,
+    "eraNames": [
+      "章武"
+    ],
+    "tags": [
+      "开国皇帝"
+    ],
+    "shortDesc": "以汉室宗亲自居，在益州立国称帝，试图以复兴汉统凝聚人心；夷陵之战失利后国力受挫，托孤诸葛亮以稳固蜀汉政权。",
+    "achievements": [
+      "建立蜀汉政权并定都成都",
+      "整合益州豪强与荆州旧部",
+      "托孤诸葛亮，奠定后续政局"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_dongwu_sunquan_king",
+    "figureId": "wu_sunquan",
+    "polityId": "dongwu",
+    "authorityType": "sovereign",
+    "nameZh": "孙权",
+    "titleZh": "吴王",
+    "startYear": 222,
+    "endYear": 229,
+    "eraNames": [],
+    "tags": [
+      "孙吴"
+    ],
+    "shortDesc": "222年受封吴王后的孙吴统治者。",
+    "achievements": [
+      "确立孙吴政权"
+    ],
+    "note": "229年称帝后由皇帝任期承接。"
+  },
+  {
+    "id": "emperor_shuhan_002",
+    "figureId": "shu_liushan",
+    "polityId": "shuhan",
+    "authorityType": "emperor",
+    "nameZh": "刘禅",
+    "titleZh": "蜀汉后主",
+    "startYear": 223,
+    "endYear": 263,
+    "eraNames": [
+      "建兴",
+      "延熙",
+      "景耀",
+      "炎兴"
+    ],
+    "tags": [
+      "亡国之君"
+    ],
+    "shortDesc": "幼主即位，前期倚诸葛亮北伐与内政整顿维系国势；后期姜维连年出兵、朝政受宦官与权臣影响，终在魏军伐蜀中降，蜀汉灭亡。",
+    "achievements": [
+      "前期支持诸葛亮整顿内政与北伐",
+      "延续蜀汉政权四十余年"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_shuhan_zhugeliang",
+    "figureId": "shu_zhugeliang",
+    "polityId": "shuhan",
+    "authorityType": "leader",
+    "nameZh": "诸葛亮",
+    "titleZh": "丞相、实际执政者",
+    "startYear": 223,
+    "endYear": 234,
+    "eraNames": [],
+    "tags": [
+      "北伐",
+      "蜀汉"
+    ],
+    "shortDesc": "刘备去世后辅佐刘禅并主持蜀汉军政。",
+    "achievements": [
+      "平定南中",
+      "多次北伐"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_caowei_003",
+    "figureId": "caowei_caorui",
+    "polityId": "caowei",
+    "authorityType": "emperor",
+    "nameZh": "曹叡",
+    "titleZh": "魏明帝",
+    "startYear": 226,
+    "endYear": 239,
+    "eraNames": [
+      "太和",
+      "青龙",
+      "景初"
+    ],
+    "tags": [
+      "守成"
+    ],
+    "shortDesc": "在位期间以镇抚边疆、抵御蜀吴北伐为主，依托关中与淮南防线维持魏国优势，但后期奢侈营建亦加重财力负担。",
+    "achievements": [
+      "抵御诸葛亮北伐，稳固西线",
+      "经营辽东，平定公孙渊割据",
+      "完善边防与屯田体系，维持国力"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_dongwu_001",
+    "figureId": "wu_sunquan",
+    "polityId": "dongwu",
+    "authorityType": "emperor",
+    "nameZh": "孙权",
+    "titleZh": "吴大帝",
+    "startYear": 229,
+    "endYear": 252,
+    "eraNames": [
+      "黄武",
+      "黄龙",
+      "嘉禾",
+      "赤乌",
+      "太元"
+    ],
+    "tags": [
+      "开国皇帝"
+    ],
+    "shortDesc": "继承江东基业并称帝立吴，长期经营长江防线与江南经济，重视水军与郡县治理，使东吴成为三国鼎立中持续时间最长、国力较稳的政权。",
+    "achievements": [
+      "确立建业为中心的江东统治",
+      "发展水军与沿江防御体系",
+      "经营江南开发，稳定财政与人口"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_caowei_004",
+    "figureId": "caowei_caofang",
+    "polityId": "caowei",
+    "authorityType": "emperor",
+    "nameZh": "曹芳",
+    "titleZh": "魏齐王",
+    "startYear": 239,
+    "endYear": 254,
+    "eraNames": [
+      "正始",
+      "嘉平"
+    ],
+    "tags": [
+      "傀儡皇帝"
+    ],
+    "shortDesc": "年幼即位，朝政先由曹爽、后为司马懿父子把持，高平陵政变后司马氏专权成势，皇权日益被架空，终被废黜。",
+    "achievements": [
+      "在位时对外维持魏蜀吴均势",
+      "高平陵后政局转入司马氏掌控"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_caowei_simayi",
+    "figureId": "jin_simayi",
+    "polityId": "caowei",
+    "authorityType": "leader",
+    "nameZh": "司马懿",
+    "titleZh": "太傅、实际执政者",
+    "startYear": 239,
+    "endYear": 251,
+    "eraNames": [],
+    "tags": [
+      "高平陵"
+    ],
+    "shortDesc": "高平陵之变后实际掌握曹魏军政。",
+    "achievements": [
+      "发动高平陵之变"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_caowei_simashi",
+    "figureId": "jin_simashi",
+    "polityId": "caowei",
+    "authorityType": "leader",
+    "nameZh": "司马师",
+    "titleZh": "大将军、实际执政者",
+    "startYear": 249,
+    "endYear": 255,
+    "eraNames": [],
+    "tags": [
+      "司马氏"
+    ],
+    "shortDesc": "司马懿去世后继续掌握曹魏军政。",
+    "achievements": [
+      "巩固司马氏权力"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_dongwu_002",
+    "figureId": null,
+    "polityId": "dongwu",
+    "authorityType": "emperor",
+    "nameZh": "孙亮",
+    "titleZh": "吴少帝",
+    "startYear": 252,
+    "endYear": 258,
+    "eraNames": [
+      "建兴"
+    ],
+    "tags": [
+      "幼主",
+      "权臣专政"
+    ],
+    "shortDesc": "幼年继位，朝政由诸葛恪、孙峻、孙綝等权臣轮流控制，内斗频仍导致国政紊乱；后被孙綝废黜，东吴皇权衰弱趋势加速。",
+    "achievements": [
+      "在位期维持对魏防线与江东秩序",
+      "其废立反映东吴权臣政治加剧"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_caowei_005",
+    "figureId": "caowei_caomao",
+    "polityId": "caowei",
+    "authorityType": "emperor",
+    "nameZh": "曹髦",
+    "titleZh": "魏高贵乡公",
+    "startYear": 254,
+    "endYear": 260,
+    "eraNames": [
+      "正元",
+      "甘露"
+    ],
+    "tags": [
+      "反司马"
+    ],
+    "shortDesc": "在位时司马师、司马昭相继专政，魏室名存实亡；曹髦试图亲政夺权，最终在宫变中被弑，成为魏晋禅代前的悲剧象征。",
+    "achievements": [
+      "试图整饬朝纲、恢复皇权",
+      "其死激化朝野对司马专政的认识"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_caowei_simazhao",
+    "figureId": "jin_simazhao",
+    "polityId": "caowei",
+    "authorityType": "leader",
+    "nameZh": "司马昭",
+    "titleZh": "相国、实际执政者",
+    "startYear": 255,
+    "endYear": 264,
+    "eraNames": [],
+    "tags": [
+      "伐蜀",
+      "司马昭之心"
+    ],
+    "shortDesc": "曹魏末期实际执政者。",
+    "achievements": [
+      "主持灭蜀"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_dongwu_003",
+    "figureId": null,
+    "polityId": "dongwu",
+    "authorityType": "emperor",
+    "nameZh": "孙休",
+    "titleZh": "吴景帝",
+    "startYear": 258,
+    "endYear": 264,
+    "eraNames": [
+      "永安"
+    ],
+    "tags": [
+      "中兴尝试"
+    ],
+    "shortDesc": "即位后诛灭孙綝，尝试恢复君权并整饬吏治；但国力已衰且外有魏晋压力，改革难以根本扭转颓势，去世后由孙皓继位。",
+    "achievements": [
+      "诛孙綝，结束一度的权臣专政",
+      "整顿吏治与军政，短暂稳定局面"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_caowei_006",
+    "figureId": "caowei_caohuan",
+    "polityId": "caowei",
+    "authorityType": "emperor",
+    "nameZh": "曹奂",
+    "titleZh": "魏元帝",
+    "startYear": 260,
+    "endYear": 265,
+    "eraNames": [
+      "景元",
+      "咸熙"
+    ],
+    "tags": [
+      "禅让"
+    ],
+    "shortDesc": "继位后完全受司马昭、司马炎父子控制，邓艾灭蜀、晋王受封等大事皆由司马氏主导，最终被迫禅让，曹魏正式终结。",
+    "achievements": [
+      "名义上维持魏国政权至禅让",
+      "在位期见证灭蜀与魏晋更替"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_dongwu_004",
+    "figureId": "wu_sunhao",
+    "polityId": "dongwu",
+    "authorityType": "emperor",
+    "nameZh": "孙皓",
+    "titleZh": "吴末帝",
+    "startYear": 264,
+    "endYear": 280,
+    "eraNames": [
+      "元兴",
+      "甘露",
+      "宝鼎",
+      "建衡",
+      "凤凰",
+      "天册",
+      "天玺",
+      "天纪"
+    ],
+    "tags": [
+      "亡国之君"
+    ],
+    "shortDesc": "即位初期一度施惠，旋即猜忌酷虐、徭役繁重，致民变与离心；西晋完成统一战略后大举伐吴，孙皓出降，东吴亡。",
+    "achievements": [
+      "前期短暂减轻赋役以收拢人心",
+      "在位期东吴对外抵抗至晋灭吴"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_jin_principality_simazhao",
+    "figureId": "jin_simazhao",
+    "polityId": "jin_principality",
+    "authorityType": "sovereign",
+    "nameZh": "司马昭",
+    "titleZh": "晋王",
+    "startYear": 264,
+    "endYear": 265,
+    "eraNames": [],
+    "tags": [],
+    "shortDesc": "264年进爵晋王；265年西晋正式建立前的晋王国统治者。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_xijin_001",
+    "figureId": "jin_simayan",
+    "polityId": "xijin",
+    "authorityType": "emperor",
+    "nameZh": "司马炎",
+    "titleZh": "晋武帝",
+    "startYear": 265,
+    "endYear": 290,
+    "eraNames": [
+      "泰始",
+      "咸宁",
+      "太康",
+      "太熙"
+    ],
+    "tags": [
+      "开国皇帝",
+      "统一"
+    ],
+    "shortDesc": "受禅代魏建立西晋，并于280年灭吴完成短暂统一；前期出现太康之治，但分封宗室与奢靡风气为后续八王之乱埋下隐患。",
+    "achievements": [
+      "代魏建晋，重建中央政权",
+      "灭吴统一全国，结束三国分裂",
+      "推行占田与户调等制度，恢复经济"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_xijin_002",
+    "figureId": "figure_xijin_simazhong",
+    "polityId": "xijin",
+    "authorityType": "emperor",
+    "nameZh": "司马衷",
+    "titleZh": "晋惠帝",
+    "startYear": 290,
+    "endYear": 307,
+    "eraNames": [
+      "永平",
+      "元康",
+      "永康",
+      "永宁",
+      "太安",
+      "永安",
+      "光熙"
+    ],
+    "tags": [
+      "八王之乱"
+    ],
+    "shortDesc": "性情迟钝难理政务，朝廷长期由外戚与宗室争权，贾南风乱政并引发八王之乱，西晋国力迅速崩解，为永嘉之乱与北方沦陷铺路。",
+    "achievements": [
+      "元康年间一度延续太康余绪",
+      "其朝政局演变促成西晋崩溃"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_han_zhao_liu_yuan",
+    "figureId": "jin_liu_yuan",
+    "polityId": "han_zhao",
+    "authorityType": "sovereign",
+    "nameZh": "刘渊",
+    "titleZh": "汉王、后称帝",
+    "startYear": 304,
+    "endYear": 310,
+    "eraNames": [
+      "元熙"
+    ],
+    "tags": [
+      "汉赵开国者"
+    ],
+    "shortDesc": "304年建国号汉。",
+    "achievements": [
+      "建立汉赵"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_cheng_han_li_xiong_chengdu_king",
+    "figureId": "jin_li_xiong",
+    "polityId": "cheng_han",
+    "authorityType": "sovereign",
+    "nameZh": "李雄",
+    "titleZh": "成都王",
+    "startYear": 304,
+    "endYear": 305,
+    "eraNames": [
+      "建兴"
+    ],
+    "tags": [
+      "成汉建政"
+    ],
+    "shortDesc": "304年攻取成都后称成都王，成汉政权由此形成。",
+    "achievements": [
+      "据成都建立成汉政权"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_cheng_han_li_xiong_emperor",
+    "figureId": "jin_li_xiong",
+    "polityId": "cheng_han",
+    "authorityType": "emperor",
+    "nameZh": "李雄",
+    "titleZh": "大成皇帝",
+    "startYear": 306,
+    "endYear": 334,
+    "eraNames": [
+      "晏平",
+      "玉衡"
+    ],
+    "tags": [
+      "成汉"
+    ],
+    "shortDesc": "306年称帝，国号大成，后世与李寿改国号后的汉合称成汉。",
+    "achievements": [
+      "确立成汉皇帝体制"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_xijin_003",
+    "figureId": "figure_xijin_simachi",
+    "polityId": "xijin",
+    "authorityType": "emperor",
+    "nameZh": "司马炽",
+    "titleZh": "晋怀帝",
+    "startYear": 307,
+    "endYear": 313,
+    "eraNames": [
+      "永嘉"
+    ],
+    "tags": [
+      "永嘉之乱"
+    ],
+    "shortDesc": "继位时内乱未靖、外患已至，匈奴汉赵等势力趁乱南下，洛阳在永嘉年间陷落，宗室与士族大量南渡，西晋政权名存实亡。",
+    "achievements": [
+      "试图收拾八王之乱残局",
+      "其败亡促成衣冠南渡与东晋基础"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_han_zhao_liu_cong",
+    "figureId": "figure_hanzhao_liucong",
+    "polityId": "han_zhao",
+    "authorityType": "sovereign",
+    "nameZh": "刘聪",
+    "titleZh": "汉赵皇帝",
+    "startYear": 310,
+    "endYear": 318,
+    "eraNames": [],
+    "tags": [
+      "汉赵"
+    ],
+    "shortDesc": "310—318年汉赵君主；永嘉之乱时在位。",
+    "achievements": [
+      "汉赵军攻陷洛阳"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_xijin_004",
+    "figureId": "figure_xijin_simaye",
+    "polityId": "xijin",
+    "authorityType": "emperor",
+    "nameZh": "司马邺",
+    "titleZh": "晋愍帝",
+    "startYear": 313,
+    "endYear": 316,
+    "eraNames": [
+      "建兴"
+    ],
+    "tags": [
+      "亡国"
+    ],
+    "shortDesc": "在长安继承残破朝廷，面临关中凋敝与汉赵强攻，316年被俘出降，西晋正式灭亡；其后南方司马睿得以在建康建立东晋。",
+    "achievements": [
+      "维系西晋残余正统至亡国",
+      "其覆亡加速北方政权更替与南北分裂"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_dongjin_001",
+    "figureId": "figure_emperor_dongjin_001",
+    "polityId": "dongjin",
+    "authorityType": "emperor",
+    "nameZh": "司马睿",
+    "titleZh": "晋元帝",
+    "startYear": 317,
+    "endYear": 322,
+    "eraNames": [
+      "建武",
+      "大兴"
+    ],
+    "tags": [
+      "中兴",
+      "南渡"
+    ],
+    "shortDesc": "西晋宗室，永嘉乱后南渡据建康称帝，依赖王导等士族完成政权重建，形成“王与马共天下”格局，开启东晋偏安江南的局面。",
+    "achievements": [
+      "在江南重建晋室正统，建立东晋",
+      "倚士族稳固朝政，恢复基本行政体系",
+      "安置北来流民，形成侨州郡县"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_han_zhao_liu_yao",
+    "figureId": "jin_liuyao",
+    "polityId": "han_zhao",
+    "authorityType": "sovereign",
+    "nameZh": "刘曜",
+    "titleZh": "汉赵皇帝",
+    "startYear": 318,
+    "endYear": 329,
+    "eraNames": [],
+    "tags": [
+      "汉赵"
+    ],
+    "shortDesc": "318年继位；319年改国号赵，329年败亡。",
+    "achievements": [
+      "攻取长安，终结西晋"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_dongjin_002",
+    "figureId": "figure_emperor_dongjin_002",
+    "polityId": "dongjin",
+    "authorityType": "emperor",
+    "nameZh": "司马绍",
+    "titleZh": "晋明帝",
+    "startYear": 322,
+    "endYear": 325,
+    "eraNames": [
+      "永昌",
+      "太宁"
+    ],
+    "tags": [
+      "削藩"
+    ],
+    "shortDesc": "即位后面对王敦势力威胁，联合王导等稳住朝局并削弱外镇；虽在位不久，但为东晋初年由藩镇向中央收束奠定基础。",
+    "achievements": [
+      "稳定建康朝廷，遏制王敦势力",
+      "整饬军政，维系东晋初年秩序"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_dongjin_003",
+    "figureId": "figure_emperor_dongjin_003",
+    "polityId": "dongjin",
+    "authorityType": "emperor",
+    "nameZh": "司马衍",
+    "titleZh": "晋成帝",
+    "startYear": 325,
+    "endYear": 342,
+    "eraNames": [
+      "咸和",
+      "咸康"
+    ],
+    "tags": [
+      "内乱"
+    ],
+    "shortDesc": "幼主在位，政局多由外戚与士族把持，苏峻之乱一度攻陷建康，东晋元气大伤；平乱后中央权威虽恢复，但地方军镇势力更重。",
+    "achievements": [
+      "平定苏峻之乱后恢复建康秩序",
+      "维持江南统治并整合流民武装"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_dongjin_004",
+    "figureId": "figure_emperor_dongjin_004",
+    "polityId": "dongjin",
+    "authorityType": "emperor",
+    "nameZh": "司马岳",
+    "titleZh": "晋康帝",
+    "startYear": 342,
+    "endYear": 344,
+    "eraNames": [
+      "建元"
+    ],
+    "tags": [
+      "短命皇帝"
+    ],
+    "shortDesc": "在位时间短，朝政多由庾氏外戚与士族共同维持，延续咸康后局面；其早逝使皇位再度传于幼主，东晋权臣政治仍难避免。",
+    "achievements": [
+      "维持平稳过渡，延续东晋行政运转"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_dongjin_005",
+    "figureId": "figure_emperor_dongjin_005",
+    "polityId": "dongjin",
+    "authorityType": "emperor",
+    "nameZh": "司马聃",
+    "titleZh": "晋穆帝",
+    "startYear": 344,
+    "endYear": 361,
+    "eraNames": [
+      "永和",
+      "升平"
+    ],
+    "tags": [
+      "桓温崛起"
+    ],
+    "shortDesc": "幼年即位，庾氏后桓温掌握兵权并多次北伐，形成外镇强大之势；朝廷依靠士族与名士维系，呈现门阀政治与将帅专权并存格局。",
+    "achievements": [
+      "在桓温北伐背景下维持江南稳定",
+      "永和年间文化风流与士族政治并盛"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_former_qin_fu_jian_i",
+    "figureId": "figure_former_qin_fu_jian_i",
+    "polityId": "former_qin",
+    "authorityType": "sovereign",
+    "nameZh": "苻健",
+    "titleZh": "前秦天王",
+    "startYear": 351,
+    "endYear": 355,
+    "eraNames": [],
+    "tags": [
+      "前秦"
+    ],
+    "shortDesc": "前秦开国君主；354年桓温北伐时在位。",
+    "achievements": [
+      "建立前秦"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_former_qin_fu_jian_ii",
+    "figureId": "jin_fujian",
+    "polityId": "former_qin",
+    "authorityType": "sovereign",
+    "nameZh": "苻坚",
+    "titleZh": "前秦天王",
+    "startYear": 357,
+    "endYear": 385,
+    "eraNames": [],
+    "tags": [
+      "前秦",
+      "淝水之战"
+    ],
+    "shortDesc": "前秦君主；一度统一北方，383年淝水之战后政权瓦解。",
+    "achievements": [
+      "统一北方大部"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_former_yan_murong_wei",
+    "figureId": "jin_murongwei",
+    "polityId": "former_yan",
+    "authorityType": "sovereign",
+    "nameZh": "慕容暐",
+    "titleZh": "前燕皇帝",
+    "startYear": 360,
+    "endYear": 370,
+    "eraNames": [
+      "建熙"
+    ],
+    "tags": [
+      "前燕"
+    ],
+    "shortDesc": "370年前燕覆亡时的君主。",
+    "achievements": [],
+    "note": "前燕灭亡后被迁往关中。"
+  },
+  {
+    "id": "emperor_dongjin_006",
+    "figureId": "figure_emperor_dongjin_006",
+    "polityId": "dongjin",
+    "authorityType": "emperor",
+    "nameZh": "司马丕",
+    "titleZh": "晋哀帝",
+    "startYear": 361,
+    "endYear": 365,
+    "eraNames": [
+      "隆和",
+      "兴宁"
+    ],
+    "tags": [
+      "权臣"
+    ],
+    "shortDesc": "即位后仍受桓温挟制，北伐与废立阴影笼罩朝廷；本人沉溺方术与寒食散等风气，政治难有作为，终早逝并引发继嗣争议。",
+    "achievements": [
+      "在桓温强势下维持东晋名义统一"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_former_liang_zhang_tianxi",
+    "figureId": "jin_zhang_tianxi",
+    "polityId": "former_liang",
+    "authorityType": "sovereign",
+    "nameZh": "张天锡",
+    "titleZh": "前凉君主",
+    "startYear": 363,
+    "endYear": 376,
+    "eraNames": [
+      "太清",
+      "太始"
+    ],
+    "tags": [
+      "前凉"
+    ],
+    "shortDesc": "376年投降前秦的前凉末主。",
+    "achievements": [],
+    "note": "前凉虽与东晋保持名义关系，实际为河西割据政权。"
+  },
+  {
+    "id": "emperor_dongjin_007",
+    "figureId": "figure_emperor_dongjin_007",
+    "polityId": "dongjin",
+    "authorityType": "emperor",
+    "nameZh": "司马奕",
+    "titleZh": "晋废帝",
+    "startYear": 365,
+    "endYear": 371,
+    "eraNames": [
+      "太和"
+    ],
+    "tags": [
+      "被废"
+    ],
+    "shortDesc": "在位期间桓温权势更盛，以“昏德”为名废黜皇帝，显示东晋皇权低弱与军镇专政；其后改立简文帝，朝政更依赖外镇与门阀平衡。",
+    "achievements": [
+      "其被废成为东晋权臣废立的典型案例"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_dongjin_008",
+    "figureId": "figure_emperor_dongjin_008",
+    "polityId": "dongjin",
+    "authorityType": "emperor",
+    "nameZh": "司马昱",
+    "titleZh": "晋简文帝",
+    "startYear": 371,
+    "endYear": 372,
+    "eraNames": [
+      "咸安"
+    ],
+    "tags": [
+      "短命皇帝"
+    ],
+    "shortDesc": "在位仅一年，实权多在桓温与朝中士族之间，主要任务是维持政局平稳；其死后孝武帝即位，随后谢安等人崛起并迎来淝水大捷。",
+    "achievements": [
+      "维持皇位过渡，避免再度激烈动荡"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_dongjin_009",
+    "figureId": "figure_emperor_dongjin_009",
+    "polityId": "dongjin",
+    "authorityType": "emperor",
+    "nameZh": "司马曜",
+    "titleZh": "晋孝武帝",
+    "startYear": 372,
+    "endYear": 396,
+    "eraNames": [
+      "宁康",
+      "太元"
+    ],
+    "tags": [
+      "淝水之战"
+    ],
+    "shortDesc": "在谢安等辅政下击败前秦于淝水，实现东晋国势振作；战后虽北方收复部分失地，但内政渐趋奢靡，宫廷与门阀矛盾仍未根除。",
+    "achievements": [
+      "太元年间取得淝水之战胜利",
+      "推动北伐收复淮南与部分中原州郡",
+      "维系东晋中期相对稳定"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_beiwei_001",
+    "figureId": "figure_emperor_beiwei_001",
+    "polityId": "beiwei",
+    "authorityType": "emperor",
+    "nameZh": "拓跋珪",
+    "titleZh": "北魏道武帝",
+    "startYear": 386,
+    "endYear": 409,
+    "eraNames": [
+      "登国",
+      "皇始",
+      "天兴",
+      "天赐"
+    ],
+    "tags": [
+      "开国皇帝"
+    ],
+    "shortDesc": "拓跋部首领，整合代北诸部，建国称魏，定都平城。其在位期间屡战后燕、后秦等势力，奠定北魏在北方的军事优势与制度雏形。",
+    "achievements": [
+      "建立北魏政权并定都平城",
+      "整合部族武装，奠定统一北方基础"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_dongjin_010",
+    "figureId": "figure_emperor_dongjin_010",
+    "polityId": "dongjin",
+    "authorityType": "emperor",
+    "nameZh": "司马德宗",
+    "titleZh": "晋安帝",
+    "startYear": 397,
+    "endYear": 419,
+    "eraNames": [
+      "隆安",
+      "元兴",
+      "义熙"
+    ],
+    "tags": [
+      "桓玄",
+      "刘裕"
+    ],
+    "shortDesc": "智力不足，朝政多为权臣所操，先后经历桓玄篡位与刘裕崛起；刘裕平定内乱并北伐收复失地，最终掌握政权，为宋齐易代奠基。",
+    "achievements": [
+      "义熙年间在刘裕主导下恢复部分北方失地",
+      "其朝见证东晋向刘宋过渡的关键阶段"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_huan_chu_huan_xuan",
+    "figureId": "jin_huanxuan",
+    "polityId": "huan_chu",
+    "authorityType": "sovereign",
+    "nameZh": "桓玄",
+    "titleZh": "桓楚皇帝",
+    "startYear": 403,
+    "endYear": 404,
+    "eraNames": [],
+    "tags": [
+      "桓楚"
+    ],
+    "shortDesc": "403年废晋自立，404年败亡。",
+    "achievements": [
+      "短暂建立桓楚"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_beiwei_002",
+    "figureId": "figure_emperor_beiwei_002",
+    "polityId": "beiwei",
+    "authorityType": "emperor",
+    "nameZh": "拓跋嗣",
+    "titleZh": "北魏明元帝",
+    "startYear": 409,
+    "endYear": 423,
+    "eraNames": [
+      "永兴",
+      "神瑞",
+      "泰常"
+    ],
+    "tags": [
+      "守成"
+    ],
+    "shortDesc": "继承道武基业，继续扩张与经营北方，重视文治与法制建设，推进鲜卑贵族向国家官僚转化。其时期北魏国力上升，为太武帝统一北方准备条件。",
+    "achievements": [
+      "稳固平城政权并完善官制",
+      "为后续统一北方积蓄国力"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_later_qin_yao_hong",
+    "figureId": "figure_later_qin_yaohong",
+    "polityId": "later_qin",
+    "authorityType": "sovereign",
+    "nameZh": "姚泓",
+    "titleZh": "后秦皇帝",
+    "startYear": 416,
+    "endYear": 417,
+    "eraNames": [],
+    "tags": [
+      "后秦"
+    ],
+    "shortDesc": "后秦最后一位君主；417年长安失守后投降。",
+    "achievements": [
+      "在政权末期继位"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_dongjin_011",
+    "figureId": "figure_emperor_dongjin_011",
+    "polityId": "dongjin",
+    "authorityType": "emperor",
+    "nameZh": "司马德文",
+    "titleZh": "晋恭帝",
+    "startYear": 419,
+    "endYear": 420,
+    "eraNames": [
+      "元熙"
+    ],
+    "tags": [
+      "禅让"
+    ],
+    "shortDesc": "刘裕挟持即位以完成合法性过渡，旋即受迫禅让，东晋终结、刘宋建立；其在位象征司马晋室正统的最后一段尾声。",
+    "achievements": [
+      "完成政权过渡的名义程序，结束东晋"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_liusong_001",
+    "figureId": "figure_emperor_liusong_001",
+    "polityId": "liusong",
+    "authorityType": "emperor",
+    "nameZh": "刘裕",
+    "titleZh": "宋武帝",
+    "startYear": 420,
+    "endYear": 422,
+    "eraNames": [
+      "永初"
+    ],
+    "tags": [
+      "开国皇帝"
+    ],
+    "shortDesc": "东晋末起兵北伐，先后平定桓玄与割据势力，掌握朝政后受禅称帝，建立刘宋，奠定南朝初期的政权与军政格局。",
+    "achievements": [
+      "受禅代晋，建立刘宋",
+      "完成多次北伐与整军，稳定江南"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_beiwei_003",
+    "figureId": "figure_emperor_beiwei_003",
+    "polityId": "beiwei",
+    "authorityType": "emperor",
+    "nameZh": "拓跋焘",
+    "titleZh": "北魏太武帝",
+    "startYear": 423,
+    "endYear": 452,
+    "eraNames": [
+      "始光",
+      "神麚",
+      "延和",
+      "太平真君",
+      "正平"
+    ],
+    "tags": [
+      "统一北方"
+    ],
+    "shortDesc": "北魏重要扩张君主，先后灭胡夏、北燕、北凉，基本统一北方。晚年在崔浩等影响下推行“太武灭佛”，政治与宗教政策激烈，终遭宫廷内变身亡。",
+    "achievements": [
+      "灭胡夏、北燕、北凉，完成北方统一",
+      "强化中央军政与边防体系"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_liusong_002",
+    "figureId": "figure_emperor_liusong_002",
+    "polityId": "liusong",
+    "authorityType": "emperor",
+    "nameZh": "刘义符",
+    "titleZh": "宋少帝",
+    "startYear": 423,
+    "endYear": 424,
+    "eraNames": [
+      "景平"
+    ],
+    "tags": [
+      "短命皇帝"
+    ],
+    "shortDesc": "宋武帝长子，继位后政务委于权臣与宗室，朝廷矛盾激化，旋即被徐羡之等以废立之名废黜，刘宋初年政局由此动荡。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_liusong_003",
+    "figureId": "figure_emperor_liusong_003",
+    "polityId": "liusong",
+    "authorityType": "emperor",
+    "nameZh": "刘义隆",
+    "titleZh": "宋文帝",
+    "startYear": 424,
+    "endYear": 453,
+    "eraNames": [
+      "元嘉"
+    ],
+    "tags": [
+      "明主",
+      "文治"
+    ],
+    "shortDesc": "即位后整饬吏治、劝课农桑，史称“元嘉之治”。中后期多次北伐与边防经营并行，因用兵失利与内部矛盾叠加，终被太子刘劭弑杀。",
+    "achievements": [
+      "开创并维持“元嘉之治”",
+      "加强江南行政与财政整顿",
+      "组织多次北伐并强化边防体系"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_huxia_helianchang",
+    "figureId": "figure_huxia_helianchang",
+    "polityId": "huxia",
+    "authorityType": "leader",
+    "nameZh": "赫连昌",
+    "titleZh": "夏国君主",
+    "startYear": 428,
+    "endYear": 431,
+    "eraNames": [],
+    "tags": [
+      "夏国君主"
+    ],
+    "shortDesc": "胡夏末主；431年北魏灭胡夏时为政权代表。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_beiliang_juqumujian",
+    "figureId": "figure_beiliang_juqumujian",
+    "polityId": "beiliang",
+    "authorityType": "leader",
+    "nameZh": "沮渠牧犍",
+    "titleZh": "北凉君主",
+    "startYear": 433,
+    "endYear": 439,
+    "eraNames": [],
+    "tags": [
+      "北凉君主"
+    ],
+    "shortDesc": "北凉末主；439年姑臧失守，北凉终结。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_beiwei_004",
+    "figureId": "figure_emperor_beiwei_004",
+    "polityId": "beiwei",
+    "authorityType": "emperor",
+    "nameZh": "拓跋余",
+    "titleZh": "北魏南安王",
+    "startYear": 452,
+    "endYear": 452,
+    "eraNames": [
+      "承平"
+    ],
+    "tags": [
+      "短命皇帝"
+    ],
+    "shortDesc": "太武帝之子，乘宫廷动荡即位，仅数月即遭宗室与近臣合谋弑杀。其短暂在位反映北魏统一后内部权力结构尚未稳定。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_beiwei_005",
+    "figureId": "figure_emperor_beiwei_005",
+    "polityId": "beiwei",
+    "authorityType": "emperor",
+    "nameZh": "拓跋濬",
+    "titleZh": "北魏文成帝",
+    "startYear": 452,
+    "endYear": 465,
+    "eraNames": [
+      "兴安",
+      "和平"
+    ],
+    "tags": [
+      "复兴佛教"
+    ],
+    "shortDesc": "在位期间纠正太武末年的严酷政策，恢复佛教并整顿朝政。其后期政务多由冯太后参与，北魏由军事扩张转向制度建设，为孝文改革奠基。",
+    "achievements": [
+      "平反与缓和前期严政，恢复社会秩序",
+      "为冯太后与孝文改革提供过渡"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_liusong_004",
+    "figureId": "figure_emperor_liusong_004",
+    "polityId": "liusong",
+    "authorityType": "emperor",
+    "nameZh": "刘劭",
+    "titleZh": "宋元凶",
+    "startYear": 453,
+    "endYear": 453,
+    "eraNames": [
+      "太初"
+    ],
+    "tags": [
+      "弑君",
+      "短命皇帝"
+    ],
+    "shortDesc": "宋文帝长子，因猜忌与宫廷斗争发动政变弑父夺位。其统治失去人心，旋即被弟刘骏起兵讨伐击败并处死，政权更替极为迅速。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_liusong_005",
+    "figureId": "figure_emperor_liusong_005",
+    "polityId": "liusong",
+    "authorityType": "emperor",
+    "nameZh": "刘骏",
+    "titleZh": "宋孝武帝",
+    "startYear": 453,
+    "endYear": 464,
+    "eraNames": [
+      "孝建",
+      "大明"
+    ],
+    "tags": [
+      "平乱"
+    ],
+    "shortDesc": "起兵讨伐刘劭后即位，前期整顿朝政并削弱宗室力量。其后宫廷奢靡与权力斗争加深，政局渐趋不稳，为后续皇室内乱埋下隐患。",
+    "achievements": [
+      "平定刘劭之乱，恢复皇统",
+      "加强中央集权、抑制宗室势力"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_liusong_006",
+    "figureId": "figure_emperor_liusong_006",
+    "polityId": "liusong",
+    "authorityType": "emperor",
+    "nameZh": "刘子业",
+    "titleZh": "宋前废帝",
+    "startYear": 464,
+    "endYear": 465,
+    "eraNames": [
+      "永光",
+      "景和"
+    ],
+    "tags": [
+      "暴君",
+      "被废"
+    ],
+    "shortDesc": "孝武帝之子，少长骄纵，嗣位后诛戮大臣宗室，政治残酷而失控。朝臣与宗室合谋发动宫廷政变，将其废黜并诛杀，史称“前废帝”。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_beiwei_006",
+    "figureId": "figure_emperor_beiwei_006",
+    "polityId": "beiwei",
+    "authorityType": "emperor",
+    "nameZh": "拓跋弘",
+    "titleZh": "北魏献文帝",
+    "startYear": 465,
+    "endYear": 471,
+    "eraNames": [
+      "天安",
+      "皇兴"
+    ],
+    "tags": [
+      "禅位"
+    ],
+    "shortDesc": "年少即位，冯太后临朝辅政，政治逐渐规范化。后主动禅位于太子元宏，自称太上皇，仍参与政事。其时期为孝文帝全面改革提供制度与人事准备。",
+    "achievements": [
+      "配合冯太后推进政治整饬",
+      "禅位安排使改革得以延续"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_liusong_007",
+    "figureId": "figure_emperor_liusong_007",
+    "polityId": "liusong",
+    "authorityType": "emperor",
+    "nameZh": "刘彧",
+    "titleZh": "宋明帝",
+    "startYear": 465,
+    "endYear": 472,
+    "eraNames": [
+      "泰始"
+    ],
+    "tags": [
+      "夺位"
+    ],
+    "shortDesc": "以宗室身份发动政变夺位，统治期间为稳固皇权大规模清洗宗室与异己，虽短期稳定朝局，却严重削弱国力与宗室体系，刘宋由盛转衰。",
+    "achievements": [
+      "在内乱后维持政权基本稳定"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_beiwei_007",
+    "figureId": "figure_emperor_beiwei_007",
+    "polityId": "beiwei",
+    "authorityType": "emperor",
+    "nameZh": "元宏",
+    "titleZh": "北魏孝文帝",
+    "startYear": 471,
+    "endYear": 499,
+    "eraNames": [
+      "延兴",
+      "承明",
+      "太和"
+    ],
+    "tags": [
+      "改革",
+      "迁都"
+    ],
+    "shortDesc": "北魏改革关键君主，迁都洛阳，推行汉化政策，改姓元、易服、通婚并推行禁北语等措施，促进鲜卑贵族转向中原官僚体制，对中国民族融合与制度演进影响深远。",
+    "achievements": [
+      "迁都洛阳，强化对中原的统治",
+      "推行系统性汉化改革，促进民族融合",
+      "配合均田等制度建设，增强国家财政与兵源"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_liusong_008",
+    "figureId": "figure_emperor_liusong_008",
+    "polityId": "liusong",
+    "authorityType": "emperor",
+    "nameZh": "刘昱",
+    "titleZh": "宋后废帝",
+    "startYear": 472,
+    "endYear": 477,
+    "eraNames": [
+      "元徽"
+    ],
+    "tags": [
+      "短命皇帝",
+      "被废"
+    ],
+    "shortDesc": "明帝幼子，少帝位下权臣专政。后期与辅政集团冲突加剧，萧道成等把持军政，最终被逼废杀。其在位时期，刘宋政治已难以自持。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_liusong_009",
+    "figureId": "figure_emperor_liusong_009",
+    "polityId": "liusong",
+    "authorityType": "emperor",
+    "nameZh": "刘准",
+    "titleZh": "宋顺帝",
+    "startYear": 477,
+    "endYear": 479,
+    "eraNames": [
+      "升明"
+    ],
+    "tags": [
+      "禅让"
+    ],
+    "shortDesc": "在萧道成拥立下即位，实权尽归齐王。两年后被迫禅让，刘宋灭亡。其短暂在位标志南朝政权由刘宋转入萧齐。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_nanqi_001",
+    "figureId": "figure_emperor_nanqi_001",
+    "polityId": "nanqi",
+    "authorityType": "emperor",
+    "nameZh": "萧道成",
+    "titleZh": "齐高帝",
+    "startYear": 479,
+    "endYear": 482,
+    "eraNames": [
+      "建元"
+    ],
+    "tags": [
+      "开国皇帝"
+    ],
+    "shortDesc": "出身刘宋将领，掌控禁军与朝政后逼迫宋顺帝禅让，建立南齐。其统治以稳固新朝、安抚士族与整饬军政为主，为永明时期奠基。",
+    "achievements": [
+      "受禅代宋，建立南齐",
+      "整肃禁军与官僚体系，稳定江南"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_nanqi_002",
+    "figureId": "figure_emperor_nanqi_002",
+    "polityId": "nanqi",
+    "authorityType": "emperor",
+    "nameZh": "萧赜",
+    "titleZh": "齐武帝",
+    "startYear": 482,
+    "endYear": 493,
+    "eraNames": [
+      "永明"
+    ],
+    "tags": [
+      "文治"
+    ],
+    "shortDesc": "在位时政治相对清明，重视吏治与经济，史称“永明之治”。同时对外保持防御态势、对内笼络士族与文化人才，使南齐国力达到鼎盛。",
+    "achievements": [
+      "开创“永明之治”",
+      "推动南齐文化与学术风气"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_nanqi_003",
+    "figureId": "figure_emperor_nanqi_003",
+    "polityId": "nanqi",
+    "authorityType": "emperor",
+    "nameZh": "萧昭业",
+    "titleZh": "齐郁林王",
+    "startYear": 493,
+    "endYear": 494,
+    "eraNames": [
+      "隆昌"
+    ],
+    "tags": [
+      "短命皇帝"
+    ],
+    "shortDesc": "齐武帝孙，继位后年少骄纵，政事废弛。宗室萧鸾把持朝权并发动政变将其废杀，南齐由盛转衰的权力斗争由此加速。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_nanqi_004",
+    "figureId": "figure_emperor_nanqi_004",
+    "polityId": "nanqi",
+    "authorityType": "emperor",
+    "nameZh": "萧昭文",
+    "titleZh": "齐海陵王",
+    "startYear": 494,
+    "endYear": 494,
+    "eraNames": [
+      "延兴"
+    ],
+    "tags": [
+      "傀儡皇帝",
+      "短命皇帝"
+    ],
+    "shortDesc": "被萧鸾拥立以行废立之实，实权尽归权臣。即位不久即遭废黜并被害，显示南齐皇位已成为宗室权力斗争的工具。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_nanqi_005",
+    "figureId": "figure_emperor_nanqi_005",
+    "polityId": "nanqi",
+    "authorityType": "emperor",
+    "nameZh": "萧鸾",
+    "titleZh": "齐明帝",
+    "startYear": 494,
+    "endYear": 498,
+    "eraNames": [
+      "建武",
+      "永泰"
+    ],
+    "tags": [
+      "夺位"
+    ],
+    "shortDesc": "通过废立掌权即位，广泛诛杀宗室以稳固皇位，朝廷气氛严酷。其统治虽暂时集中权力，却加深内部恐惧与裂痕，为东昏侯时期的崩坏埋下伏笔。",
+    "achievements": [
+      "强化中央控制、压制宗室割据"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_nanqi_006",
+    "figureId": "figure_emperor_nanqi_006",
+    "polityId": "nanqi",
+    "authorityType": "emperor",
+    "nameZh": "萧宝卷",
+    "titleZh": "齐东昏侯",
+    "startYear": 498,
+    "endYear": 501,
+    "eraNames": [
+      "永元"
+    ],
+    "tags": [
+      "暴君"
+    ],
+    "shortDesc": "性情残虐，信任佞幸，滥杀大臣并大兴土木，激起各地反叛。萧衍等藩镇起兵讨伐，宫中政变后被杀，南齐统治随之瓦解。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_beiwei_008",
+    "figureId": "figure_emperor_beiwei_008",
+    "polityId": "beiwei",
+    "authorityType": "emperor",
+    "nameZh": "元恪",
+    "titleZh": "北魏宣武帝",
+    "startYear": 499,
+    "endYear": 515,
+    "eraNames": [
+      "景明",
+      "正始",
+      "永平",
+      "延昌"
+    ],
+    "tags": [
+      "守成"
+    ],
+    "shortDesc": "承接孝文改革成果，继续以洛阳为中心治理北魏。其时对南朝与北方边境多有征伐，政局总体稳定，但宗室与外戚权力增长，埋下后期内乱因素。",
+    "achievements": [
+      "维持孝文改革后的制度运行",
+      "组织对南朝的战争与边防经营"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_nanqi_007",
+    "figureId": "figure_emperor_nanqi_007",
+    "polityId": "nanqi",
+    "authorityType": "emperor",
+    "nameZh": "萧宝融",
+    "titleZh": "齐和帝",
+    "startYear": 501,
+    "endYear": 502,
+    "eraNames": [
+      "中兴"
+    ],
+    "tags": [
+      "末帝",
+      "禅让"
+    ],
+    "shortDesc": "在萧衍拥立下即位以号召讨东昏侯，政权实为梁王所控。次年被迫禅让，南齐灭亡，南朝进入梁代。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_xiaoyan_forces",
+    "figureId": "figure_xiaoyan_forces",
+    "polityId": "xiaoyan_regime",
+    "authorityType": "leader",
+    "nameZh": "萧衍",
+    "titleZh": "讨齐军政领袖",
+    "startYear": 501,
+    "endYear": 502,
+    "eraNames": [],
+    "tags": [
+      "讨齐军政领袖"
+    ],
+    "shortDesc": "自襄阳起兵讨齐，502年受禅建立梁。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_nanliang_001",
+    "figureId": "figure_emperor_nanliang_001",
+    "polityId": "nanliang",
+    "authorityType": "emperor",
+    "nameZh": "萧衍",
+    "titleZh": "梁武帝",
+    "startYear": 502,
+    "endYear": 549,
+    "eraNames": [
+      "天监",
+      "普通",
+      "大通",
+      "中大通",
+      "大同",
+      "中大同",
+      "太清"
+    ],
+    "tags": [
+      "开国皇帝",
+      "崇佛"
+    ],
+    "shortDesc": "以藩镇起兵平齐乱后受禅建梁，长期在位，推行宽政与文治，重用士族名臣。晚年笃信佛教、财政军备渐弛，终引发侯景之乱，建康陷落。",
+    "achievements": [
+      "受禅建梁，维持南朝较长期稳定",
+      "提倡文教与学术，形成梁代文化高峰",
+      "推行部分政务与赋役整饬"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_beiwei_009",
+    "figureId": "figure_emperor_beiwei_009",
+    "polityId": "beiwei",
+    "authorityType": "emperor",
+    "nameZh": "元诩",
+    "titleZh": "北魏孝明帝",
+    "startYear": 515,
+    "endYear": 528,
+    "eraNames": [
+      "熙平",
+      "神龟",
+      "正光",
+      "孝昌",
+      "武泰"
+    ],
+    "tags": [
+      "外戚专政"
+    ],
+    "shortDesc": "幼年即位，胡太后临朝，宫廷外戚与宦官势力膨胀。地方矛盾激化，六镇起义爆发并迅速蔓延，北魏统治基础动摇，终致河阴之变与分裂危机。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_six_garrisons_poliuhan",
+    "figureId": "figure_six_garrisons_poliuhan",
+    "polityId": "six_garrison_rebels",
+    "authorityType": "leader",
+    "nameZh": "破六韩拔陵",
+    "titleZh": "六镇起义领袖",
+    "startYear": 523,
+    "endYear": 525,
+    "eraNames": [],
+    "tags": [
+      "六镇起义领袖"
+    ],
+    "shortDesc": "六镇起义的重要领袖之一；该任期只表达起事阶段。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_beiwei_010",
+    "figureId": "figure_emperor_beiwei_010",
+    "polityId": "beiwei",
+    "authorityType": "emperor",
+    "nameZh": "元子攸",
+    "titleZh": "北魏孝庄帝",
+    "startYear": 528,
+    "endYear": 530,
+    "eraNames": [
+      "建义",
+      "永安"
+    ],
+    "tags": [
+      "权臣内斗"
+    ],
+    "shortDesc": "在尔朱荣支持下即位，依靠军阀集团平定部分叛乱。后试图摆脱尔朱氏控制而诛尔朱荣，引发更大内战，最终被尔朱兆所杀，北魏乱局难收。",
+    "achievements": [
+      "诛杀尔朱荣，试图重整皇权（未果）"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_erzhu_rong",
+    "figureId": "figure_erzhu_rong",
+    "polityId": "erzhu_regime",
+    "authorityType": "leader",
+    "nameZh": "尔朱荣",
+    "titleZh": "晋阳军政领袖",
+    "startYear": 528,
+    "endYear": 530,
+    "eraNames": [],
+    "tags": [
+      "晋阳军政领袖"
+    ],
+    "shortDesc": "河阴之变后控制北魏朝廷的权臣、军阀。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_erzhu_zhao",
+    "figureId": "figure_erzhu_zhao",
+    "polityId": "erzhu_regime",
+    "authorityType": "leader",
+    "nameZh": "尔朱兆",
+    "titleZh": "尔朱氏军政领袖",
+    "startYear": 530,
+    "endYear": 532,
+    "eraNames": [],
+    "tags": [
+      "尔朱氏军政领袖"
+    ],
+    "shortDesc": "尔朱荣死后参与尔朱氏军政集团的争衡。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_beiwei_011",
+    "figureId": "figure_emperor_beiwei_011",
+    "polityId": "beiwei",
+    "authorityType": "emperor",
+    "nameZh": "元恭",
+    "titleZh": "北魏节闵帝",
+    "startYear": 531,
+    "endYear": 532,
+    "eraNames": [
+      "普泰"
+    ],
+    "tags": [
+      "傀儡皇帝"
+    ],
+    "shortDesc": "尔朱氏拥立以控制朝政，面对各地起兵与军阀割据无力回天。高欢反尔朱势力崛起后，其被废并遇害，北魏皇统进一步分裂。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_beiwei_012",
+    "figureId": "figure_emperor_beiwei_012",
+    "polityId": "beiwei",
+    "authorityType": "emperor",
+    "nameZh": "元朗",
+    "titleZh": "北魏安定王",
+    "startYear": 531,
+    "endYear": 532,
+    "eraNames": [
+      "中兴"
+    ],
+    "tags": [
+      "短命皇帝",
+      "傀儡皇帝"
+    ],
+    "shortDesc": "在北魏内战中被高欢势力推举以号召关东，随后又被迫禅位于元修。其短暂在位体现皇位成为军阀合法性工具，政局走向东西分裂。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_beiwei_013",
+    "figureId": "figure_emperor_beiwei_013",
+    "polityId": "beiwei",
+    "authorityType": "emperor",
+    "nameZh": "元修",
+    "titleZh": "北魏孝武帝",
+    "startYear": 532,
+    "endYear": 534,
+    "eraNames": [
+      "永熙"
+    ],
+    "tags": [
+      "北魏末帝"
+    ],
+    "shortDesc": "在高欢扶立下即位，后因不甘受制转投关中宇文泰，引发高欢西征。534年出奔长安后被宇文泰毒杀，北魏正式分裂为东魏与西魏。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_gaohuan",
+    "figureId": "figure_gaohuan",
+    "polityId": "gaohuan_regime",
+    "authorityType": "leader",
+    "nameZh": "高欢",
+    "titleZh": "晋阳军政领袖",
+    "startYear": 532,
+    "endYear": 534,
+    "eraNames": [],
+    "tags": [
+      "晋阳军政领袖"
+    ],
+    "shortDesc": "532年崛起并拥立元修，东魏建立前掌握关东军政。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_dongwei_001",
+    "figureId": "figure_emperor_dongwei_001",
+    "polityId": "dongwei",
+    "authorityType": "emperor",
+    "nameZh": "元善见",
+    "titleZh": "东魏孝静帝",
+    "startYear": 534,
+    "endYear": 550,
+    "eraNames": [
+      "天平",
+      "元象",
+      "兴和",
+      "武定"
+    ],
+    "tags": [
+      "傀儡皇帝"
+    ],
+    "shortDesc": "北魏分裂后被高欢拥立为帝，东魏政权实由高氏军阀控制。其在位期间与西魏长期征战，最终被高洋逼迫禅让，东魏为北齐所取代。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_xiwei_yuwentai_transition",
+    "figureId": "xiwei_yuwentai",
+    "polityId": "xiwei",
+    "authorityType": "leader",
+    "nameZh": "宇文泰",
+    "titleZh": "关中军政领袖",
+    "startYear": 534,
+    "endYear": 535,
+    "eraNames": [],
+    "tags": [
+      "关中军政领袖"
+    ],
+    "shortDesc": "534年孝武帝西走后控制关中军政，535年拥立西魏文帝前的过渡任期。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_xiwei_001",
+    "figureId": "figure_emperor_xiwei_001",
+    "polityId": "xiwei",
+    "authorityType": "emperor",
+    "nameZh": "元宝炬",
+    "titleZh": "西魏文帝",
+    "startYear": 535,
+    "endYear": 551,
+    "eraNames": [
+      "大统"
+    ],
+    "tags": [
+      "傀儡皇帝"
+    ],
+    "shortDesc": "孝武帝出奔关中后由宇文泰拥立，西魏政权以关中为根本，军政大权在宇文氏。其时奠立关中府兵体系与对东魏长期对峙格局。",
+    "achievements": [
+      "在宇文泰辅政下稳定关中政权"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_houjing",
+    "figureId": "figure_houjing",
+    "polityId": "houjing_regime",
+    "authorityType": "leader",
+    "nameZh": "侯景",
+    "titleZh": "叛军与建康僭位领袖",
+    "startYear": 548,
+    "endYear": 552,
+    "eraNames": [],
+    "tags": [
+      "叛军与建康僭位领袖"
+    ],
+    "shortDesc": "548年起兵围建康，551年在建康僭位。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_nanliang_002",
+    "figureId": "figure_emperor_nanliang_002",
+    "polityId": "nanliang",
+    "authorityType": "emperor",
+    "nameZh": "萧纲",
+    "titleZh": "梁简文帝",
+    "startYear": 549,
+    "endYear": 551,
+    "eraNames": [
+      "大宝"
+    ],
+    "tags": [
+      "傀儡皇帝"
+    ],
+    "shortDesc": "侯景之乱中被拥立于台城，政令尽受侯景控制。虽以文才著称，却难以挽回梁朝颓势，后被侯景废杀，建康局势进一步失控。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_beiqi_001",
+    "figureId": "figure_emperor_beiqi_001",
+    "polityId": "beiqi",
+    "authorityType": "emperor",
+    "nameZh": "高洋",
+    "titleZh": "北齐文宣帝",
+    "startYear": 550,
+    "endYear": 559,
+    "eraNames": [
+      "天保"
+    ],
+    "tags": [
+      "开国皇帝"
+    ],
+    "shortDesc": "高欢之子，逼东魏孝静帝禅让建北齐。其前期整顿吏治、强化军备，国力较盛；后期性情暴烈，刑政严酷。北齐制度与军政基础多成于此时。",
+    "achievements": [
+      "废东魏建北齐，确立高氏统治",
+      "整顿官制与军备，增强北方实力"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_nanliang_003",
+    "figureId": "figure_emperor_nanliang_003",
+    "polityId": "nanliang",
+    "authorityType": "emperor",
+    "nameZh": "萧栋",
+    "titleZh": "梁豫章王",
+    "startYear": 551,
+    "endYear": 551,
+    "eraNames": [
+      "天正"
+    ],
+    "tags": [
+      "短命皇帝",
+      "傀儡皇帝"
+    ],
+    "shortDesc": "侯景废简文帝后另立萧栋以图名义，实权仍在叛军之手。即位数月即被逼退位并遇害，梁朝皇统名存实亡。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_xiwei_002",
+    "figureId": "figure_emperor_xiwei_002",
+    "polityId": "xiwei",
+    "authorityType": "emperor",
+    "nameZh": "元钦",
+    "titleZh": "西魏废帝",
+    "startYear": 551,
+    "endYear": 554,
+    "eraNames": [
+      "大统"
+    ],
+    "tags": [
+      "被废"
+    ],
+    "shortDesc": "继位后试图摆脱宇文泰控制，激化君臣矛盾。最终被宇文泰废黜并杀，显示西魏皇权已被关中军政集团架空，为北周取代西魏埋下伏笔。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_nanliang_004",
+    "figureId": "figure_emperor_nanliang_004",
+    "polityId": "nanliang",
+    "authorityType": "emperor",
+    "nameZh": "萧绎",
+    "titleZh": "梁元帝",
+    "startYear": 552,
+    "endYear": 555,
+    "eraNames": [
+      "承圣"
+    ],
+    "tags": [
+      "迁都江陵"
+    ],
+    "shortDesc": "侯景败亡后在江陵即位，试图重建梁室，但与西魏、陈霸先等势力矛盾交织。554年江陵陷落被俘，梁元帝遇害，南朝格局由此重组。",
+    "achievements": [
+      "联合诸军平定侯景余部"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_turkic_muqan",
+    "figureId": "figure_turkic_muqan",
+    "polityId": "turkic_khaganate",
+    "authorityType": "leader",
+    "nameZh": "木杆可汗",
+    "titleZh": "突厥可汗",
+    "startYear": 553,
+    "endYear": 572,
+    "eraNames": [],
+    "tags": [
+      "突厥可汗"
+    ],
+    "shortDesc": "突厥强盛时期的可汗；北齐与突厥互市和亲时的草原政权领袖。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_xiwei_003",
+    "figureId": "figure_emperor_xiwei_003",
+    "polityId": "xiwei",
+    "authorityType": "emperor",
+    "nameZh": "元廓",
+    "titleZh": "西魏恭帝",
+    "startYear": 554,
+    "endYear": 557,
+    "eraNames": [
+      "大统"
+    ],
+    "tags": [
+      "末帝",
+      "禅让"
+    ],
+    "shortDesc": "宇文泰死后，宇文护继续控制朝政。557年宇文觉受禅建周，西魏灭亡。恭帝短暂在位反映关中政权已完成由皇统向宇文氏的过渡。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_nanliang_005",
+    "figureId": "figure_emperor_nanliang_005",
+    "polityId": "nanliang",
+    "authorityType": "emperor",
+    "nameZh": "萧方智",
+    "titleZh": "梁敬帝",
+    "startYear": 555,
+    "endYear": 557,
+    "eraNames": [
+      "绍泰",
+      "太平"
+    ],
+    "tags": [
+      "末帝",
+      "禅让"
+    ],
+    "shortDesc": "在陈霸先、王僧辩等拥立下复返建康称帝，实权为将相所掌。陈霸先后废梁自立，敬帝被迫禅让，梁朝在江南终结。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_beizhou_001",
+    "figureId": "figure_emperor_beizhou_001",
+    "polityId": "beizhou",
+    "authorityType": "emperor",
+    "nameZh": "宇文觉",
+    "titleZh": "北周孝闵帝",
+    "startYear": 557,
+    "endYear": 557,
+    "eraNames": [
+      "武成"
+    ],
+    "tags": [
+      "开国",
+      "短命皇帝"
+    ],
+    "shortDesc": "宇文泰之子，受禅取代西魏建立北周，但军政实权为宇文护所掌。即位不久试图夺权失败，被废杀。北周早期由此进入权臣专政格局。",
+    "achievements": [
+      "受禅建周，完成关中政权更替"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_beizhou_002",
+    "figureId": "figure_emperor_beizhou_002",
+    "polityId": "beizhou",
+    "authorityType": "emperor",
+    "nameZh": "宇文毓",
+    "titleZh": "北周明帝",
+    "startYear": 557,
+    "endYear": 560,
+    "eraNames": [
+      "武成"
+    ],
+    "tags": [
+      "权臣专政"
+    ],
+    "shortDesc": "在宇文护控制下即位，试图以宽和政策安抚关中与边境。其治国意愿较强，但受制于权臣与外部压力，未及展开大规模改革即早逝。",
+    "achievements": [
+      "维持新朝秩序并安抚关中"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_nanchen_001",
+    "figureId": "figure_emperor_nanchen_001",
+    "polityId": "nanchen",
+    "authorityType": "emperor",
+    "nameZh": "陈霸先",
+    "titleZh": "陈武帝",
+    "startYear": 557,
+    "endYear": 559,
+    "eraNames": [
+      "永定"
+    ],
+    "tags": [
+      "开国皇帝"
+    ],
+    "shortDesc": "梁末名将，平定侯景后掌握军政，通过废梁敬帝受禅建立陈。其在位虽短，但着力整顿军政、安抚士族，使江南政权在动乱后得以再度稳定。",
+    "achievements": [
+      "受禅建陈，重建江南政权",
+      "整编军队与安抚地方，恢复秩序"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_beiqi_002",
+    "figureId": "figure_emperor_beiqi_002",
+    "polityId": "beiqi",
+    "authorityType": "emperor",
+    "nameZh": "高殷",
+    "titleZh": "北齐废帝",
+    "startYear": 559,
+    "endYear": 560,
+    "eraNames": [
+      "乾明"
+    ],
+    "tags": [
+      "被废",
+      "短命皇帝"
+    ],
+    "shortDesc": "文宣帝子，继位年少，朝政为叔父高演所控。后被废为济南王并遭杀害。其在位短促，显示北齐皇权长期受宗室强臣操纵。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_nanchen_002",
+    "figureId": "figure_emperor_nanchen_002",
+    "polityId": "nanchen",
+    "authorityType": "emperor",
+    "nameZh": "陈蒨",
+    "titleZh": "陈文帝",
+    "startYear": 559,
+    "endYear": 566,
+    "eraNames": [
+      "天嘉"
+    ],
+    "tags": [
+      "守成"
+    ],
+    "shortDesc": "陈武帝侄，继位后推行节俭与吏治整顿，减轻赋役，国力有所恢复。对北方保持攻守兼备，陈朝在其统治下相对安定，被视为陈代较有作为之主。",
+    "achievements": [
+      "整顿吏治与财政，恢复国力",
+      "稳定边防并维持对北势力均衡"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_beiqi_003",
+    "figureId": "figure_emperor_beiqi_003",
+    "polityId": "beiqi",
+    "authorityType": "emperor",
+    "nameZh": "高演",
+    "titleZh": "北齐孝昭帝",
+    "startYear": 560,
+    "endYear": 561,
+    "eraNames": [
+      "皇建"
+    ],
+    "tags": [
+      "短命皇帝"
+    ],
+    "shortDesc": "以宗室强势废立而即位，意图整肃朝政、削弱佞幸，旋即病死。其短暂统治虽有修补之意，但难改变北齐内部权力结构失衡。",
+    "achievements": [
+      "尝试整顿吏治、抑制奢靡（未竟）"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_beiqi_004",
+    "figureId": "figure_emperor_beiqi_004",
+    "polityId": "beiqi",
+    "authorityType": "emperor",
+    "nameZh": "高湛",
+    "titleZh": "北齐武成帝",
+    "startYear": 561,
+    "endYear": 565,
+    "eraNames": [
+      "太宁",
+      "河清"
+    ],
+    "tags": [
+      "禅位"
+    ],
+    "shortDesc": "即位后奢侈纵欲，任用宠臣，政治风气转坏。565年禅位于子高纬，自为太上皇仍干预政事。其时期北齐内部腐败加深，为亡国埋伏。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_beizhou_003",
+    "figureId": "figure_emperor_beizhou_003",
+    "polityId": "beizhou",
+    "authorityType": "emperor",
+    "nameZh": "宇文邕",
+    "titleZh": "北周武帝",
+    "startYear": 561,
+    "endYear": 578,
+    "eraNames": [
+      "保定",
+      "天和",
+      "建德",
+      "宣政"
+    ],
+    "tags": [
+      "强主",
+      "统一北方"
+    ],
+    "shortDesc": "诛除宇文护后亲政，整顿军政，强化府兵体系并积极扩张。574—578年推行灭佛政策，整合宗教资源。577年灭北齐统一北方，为隋朝统一奠定基础。",
+    "achievements": [
+      "亲政后整饬军政，强化北周国力",
+      "灭北齐统一北方",
+      "推行灭佛与整合宗教经济资源"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_beiqi_005",
+    "figureId": "figure_emperor_beiqi_005",
+    "polityId": "beiqi",
+    "authorityType": "emperor",
+    "nameZh": "高纬",
+    "titleZh": "北齐后主",
+    "startYear": 565,
+    "endYear": 576,
+    "eraNames": [
+      "天统",
+      "武平"
+    ],
+    "tags": [
+      "亡国"
+    ],
+    "shortDesc": "宠信和士开、冯小怜等，朝政腐败，税役加重，军纪废弛。面对北周进攻连遭败绩，邺城失守后被俘处死。其荒政被视为北齐迅速覆亡的重要原因。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_nanchen_003",
+    "figureId": "figure_emperor_nanchen_003",
+    "polityId": "nanchen",
+    "authorityType": "emperor",
+    "nameZh": "陈伯宗",
+    "titleZh": "陈废帝",
+    "startYear": 566,
+    "endYear": 568,
+    "eraNames": [
+      "光大"
+    ],
+    "tags": [
+      "被废",
+      "短命皇帝"
+    ],
+    "shortDesc": "陈文帝之子，幼年即位，朝政为叔父陈顼所把持。后陈顼发动废立，将其废为临海王。其在位时期政权延续稳定，但皇权名实分离。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_nanchen_004",
+    "figureId": "figure_emperor_nanchen_004",
+    "polityId": "nanchen",
+    "authorityType": "emperor",
+    "nameZh": "陈顼",
+    "titleZh": "陈宣帝",
+    "startYear": 569,
+    "endYear": 582,
+    "eraNames": [
+      "太建"
+    ],
+    "tags": [
+      "中兴"
+    ],
+    "shortDesc": "废立后自立为帝，励精图治，整军经武，多次北伐，收复淮南部分地区，使陈朝国势一度振兴。但与北方强权长期对峙，最终未能改变南弱北强格局。",
+    "achievements": [
+      "整顿军政并推行节俭治国",
+      "北伐争夺淮南，扩大防御纵深"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_beiqi_006",
+    "figureId": "figure_emperor_beiqi_006",
+    "polityId": "beiqi",
+    "authorityType": "emperor",
+    "nameZh": "高恒",
+    "titleZh": "北齐幼主",
+    "startYear": 576,
+    "endYear": 577,
+    "eraNames": [
+      "隆化"
+    ],
+    "tags": [
+      "短命皇帝",
+      "末帝"
+    ],
+    "shortDesc": "高纬退位后被拥立即位，名义上继承北齐，实则无力抗周。577年北周大军攻破邺城，北齐灭亡。其在位象征北齐末期政权已土崩瓦解。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_beizhou_004",
+    "figureId": "figure_emperor_beizhou_004",
+    "polityId": "beizhou",
+    "authorityType": "emperor",
+    "nameZh": "宇文赟",
+    "titleZh": "北周宣帝",
+    "startYear": 578,
+    "endYear": 579,
+    "eraNames": [
+      "大成"
+    ],
+    "tags": [
+      "荒政"
+    ],
+    "shortDesc": "继承统一北方后的北周，却骄纵奢淫、法令反复，频繁变更制度并滥封滥赏，朝政迅速败坏。其早逝后幼主继位，外戚杨坚得以掌握大权。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_beizhou_005",
+    "figureId": "figure_emperor_beizhou_005",
+    "polityId": "beizhou",
+    "authorityType": "emperor",
+    "nameZh": "宇文阐",
+    "titleZh": "北周静帝",
+    "startYear": 579,
+    "endYear": 581,
+    "eraNames": [
+      "大象",
+      "大定"
+    ],
+    "tags": [
+      "末帝",
+      "禅让"
+    ],
+    "shortDesc": "幼年即位，朝政由外戚杨坚控制。581年杨坚受禅建立隋，北周灭亡。其在位是南北朝末期向隋朝统一过渡的关键节点。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_sui_001",
+    "figureId": "figure_emperor_sui_001",
+    "polityId": "sui",
+    "authorityType": "emperor",
+    "nameZh": "杨坚",
+    "titleZh": "隋文帝",
+    "startYear": 581,
+    "endYear": 604,
+    "eraNames": [
+      "开皇",
+      "仁寿"
+    ],
+    "tags": [
+      "开国皇帝",
+      "统一者"
+    ],
+    "shortDesc": "隋朝开国君主，取代北周后完成统一，整饬吏治、轻徭薄赋，开创开皇之治，为隋唐制度奠基。",
+    "achievements": [
+      "代北周建隋并结束长期分裂",
+      "推行均田、租庸调与中央官制整顿",
+      "灭陈统一全国，奠定隋唐一体格局"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_nanchen_005",
+    "figureId": "figure_emperor_nanchen_005",
+    "polityId": "nanchen",
+    "authorityType": "emperor",
+    "nameZh": "陈叔宝",
+    "titleZh": "陈后主",
+    "startYear": 582,
+    "endYear": 589,
+    "eraNames": [
+      "至德",
+      "祯明"
+    ],
+    "tags": [
+      "亡国之君"
+    ],
+    "shortDesc": "在位后期沉湎声色，信用佞幸，政治腐败、军备废弛。隋军南下攻破建康，陈亡入隋。其亡国象征南朝政权终结，结束长期南北对峙。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_goguryeo_yongyang",
+    "figureId": "goguryeo_yongyang",
+    "polityId": "goguryeo",
+    "authorityType": "sovereign",
+    "nameZh": "婴阳王",
+    "titleZh": "高句丽国王",
+    "startYear": 590,
+    "endYear": 618,
+    "eraNames": [],
+    "tags": [
+      "高句丽国王"
+    ],
+    "shortDesc": "隋三征高句丽时的高句丽君主。",
+    "achievements": [
+      "抵御隋军"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_sui_002",
+    "figureId": "figure_emperor_sui_002",
+    "polityId": "sui",
+    "authorityType": "emperor",
+    "nameZh": "杨广",
+    "titleZh": "隋炀帝",
+    "startYear": 604,
+    "endYear": 618,
+    "eraNames": [
+      "大业"
+    ],
+    "tags": [
+      "工程建设",
+      "亡国之君"
+    ],
+    "shortDesc": "隋第二位皇帝，营建东都、开凿大运河并三征高句丽，功业与暴政并存，终致天下大乱、隋室覆亡。",
+    "achievements": [
+      "营建东都洛阳并修筑驰道仓储",
+      "贯通大运河，加强南北转运",
+      "推动科举发展与边疆经营"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_sui_003",
+    "figureId": "figure_emperor_sui_003",
+    "polityId": "sui",
+    "authorityType": "emperor",
+    "nameZh": "杨侑",
+    "titleZh": "隋恭帝",
+    "startYear": 617,
+    "endYear": 618,
+    "eraNames": [
+      "义宁"
+    ],
+    "tags": [
+      "傀儡皇帝",
+      "短命政权"
+    ],
+    "shortDesc": "李渊入关后拥立的傀儡皇帝，名义上承继隋统，实权尽归唐国公集团，不久被迫禅位，隋朝在关中终结。",
+    "achievements": [
+      "名义维系关中隋朝法统过渡"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_li_yuan_rebel",
+    "figureId": "figure_emperor_tang_001",
+    "polityId": "li_yuan_rebel",
+    "authorityType": "leader",
+    "nameZh": "李渊",
+    "titleZh": "太原起兵领袖",
+    "startYear": 617,
+    "endYear": 618,
+    "eraNames": [],
+    "tags": [
+      "太原起兵"
+    ],
+    "shortDesc": "617年发动太原起兵，618年建立唐朝。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_sui_004",
+    "figureId": "figure_emperor_sui_004",
+    "polityId": "sui",
+    "authorityType": "emperor",
+    "nameZh": "杨侗",
+    "titleZh": "皇泰主",
+    "startYear": 618,
+    "endYear": 619,
+    "eraNames": [
+      "皇泰"
+    ],
+    "tags": [
+      "洛阳政权",
+      "短命皇帝"
+    ],
+    "shortDesc": "隋末洛阳政权拥立的皇帝，在群雄并起与瓦岗军、王世充夹击中艰难维系东都朝廷，旋为王世充所废。",
+    "achievements": [
+      "一度维系东都洛阳政权"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_tang_001",
+    "figureId": "figure_emperor_tang_001",
+    "polityId": "tang",
+    "authorityType": "emperor",
+    "nameZh": "李渊",
+    "titleZh": "唐高祖",
+    "startYear": 618,
+    "endYear": 626,
+    "eraNames": [
+      "武德"
+    ],
+    "tags": [
+      "开国皇帝"
+    ],
+    "shortDesc": "唐朝开国皇帝，借隋末群雄并起之机在太原起兵、入关建国，完成北方整合并为贞观时代准备政治基础。",
+    "achievements": [
+      "太原起兵建立唐朝",
+      "基本平定关陇与北方群雄",
+      "沿用隋制并恢复国家秩序"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_tibet_songtsen",
+    "figureId": "figure_tibet_songtsen",
+    "polityId": "tibetan_empire",
+    "authorityType": "sovereign",
+    "nameZh": "松赞干布",
+    "titleZh": "吐蕃赞普",
+    "startYear": 618,
+    "endYear": 650,
+    "eraNames": [],
+    "tags": [],
+    "shortDesc": "文成公主入藏时的吐蕃赞普。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_eastern_turkic_illig",
+    "figureId": "figure_turkic_illig",
+    "polityId": "eastern_turkic",
+    "authorityType": "sovereign",
+    "nameZh": "颉利可汗",
+    "titleZh": "东突厥可汗",
+    "startYear": 620,
+    "endYear": 630,
+    "eraNames": [],
+    "tags": [],
+    "shortDesc": "630年东突厥败亡时的可汗。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_tang_002",
+    "figureId": "figure_emperor_tang_002",
+    "polityId": "tang",
+    "authorityType": "emperor",
+    "nameZh": "李世民",
+    "titleZh": "唐太宗",
+    "startYear": 626,
+    "endYear": 649,
+    "eraNames": [
+      "贞观"
+    ],
+    "tags": [
+      "明君",
+      "盛世开创者"
+    ],
+    "shortDesc": "唐太宗以玄武门之变登基，任贤纳谏、整饬制度、拓展疆域，开创贞观之治，成为中国古代君主政治典范。",
+    "achievements": [
+      "开创贞观之治",
+      "灭东突厥并加强西域经营",
+      "重视纳谏与法制建设"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_baekje_uija",
+    "figureId": "baekje_uija",
+    "polityId": "baekje",
+    "authorityType": "sovereign",
+    "nameZh": "扶余义慈",
+    "titleZh": "百济义慈王",
+    "startYear": 641,
+    "endYear": 660,
+    "eraNames": [],
+    "tags": [
+      "百济"
+    ],
+    "shortDesc": "660年百济覆亡时的国王。",
+    "achievements": [],
+    "note": "泗沘城失守后被俘。"
+  },
+  {
+    "id": "ruler_goguryeo_bojang",
+    "figureId": "goguryeo_bojang",
+    "polityId": "goguryeo",
+    "authorityType": "sovereign",
+    "nameZh": "宝藏王",
+    "titleZh": "高句丽国王",
+    "startYear": 642,
+    "endYear": 668,
+    "eraNames": [],
+    "tags": [
+      "高句丽末王"
+    ],
+    "shortDesc": "645年唐军东征时的高句丽国王。",
+    "achievements": [
+      "维持高句丽末期统治"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_tang_003",
+    "figureId": "figure_emperor_tang_003",
+    "polityId": "tang",
+    "authorityType": "emperor",
+    "nameZh": "李治",
+    "titleZh": "唐高宗",
+    "startYear": 649,
+    "endYear": 683,
+    "eraNames": [
+      "永徽",
+      "显庆",
+      "龙朔",
+      "麟德",
+      "乾封",
+      "总章",
+      "咸亨",
+      "上元",
+      "仪凤",
+      "调露",
+      "永隆",
+      "开耀",
+      "永淳",
+      "弘道"
+    ],
+    "tags": [
+      "守成皇帝"
+    ],
+    "shortDesc": "高宗承继贞观基业，在武后协助下维持国势上升，灭西突厥、扩张版图，前期形成永徽之治，后期朝政渐归中宫。",
+    "achievements": [
+      "延续贞观政治并形成永徽之治",
+      "灭西突厥使唐势力达到西域高峰",
+      "完善律令格式与行政体系"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_western_turkic_helu",
+    "figureId": "figure_turkic_ashina_helu",
+    "polityId": "western_turkic",
+    "authorityType": "sovereign",
+    "nameZh": "阿史那贺鲁",
+    "titleZh": "西突厥可汗",
+    "startYear": 651,
+    "endYear": 657,
+    "eraNames": [],
+    "tags": [],
+    "shortDesc": "657年西突厥败亡时的可汗。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_silla_muyeol",
+    "figureId": "silla_muyeol",
+    "polityId": "silla",
+    "authorityType": "sovereign",
+    "nameZh": "金春秋",
+    "titleZh": "新罗武烈王",
+    "startYear": 654,
+    "endYear": 661,
+    "eraNames": [],
+    "tags": [
+      "新罗"
+    ],
+    "shortDesc": "660年唐罗联军灭百济时的新罗国王。",
+    "achievements": [],
+    "note": "661年由文武王继位。"
+  },
+  {
+    "id": "ruler_silla_munmu",
+    "figureId": "silla_munmu",
+    "polityId": "silla",
+    "authorityType": "sovereign",
+    "nameZh": "金法敏",
+    "titleZh": "新罗文武王",
+    "startYear": 661,
+    "endYear": 681,
+    "eraNames": [],
+    "tags": [
+      "新罗"
+    ],
+    "shortDesc": "唐罗联盟攻灭高句丽时期的新罗国王。",
+    "achievements": [],
+    "note": "668年后与唐的战后秩序冲突不应被倒灌为668年前既成疆界。"
+  },
+  {
+    "id": "emperor_tang_004",
+    "figureId": "figure_emperor_tang_004",
+    "polityId": "tang",
+    "authorityType": "emperor",
+    "nameZh": "李显",
+    "titleZh": "唐中宗",
+    "startYear": 684,
+    "endYear": 684,
+    "eraNames": [
+      "嗣圣"
+    ],
+    "tags": [
+      "第一次即位",
+      "复辟前"
+    ],
+    "shortDesc": "高宗死后即位的中宗第一次在位，试图摆脱武后控制而迅速被废，显示出皇权已被后宫与外戚强力左右。",
+    "achievements": [
+      "象征性延续唐室名义"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_tang_005",
+    "figureId": "figure_emperor_tang_005",
+    "polityId": "tang",
+    "authorityType": "emperor",
+    "nameZh": "李旦",
+    "titleZh": "唐睿宗",
+    "startYear": 684,
+    "endYear": 690,
+    "eraNames": [
+      "文明",
+      "光宅",
+      "垂拱",
+      "永昌",
+      "载初"
+    ],
+    "tags": [
+      "第一次即位",
+      "傀儡皇帝"
+    ],
+    "shortDesc": "睿宗第一次在位时实权尽归武后，皇帝地位虚置，唐朝政治已逐步向武周过渡，是改朝前的重要过渡人物。",
+    "achievements": [
+      "在名义上维系唐朝皇统过渡"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_wuzhou_001",
+    "figureId": "figure_emperor_wuzhou_001",
+    "polityId": "wuzhou",
+    "authorityType": "emperor",
+    "nameZh": "武曌",
+    "titleZh": "则天大圣皇帝",
+    "startYear": 690,
+    "endYear": 705,
+    "eraNames": [
+      "光宅",
+      "垂拱",
+      "永昌",
+      "载初",
+      "天授",
+      "如意",
+      "长寿",
+      "延载",
+      "证圣",
+      "天册万岁",
+      "万岁登封",
+      "万岁通天",
+      "神功",
+      "圣历",
+      "久视",
+      "大足",
+      "长安",
+      "神龙"
+    ],
+    "tags": [
+      "女皇帝",
+      "改朝建周"
+    ],
+    "shortDesc": "武则天废唐称帝，改国号周，崇尚吏治与科举，重用酷吏亦广开言路，是中国历史上唯一正式称帝的女皇帝。",
+    "achievements": [
+      "正式称帝建立武周",
+      "发展科举并提升寒门入仕机会",
+      "经营东都洛阳并维持帝国运行"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_tang_006",
+    "figureId": "figure_emperor_tang_006",
+    "polityId": "tang",
+    "authorityType": "emperor",
+    "nameZh": "李显",
+    "titleZh": "唐中宗",
+    "startYear": 705,
+    "endYear": 710,
+    "eraNames": [
+      "神龙",
+      "景龙"
+    ],
+    "tags": [
+      "第二次即位",
+      "复辟皇帝"
+    ],
+    "shortDesc": "神龙政变后复位的中宗，朝政受韦后、武三思等势力牵制，政治败坏加剧，最终为宫廷政变埋下伏笔。",
+    "achievements": [
+      "恢复唐朝国号与李唐皇统",
+      "结束武周正式统治"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_tang_007",
+    "figureId": "figure_emperor_tang_007",
+    "polityId": "tang",
+    "authorityType": "emperor",
+    "nameZh": "李重茂",
+    "titleZh": "唐少帝",
+    "startYear": 710,
+    "endYear": 710,
+    "eraNames": [
+      "唐隆"
+    ],
+    "tags": [
+      "短命皇帝"
+    ],
+    "shortDesc": "中宗死后由韦后拥立，旋即遭唐隆政变推翻，在位极短，成为唐中期宫廷政争剧烈的标志性人物。",
+    "achievements": [
+      "无实质性政绩，反映韦后乱政局势"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_tang_008",
+    "figureId": "figure_emperor_tang_008",
+    "polityId": "tang",
+    "authorityType": "emperor",
+    "nameZh": "李旦",
+    "titleZh": "唐睿宗",
+    "startYear": 710,
+    "endYear": 712,
+    "eraNames": [
+      "景云",
+      "太极",
+      "延和"
+    ],
+    "tags": [
+      "第二次即位",
+      "过渡皇帝"
+    ],
+    "shortDesc": "唐隆政变后再次即位，诛除韦氏集团，重建唐室秩序，后主动让位于李隆基，为开元盛世开启政治条件。",
+    "achievements": [
+      "平定韦后集团与宫廷乱局",
+      "为李隆基即位与改革奠定基础"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_tang_009",
+    "figureId": "figure_emperor_tang_009",
+    "polityId": "tang",
+    "authorityType": "emperor",
+    "nameZh": "李隆基",
+    "titleZh": "唐玄宗",
+    "startYear": 712,
+    "endYear": 756,
+    "eraNames": [
+      "先天",
+      "开元",
+      "天宝"
+    ],
+    "tags": [
+      "盛世君主",
+      "由盛转衰"
+    ],
+    "shortDesc": "玄宗前期开创开元盛世，政治清明、文化繁荣，后期宠信奸相与节度使，终酿安史之乱，使唐朝由盛转衰。",
+    "achievements": [
+      "开创开元盛世",
+      "推动经济文化与对外交往繁荣",
+      "前期整顿吏治和财政兵制"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_abbasid_al_saffah",
+    "figureId": "abbasid_al_saffah",
+    "polityId": "abbasid_caliphate",
+    "authorityType": "sovereign",
+    "nameZh": "阿布·阿拔斯",
+    "titleZh": "阿拔斯哈里发",
+    "startYear": 750,
+    "endYear": 754,
+    "eraNames": [],
+    "tags": [],
+    "shortDesc": "怛罗斯之战时的阿拔斯哈里发。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_tang_010",
+    "figureId": "figure_emperor_tang_010",
+    "polityId": "tang",
+    "authorityType": "emperor",
+    "nameZh": "李亨",
+    "titleZh": "唐肃宗",
+    "startYear": 756,
+    "endYear": 762,
+    "eraNames": [
+      "至德",
+      "乾元",
+      "上元"
+    ],
+    "tags": [
+      "中兴之主"
+    ],
+    "shortDesc": "肃宗在安史之乱最危急时于灵武即位，借回纥之援收复两京，但宦官与藩镇势力亦由此坐大，唐室元气大伤。",
+    "achievements": [
+      "在战乱中维系唐朝合法性",
+      "收复长安与洛阳",
+      "组织平叛并稳定关中"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_uyghur_moyanchur",
+    "figureId": "figure_uyghur_moyanchur",
+    "polityId": "uyghur_khaganate",
+    "authorityType": "sovereign",
+    "nameZh": "磨延啜",
+    "titleZh": "回鹘可汗",
+    "startYear": 759,
+    "endYear": 779,
+    "eraNames": [],
+    "tags": [],
+    "shortDesc": "安史之乱后期援唐的回鹘可汗。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_tang_011",
+    "figureId": "figure_emperor_tang_011",
+    "polityId": "tang",
+    "authorityType": "emperor",
+    "nameZh": "李豫",
+    "titleZh": "唐代宗",
+    "startYear": 762,
+    "endYear": 779,
+    "eraNames": [
+      "宝应",
+      "广德",
+      "永泰",
+      "大历"
+    ],
+    "tags": [
+      "战后恢复"
+    ],
+    "shortDesc": "代宗继位后继续平定安史余党并与吐蕃周旋，虽恢复中央名义统治，但藩镇割据与财政困局日趋固定化。",
+    "achievements": [
+      "完成安史之乱最终平定",
+      "维系战后朝廷基本秩序",
+      "推动唐蕃关系阶段性缓和"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_tang_012",
+    "figureId": "figure_emperor_tang_012",
+    "polityId": "tang",
+    "authorityType": "emperor",
+    "nameZh": "李适",
+    "titleZh": "唐德宗",
+    "startYear": 779,
+    "endYear": 805,
+    "eraNames": [
+      "建中",
+      "兴元",
+      "贞元"
+    ],
+    "tags": [
+      "守成皇帝"
+    ],
+    "shortDesc": "德宗试图整顿财政和藩镇，因建中改革与泾原兵变受挫，后期转向姑息，唐朝中央集权进一步削弱。",
+    "achievements": [
+      "推行两税法时代财政整顿延续",
+      "一定程度恢复战后赋税体系",
+      "维持唐朝中后期整体稳定"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_tang_013",
+    "figureId": "figure_emperor_tang_013",
+    "polityId": "tang",
+    "authorityType": "emperor",
+    "nameZh": "李诵",
+    "titleZh": "唐顺宗",
+    "startYear": 805,
+    "endYear": 805,
+    "eraNames": [
+      "永贞"
+    ],
+    "tags": [
+      "短命皇帝",
+      "改革背景"
+    ],
+    "shortDesc": "顺宗即位后支持王叔文集团推行永贞革新，企图抑制宦官和藩镇，但因本人病重与保守势力反扑而迅速失败。",
+    "achievements": [
+      "支持永贞革新尝试整饬政治"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_tang_014",
+    "figureId": "figure_emperor_tang_014",
+    "polityId": "tang",
+    "authorityType": "emperor",
+    "nameZh": "李纯",
+    "titleZh": "唐宪宗",
+    "startYear": 805,
+    "endYear": 820,
+    "eraNames": [
+      "元和"
+    ],
+    "tags": [
+      "中兴皇帝"
+    ],
+    "shortDesc": "宪宗励精图治，积极削平强藩，取得元和中兴成果，中央权威一度回升，是中唐以后最有作为的皇帝之一。",
+    "achievements": [
+      "推动元和中兴",
+      "平定吴元济等强藩",
+      "重振中央威望"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_tibet_ralpachen",
+    "figureId": "figure_tibet_ralpachen",
+    "polityId": "tibetan_empire",
+    "authorityType": "sovereign",
+    "nameZh": "赤祖德赞",
+    "titleZh": "吐蕃赞普",
+    "startYear": 815,
+    "endYear": 841,
+    "eraNames": [],
+    "tags": [],
+    "shortDesc": "唐蕃会盟时期的吐蕃赞普。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_tang_015",
+    "figureId": "figure_emperor_tang_015",
+    "polityId": "tang",
+    "authorityType": "emperor",
+    "nameZh": "李恒",
+    "titleZh": "唐穆宗",
+    "startYear": 820,
+    "endYear": 824,
+    "eraNames": [
+      "长庆"
+    ],
+    "tags": [
+      "享乐君主"
+    ],
+    "shortDesc": "穆宗在位短暂，政治趋向懈弛，虽然延续唐蕃会盟等外交成果，但对藩镇与朝政整顿乏力，中兴势头中断。",
+    "achievements": [
+      "承继长庆会盟外交成果",
+      "维持帝国表面稳定"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_tang_016",
+    "figureId": "figure_emperor_tang_016",
+    "polityId": "tang",
+    "authorityType": "emperor",
+    "nameZh": "李湛",
+    "titleZh": "唐敬宗",
+    "startYear": 824,
+    "endYear": 826,
+    "eraNames": [
+      "宝历"
+    ],
+    "tags": [
+      "短命皇帝"
+    ],
+    "shortDesc": "敬宗年少即位，沉溺游乐，朝廷被宦官与近习操持，最终在宫廷兵变中遇害，显示晚唐皇权日益脆弱。",
+    "achievements": [
+      "无显著政绩"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_tang_017",
+    "figureId": "figure_emperor_tang_017",
+    "polityId": "tang",
+    "authorityType": "emperor",
+    "nameZh": "李昂",
+    "titleZh": "唐文宗",
+    "startYear": 826,
+    "endYear": 840,
+    "eraNames": [
+      "宝历",
+      "大和",
+      "开成"
+    ],
+    "tags": [
+      "受制宦官"
+    ],
+    "shortDesc": "文宗力图诛除宦官并整肃朝纲，却在甘露之变中失败，此后宦官专权更甚，牛李党争亦深刻撕裂士大夫政治。",
+    "achievements": [
+      "尝试抑制宦官专权",
+      "文化教育仍有维持"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_tang_018",
+    "figureId": "figure_emperor_tang_018",
+    "polityId": "tang",
+    "authorityType": "emperor",
+    "nameZh": "李炎",
+    "titleZh": "唐武宗",
+    "startYear": 840,
+    "endYear": 846,
+    "eraNames": [
+      "会昌"
+    ],
+    "tags": [
+      "强势皇帝",
+      "抑佛"
+    ],
+    "shortDesc": "武宗在位时倚重李德裕，阶段性压制藩镇与外患，并发动会昌灭佛，对晚唐财政和宗教格局影响深远。",
+    "achievements": [
+      "会昌中兴倾向明显",
+      "发动会昌灭佛充实财赋",
+      "倚重李德裕整顿边防政务"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_tang_019",
+    "figureId": "figure_emperor_tang_019",
+    "polityId": "tang",
+    "authorityType": "emperor",
+    "nameZh": "李忱",
+    "titleZh": "唐宣宗",
+    "startYear": 846,
+    "endYear": 859,
+    "eraNames": [
+      "大中"
+    ],
+    "tags": [
+      "晚唐中兴"
+    ],
+    "shortDesc": "宣宗勤于听政、整顿吏治，社会经济略有恢复，史称大中之治，是晚唐最后一段较为安定而有生气的时期。",
+    "achievements": [
+      "开创大中之治",
+      "整顿吏治并减轻部分弊政",
+      "恢复部分社会经济秩序"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_tang_020",
+    "figureId": "figure_emperor_tang_020",
+    "polityId": "tang",
+    "authorityType": "emperor",
+    "nameZh": "李漼",
+    "titleZh": "唐懿宗",
+    "startYear": 859,
+    "endYear": 873,
+    "eraNames": [
+      "咸通"
+    ],
+    "tags": [
+      "晚唐衰政"
+    ],
+    "shortDesc": "懿宗在位时奢靡日甚、边患频仍，庞勋起义等民变暴露唐朝财政与军政危机，晚唐衰势加速。",
+    "achievements": [
+      "无显著积极政绩，维持王朝表面运转"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_tang_021",
+    "figureId": "figure_emperor_tang_021",
+    "polityId": "tang",
+    "authorityType": "emperor",
+    "nameZh": "李儇",
+    "titleZh": "唐僖宗",
+    "startYear": 873,
+    "endYear": 888,
+    "eraNames": [
+      "乾符",
+      "广明",
+      "中和",
+      "光启",
+      "文德"
+    ],
+    "tags": [
+      "战乱皇帝"
+    ],
+    "shortDesc": "僖宗时期爆发黄巢起义，长安失守，朝廷流亡蜀中，藩镇与宦官竞起，唐王朝统治根基遭到决定性破坏。",
+    "achievements": [
+      "依靠藩镇勤王勉强延续唐室"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_tang_022",
+    "figureId": "figure_emperor_tang_022",
+    "polityId": "tang",
+    "authorityType": "emperor",
+    "nameZh": "李晔",
+    "titleZh": "唐昭宗",
+    "startYear": 888,
+    "endYear": 904,
+    "eraNames": [
+      "龙纪",
+      "大顺",
+      "景福",
+      "乾宁",
+      "光化",
+      "天复",
+      "天祐"
+    ],
+    "tags": [
+      "末世皇帝"
+    ],
+    "shortDesc": "昭宗试图摆脱宦官与藩镇控制而屡遭挫败，朝廷在朱温、李克用等强藩夹缝中沉浮，最终被朱温弑杀。",
+    "achievements": [
+      "曾尝试恢复皇权并诛杀部分宦官"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_tang_023",
+    "figureId": "figure_emperor_tang_023",
+    "polityId": "tang",
+    "authorityType": "emperor",
+    "nameZh": "李柷",
+    "titleZh": "唐哀帝",
+    "startYear": 904,
+    "endYear": 907,
+    "eraNames": [
+      "天祐"
+    ],
+    "tags": [
+      "亡国之君",
+      "傀儡皇帝"
+    ],
+    "shortDesc": "哀帝为朱温所立，唐廷迁洛后完全失去自主，白马驿之祸及禅代相继发生，标志唐朝最终灭亡。",
+    "achievements": [
+      "无实质政绩，见证唐室终结"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_balhae_daeinseon",
+    "figureId": "figure_balhae_daeinseon",
+    "polityId": "balhae",
+    "authorityType": "sovereign",
+    "nameZh": "大諲譔",
+    "titleZh": "渤海末王",
+    "startYear": 906,
+    "endYear": 926,
+    "eraNames": [],
+    "tags": [
+      "渤海末王"
+    ],
+    "shortDesc": "渤海末代君主；926年渤海为辽所灭。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_houliang_001",
+    "figureId": "figure_emperor_houliang_001",
+    "polityId": "houliang",
+    "authorityType": "emperor",
+    "nameZh": "朱温",
+    "titleZh": "后梁太祖",
+    "startYear": 907,
+    "endYear": 912,
+    "eraNames": [
+      "开平",
+      "乾化"
+    ],
+    "tags": [
+      "开国皇帝"
+    ],
+    "shortDesc": "朱温由黄巢旧将转为唐末强藩，逼唐禅位建立后梁，开启五代分裂局面，但其统治残酷多疑，国祚短促。",
+    "achievements": [
+      "取代唐朝建立后梁",
+      "以汴州为中心重组北方政权",
+      "奠定五代政治格局开端"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_former_shu_wangjian",
+    "figureId": "figure_former_shu_wangjian",
+    "polityId": "former_shu",
+    "authorityType": "sovereign",
+    "nameZh": "王建",
+    "titleZh": "前蜀高祖",
+    "startYear": 907,
+    "endYear": 918,
+    "eraNames": [],
+    "tags": [
+      "前蜀高祖"
+    ],
+    "shortDesc": "前蜀建立者；其国于925年亡于后唐。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_hedong_jin_likeyong",
+    "figureId": "tang_likeyong",
+    "polityId": "hedong_jin_regime",
+    "authorityType": "sovereign",
+    "nameZh": "李克用",
+    "titleZh": "晋王",
+    "startYear": 907,
+    "endYear": 908,
+    "eraNames": [],
+    "tags": [
+      "晋王"
+    ],
+    "shortDesc": "河东晋势力的奠基者；908年卒后由李存勖继承。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_khitan_abaiji",
+    "figureId": "figure_emperor_liao_001",
+    "polityId": "khitan_pre_liao",
+    "authorityType": "sovereign",
+    "nameZh": "耶律阿保机",
+    "titleZh": "契丹可汗",
+    "startYear": 907,
+    "endYear": 915,
+    "eraNames": [],
+    "tags": [
+      "契丹可汗"
+    ],
+    "shortDesc": "916年建辽前统领契丹政权。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_hedong_jin_licunxu",
+    "figureId": "figure_hedong_jin_licunxu",
+    "polityId": "hedong_jin_regime",
+    "authorityType": "sovereign",
+    "nameZh": "李存勖",
+    "titleZh": "晋王",
+    "startYear": 908,
+    "endYear": 923,
+    "eraNames": [],
+    "tags": [
+      "晋王"
+    ],
+    "shortDesc": "继承李克用河东基业，923年灭后梁并建后唐。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_houliang_002",
+    "figureId": "figure_emperor_houliang_002",
+    "polityId": "houliang",
+    "authorityType": "emperor",
+    "nameZh": "朱友珪",
+    "titleZh": "后梁郢王",
+    "startYear": 912,
+    "endYear": 913,
+    "eraNames": [
+      "凤历"
+    ],
+    "tags": [
+      "弑父篡位"
+    ],
+    "shortDesc": "朱友珪弑父即位，政局混乱且不得人心，很快被禁军与宗室推翻，后梁内部统治危机全面暴露。",
+    "achievements": [
+      "无显著政绩"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_houliang_003",
+    "figureId": "figure_emperor_houliang_003",
+    "polityId": "houliang",
+    "authorityType": "emperor",
+    "nameZh": "朱友贞",
+    "titleZh": "后梁末帝",
+    "startYear": 913,
+    "endYear": 923,
+    "eraNames": [
+      "乾化",
+      "贞明",
+      "龙德"
+    ],
+    "tags": [
+      "末代皇帝"
+    ],
+    "shortDesc": "朱友贞即位后与晋王李存勖长期争霸，内政乏力，最终在后唐大军攻入汴梁时自尽，后梁灭亡。",
+    "achievements": [
+      "勉强维持后梁政权十年"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_liao_001",
+    "figureId": "figure_emperor_liao_001",
+    "polityId": "liao",
+    "authorityType": "emperor",
+    "nameZh": "耶律阿保机",
+    "titleZh": "辽太祖",
+    "startYear": 916,
+    "endYear": 926,
+    "eraNames": [
+      "神册",
+      "天赞",
+      "天显"
+    ],
+    "tags": [
+      "开国皇帝"
+    ],
+    "shortDesc": "契丹首领耶律阿保机统一诸部后称帝建国，创立辽朝制度基础，并在东北扩张，灭渤海奠定大国格局。",
+    "achievements": [
+      "建立契丹国并奠定辽朝基础",
+      "灭渤海，扩大东北统治范围",
+      "推动契丹文字创制与北南面官制度形成"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_former_shu_wangyan",
+    "figureId": "figure_former_shu_wangyan",
+    "polityId": "former_shu",
+    "authorityType": "sovereign",
+    "nameZh": "王衍",
+    "titleZh": "前蜀后主",
+    "startYear": 918,
+    "endYear": 925,
+    "eraNames": [],
+    "tags": [
+      "前蜀后主"
+    ],
+    "shortDesc": "前蜀末主；925年后唐入蜀后降。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_houtang_001",
+    "figureId": "figure_emperor_houtang_001",
+    "polityId": "houtang",
+    "authorityType": "emperor",
+    "nameZh": "李存勖",
+    "titleZh": "后唐庄宗",
+    "startYear": 923,
+    "endYear": 926,
+    "eraNames": [
+      "同光"
+    ],
+    "tags": [
+      "统一者"
+    ],
+    "shortDesc": "庄宗继承晋王基业，灭后梁、并吞前蜀，一度恢复北方与西南大部统一，但骄逸失政，旋遭兵变身亡。",
+    "achievements": [
+      "灭后梁建立后唐",
+      "灭前蜀扩大版图",
+      "短暂实现五代初期相对统一"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_houtang_002",
+    "figureId": "figure_emperor_houtang_002",
+    "polityId": "houtang",
+    "authorityType": "emperor",
+    "nameZh": "李嗣源",
+    "titleZh": "后唐明宗",
+    "startYear": 926,
+    "endYear": 933,
+    "eraNames": [
+      "天成",
+      "长兴"
+    ],
+    "tags": [
+      "守成之主"
+    ],
+    "shortDesc": "明宗以兵变入主后唐，较能体恤民力、整顿吏治，史称明宗小康，是五代乱世中较为稳健的一段统治。",
+    "achievements": [
+      "形成明宗小康局面",
+      "注意节俭并稍缓民困",
+      "稳定后唐政局一段时期"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_liao_002",
+    "figureId": "figure_emperor_liao_002",
+    "polityId": "liao",
+    "authorityType": "emperor",
+    "nameZh": "耶律德光",
+    "titleZh": "辽太宗",
+    "startYear": 927,
+    "endYear": 947,
+    "eraNames": [
+      "天显",
+      "会同",
+      "大同"
+    ],
+    "tags": [
+      "扩张君主"
+    ],
+    "shortDesc": "辽太宗继承阿保机事业，乘后晋割让之机取得燕云十六州，并南下入汴，一度直接干预中原王朝更替。",
+    "achievements": [
+      "夺取燕云十六州",
+      "灭后晋并短暂入主开封",
+      "巩固辽朝南下战略优势"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_houtang_003",
+    "figureId": "figure_emperor_houtang_003",
+    "polityId": "houtang",
+    "authorityType": "emperor",
+    "nameZh": "李从厚",
+    "titleZh": "后唐闵帝",
+    "startYear": 933,
+    "endYear": 934,
+    "eraNames": [
+      "应顺"
+    ],
+    "tags": [
+      "短命皇帝"
+    ],
+    "shortDesc": "闵帝继位后无力驾驭军阀宿将，与潞王李从珂冲突迅速激化，兵败出逃后遇害，后唐内乱由此加深。",
+    "achievements": [
+      "无显著政绩"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_houtang_004",
+    "figureId": "figure_emperor_houtang_004",
+    "polityId": "houtang",
+    "authorityType": "emperor",
+    "nameZh": "李从珂",
+    "titleZh": "后唐末帝",
+    "startYear": 934,
+    "endYear": 936,
+    "eraNames": [
+      "清泰"
+    ],
+    "tags": [
+      "末代皇帝"
+    ],
+    "shortDesc": "李从珂以兵变即位，面对石敬瑭联合契丹反叛难以应对，最终洛阳失守自焚，后唐灭亡。",
+    "achievements": [
+      "无力维持后唐统治，见证政权终结"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_houjin_001",
+    "figureId": "figure_emperor_houjin_001",
+    "polityId": "houjin",
+    "authorityType": "emperor",
+    "nameZh": "石敬瑭",
+    "titleZh": "后晋高祖",
+    "startYear": 936,
+    "endYear": 942,
+    "eraNames": [
+      "天福"
+    ],
+    "tags": [
+      "开国皇帝",
+      "依辽建国"
+    ],
+    "shortDesc": "石敬瑭借契丹之力灭后唐建立后晋，以割让燕云十六州为代价，深刻改变中原与北方边防格局。",
+    "achievements": [
+      "建立后晋政权",
+      "取得契丹支持夺取中原",
+      "重塑五代北方政治版图"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_houjin_002",
+    "figureId": "figure_emperor_houjin_002",
+    "polityId": "houjin",
+    "authorityType": "emperor",
+    "nameZh": "石重贵",
+    "titleZh": "后晋出帝",
+    "startYear": 942,
+    "endYear": 947,
+    "eraNames": [
+      "天福",
+      "开运"
+    ],
+    "tags": [
+      "末代皇帝"
+    ],
+    "shortDesc": "石重贵即位后对辽采取强硬姿态，终引发契丹大举南下，后晋覆亡，中原短暂陷入无主与辽军南侵危机。",
+    "achievements": [
+      "尝试摆脱辽的强势控制"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_nantang_lijing",
+    "figureId": "figure_nantang_lijing",
+    "polityId": "nantang",
+    "authorityType": "sovereign",
+    "nameZh": "李璟",
+    "titleZh": "南唐元宗",
+    "startYear": 943,
+    "endYear": 961,
+    "eraNames": [
+      "保大",
+      "中兴"
+    ],
+    "tags": [
+      "南唐元宗"
+    ],
+    "shortDesc": "南唐第二代君主；958年在后周军事压力下割让江北十四州。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_houhan_001",
+    "figureId": "figure_emperor_houhan_001",
+    "polityId": "houhan",
+    "authorityType": "emperor",
+    "nameZh": "刘知远",
+    "titleZh": "后汉高祖",
+    "startYear": 947,
+    "endYear": 948,
+    "eraNames": [
+      "天福",
+      "乾祐"
+    ],
+    "tags": [
+      "开国皇帝"
+    ],
+    "shortDesc": "辽军北撤后，刘知远乘机自太原南下建立后汉，重建中原汉人政权，但在位仅一年余即病逝。",
+    "achievements": [
+      "在辽灭后晋后重建中原政权",
+      "建立后汉并稳定开封局势"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_liao_003",
+    "figureId": "figure_emperor_liao_003",
+    "polityId": "liao",
+    "authorityType": "emperor",
+    "nameZh": "耶律阮",
+    "titleZh": "辽世宗",
+    "startYear": 947,
+    "endYear": 951,
+    "eraNames": [
+      "天禄"
+    ],
+    "tags": [
+      "中兴尝试"
+    ],
+    "shortDesc": "辽世宗在位虽短，但重视整饬政治与缓和南北矛盾，是辽初由军事扩张转向秩序重建的重要阶段。",
+    "achievements": [
+      "整顿辽初政局",
+      "尝试协调契丹与汉地治理"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_houhan_002",
+    "figureId": "figure_emperor_houhan_002",
+    "polityId": "houhan",
+    "authorityType": "emperor",
+    "nameZh": "刘承祐",
+    "titleZh": "后汉隐帝",
+    "startYear": 948,
+    "endYear": 950,
+    "eraNames": [
+      "乾祐"
+    ],
+    "tags": [
+      "末代皇帝"
+    ],
+    "shortDesc": "隐帝年轻轻躁，诛杀顾命大臣引发郭威兵变，后汉迅速灭亡，五代政权更替再次加速。",
+    "achievements": [
+      "无显著政绩"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_houzhou_001",
+    "figureId": "figure_emperor_houzhou_001",
+    "polityId": "houzhou",
+    "authorityType": "emperor",
+    "nameZh": "郭威",
+    "titleZh": "后周太祖",
+    "startYear": 951,
+    "endYear": 954,
+    "eraNames": [
+      "广顺",
+      "显德"
+    ],
+    "tags": [
+      "开国皇帝"
+    ],
+    "shortDesc": "郭威以邺都兵变入主中原，建立后周，厉行节俭、整顿军政，为柴荣改革和北宋统一创造关键条件。",
+    "achievements": [
+      "建立后周政权",
+      "裁汰冗费并整顿朝政",
+      "为后续统一奠定基础"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_liao_004",
+    "figureId": "figure_emperor_liao_004",
+    "polityId": "liao",
+    "authorityType": "emperor",
+    "nameZh": "耶律璟",
+    "titleZh": "辽穆宗",
+    "startYear": 951,
+    "endYear": 969,
+    "eraNames": [
+      "应历",
+      "保宁"
+    ],
+    "tags": [
+      "统治松弛"
+    ],
+    "shortDesc": "辽穆宗统治荒怠，政局多有动荡，但辽朝整体统治结构仍得以延续，为后来的景宗、圣宗整顿留下空间。",
+    "achievements": [
+      "维持辽朝基本统治框架"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_houzhou_002",
+    "figureId": "figure_emperor_houzhou_002",
+    "polityId": "houzhou",
+    "authorityType": "emperor",
+    "nameZh": "柴荣",
+    "titleZh": "后周世宗",
+    "startYear": 954,
+    "endYear": 959,
+    "eraNames": [
+      "显德"
+    ],
+    "tags": [
+      "英主",
+      "改革者"
+    ],
+    "shortDesc": "柴荣锐意改革，整顿军政财政，南征北伐屡获成功，是五代最具统一气象的君主，惜英年早逝。",
+    "achievements": [
+      "推行周世宗改革",
+      "三征南唐收复淮南江北",
+      "北伐辽夺取瀛莫等州"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_houzhou_003",
+    "figureId": "figure_emperor_houzhou_003",
+    "polityId": "houzhou",
+    "authorityType": "emperor",
+    "nameZh": "柴宗训",
+    "titleZh": "后周恭帝",
+    "startYear": 959,
+    "endYear": 960,
+    "eraNames": [
+      "显德"
+    ],
+    "tags": [
+      "幼主",
+      "亡国之君"
+    ],
+    "shortDesc": "柴宗训幼年即位，朝政尽归权臣，后周虽仍具实力，却因主少国疑而迅速被赵匡胤取代，王朝终结。",
+    "achievements": [
+      "无实质政绩"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_beisong_001",
+    "figureId": "figure_emperor_beisong_001",
+    "polityId": "beisong",
+    "authorityType": "emperor",
+    "nameZh": "赵匡胤",
+    "titleZh": "宋太祖",
+    "startYear": 960,
+    "endYear": 976,
+    "eraNames": [
+      "建隆",
+      "乾德",
+      "开宝"
+    ],
+    "tags": [
+      "开国皇帝"
+    ],
+    "shortDesc": "北宋开国之君，陈桥兵变后建立宋朝，结束后周政权，推行加强中央集权与整顿军政的基本国策。",
+    "achievements": [
+      "发动陈桥兵变建立北宋",
+      "以杯酒释兵权削弱藩镇和禁军将领权力",
+      "先后灭荆南、后蜀、南汉、南唐，推进统一"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_nantang_liyu",
+    "figureId": "figure_nantang_liyu",
+    "polityId": "nantang",
+    "authorityType": "leader",
+    "nameZh": "李煜",
+    "titleZh": "南唐后主",
+    "startYear": 961,
+    "endYear": 975,
+    "eraNames": [],
+    "tags": [
+      "南唐后主"
+    ],
+    "shortDesc": "南唐末主；975年降宋，南唐终结。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_beihan_liujiyuan",
+    "figureId": "figure_beihan_liujiyuan",
+    "polityId": "beihan",
+    "authorityType": "leader",
+    "nameZh": "刘继元",
+    "titleZh": "北汉君主",
+    "startYear": 968,
+    "endYear": 979,
+    "eraNames": [],
+    "tags": [
+      "北汉君主"
+    ],
+    "shortDesc": "北汉末主；979年太原降宋。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_liao_005",
+    "figureId": "figure_emperor_liao_005",
+    "polityId": "liao",
+    "authorityType": "emperor",
+    "nameZh": "耶律贤",
+    "titleZh": "辽景宗",
+    "startYear": 969,
+    "endYear": 982,
+    "eraNames": [
+      "保宁",
+      "乾亨"
+    ],
+    "tags": [
+      "承前启后"
+    ],
+    "shortDesc": "辽景宗重用汉臣与后族，改善政治秩序；其后期萧太后辅政基础形成，为圣宗时代强盛创造条件。",
+    "achievements": [
+      "整顿辽朝中枢统治",
+      "为圣宗盛世和萧太后临朝奠定基础"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_beisong_002",
+    "figureId": "figure_emperor_beisong_002",
+    "polityId": "beisong",
+    "authorityType": "emperor",
+    "nameZh": "赵光义",
+    "titleZh": "宋太宗",
+    "startYear": 976,
+    "endYear": 997,
+    "eraNames": [
+      "太平兴国",
+      "雍熙",
+      "端拱",
+      "淳化",
+      "至道"
+    ],
+    "tags": [
+      "守成皇帝"
+    ],
+    "shortDesc": "北宋第二位皇帝，继续统一战争并灭北汉，但北伐辽朝受挫，高梁河与雍熙北伐失利影响深远。",
+    "achievements": [
+      "灭北汉，完成中原地区基本统一",
+      "整饬文治，扩大科举与文官体系",
+      "推动全国转入稳定治理阶段"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_liao_006",
+    "figureId": "figure_emperor_liao_006",
+    "polityId": "liao",
+    "authorityType": "emperor",
+    "nameZh": "耶律隆绪",
+    "titleZh": "辽圣宗",
+    "startYear": 982,
+    "endYear": 1031,
+    "eraNames": [
+      "统和",
+      "开泰",
+      "太平"
+    ],
+    "tags": [
+      "盛世皇帝"
+    ],
+    "shortDesc": "辽圣宗时由萧太后辅政并亲政，辽国政治、军事与财政达到高峰，澶渊之盟后宋辽长期对峙而安。",
+    "achievements": [
+      "在圣宗朝形成辽朝鼎盛局面",
+      "推行多项整饬赋税与军政改革",
+      "通过澶渊之盟确立辽宋均势"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_beisong_003",
+    "figureId": "figure_emperor_beisong_003",
+    "polityId": "beisong",
+    "authorityType": "emperor",
+    "nameZh": "赵恒",
+    "titleZh": "宋真宗",
+    "startYear": 997,
+    "endYear": 1022,
+    "eraNames": [
+      "咸平",
+      "景德",
+      "大中祥符",
+      "天禧",
+      "乾兴"
+    ],
+    "tags": [
+      "守成皇帝"
+    ],
+    "shortDesc": "宋真宗在位时宋辽对峙最为紧张，亲征澶州后与辽订立澶渊之盟，北部边局遂长期趋稳。",
+    "achievements": [
+      "亲临澶州稳定军心",
+      "促成澶渊之盟，换取宋辽长期和平",
+      "维持北宋前期经济与财政增长"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_beisong_004",
+    "figureId": "figure_emperor_beisong_004",
+    "polityId": "beisong",
+    "authorityType": "emperor",
+    "nameZh": "赵祯",
+    "titleZh": "宋仁宗",
+    "startYear": 1022,
+    "endYear": 1063,
+    "eraNames": [
+      "天圣",
+      "明道",
+      "景祐",
+      "宝元",
+      "康定",
+      "庆历",
+      "皇祐",
+      "至和",
+      "嘉祐"
+    ],
+    "tags": [
+      "仁政",
+      "文化繁荣"
+    ],
+    "shortDesc": "宋仁宗统治时间长久，政治相对宽和，名臣辈出，但西夏战争与财政积弊并存，庆历新政未竟全功。",
+    "achievements": [
+      "形成庆历时期较活跃的士大夫政治",
+      "在位时欧阳修、范仲淹等名臣活跃",
+      "维持北宋社会经济和文化高度繁荣"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_liao_007",
+    "figureId": "figure_emperor_liao_007",
+    "polityId": "liao",
+    "authorityType": "emperor",
+    "nameZh": "耶律宗真",
+    "titleZh": "辽兴宗",
+    "startYear": 1031,
+    "endYear": 1055,
+    "eraNames": [
+      "景福",
+      "重熙",
+      "清宁"
+    ],
+    "tags": [
+      "守成皇帝"
+    ],
+    "shortDesc": "辽兴宗时期维持宋辽夏三方均势，虽有宫廷与边疆问题，但总体仍处于辽朝中期稳定阶段。",
+    "achievements": [
+      "维持宋辽夏之间相对平衡",
+      "保持辽朝中期国势稳定"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_tangut_li_yuanhao",
+    "figureId": "figure_emperor_xixia_001",
+    "polityId": "tangut_li_regime",
+    "authorityType": "sovereign",
+    "nameZh": "李元昊",
+    "titleZh": "党项首领",
+    "startYear": 1032,
+    "endYear": 1037,
+    "eraNames": [],
+    "tags": [
+      "党项",
+      "建国前"
+    ],
+    "shortDesc": "1038年称帝、国称大夏前，李元昊统领的党项政权阶段。",
+    "achievements": [
+      "主持创制西夏文"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_xixia_001",
+    "figureId": "figure_emperor_xixia_001",
+    "polityId": "xixia",
+    "authorityType": "emperor",
+    "nameZh": "李元昊",
+    "titleZh": "西夏景宗",
+    "startYear": 1038,
+    "endYear": 1048,
+    "eraNames": [
+      "显道",
+      "开运",
+      "广运",
+      "大庆",
+      "天授礼法延祚"
+    ],
+    "tags": [
+      "开国皇帝"
+    ],
+    "shortDesc": "李元昊正式称帝建国，建立西夏国家体制，创制西夏文字，并与宋辽展开长期复杂的战争与外交博弈。",
+    "achievements": [
+      "称帝建国，确立西夏王朝",
+      "创制西夏文字与官制礼法",
+      "在宋夏战争中多次取胜，巩固独立地位"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_xixia_002",
+    "figureId": "figure_emperor_xixia_002",
+    "polityId": "xixia",
+    "authorityType": "emperor",
+    "nameZh": "李谅祚",
+    "titleZh": "西夏毅宗",
+    "startYear": 1048,
+    "endYear": 1067,
+    "eraNames": [
+      "延嗣宁国",
+      "天祐垂圣",
+      "福圣承道"
+    ],
+    "tags": [
+      "少年皇帝"
+    ],
+    "shortDesc": "西夏毅宗幼年即位，母党与贵族势力较强，整体延续与宋辽周旋的格局，保持国家独立存在。",
+    "achievements": [
+      "维持西夏与宋辽之间的均势外交",
+      "延续西夏国家制度运转"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_liao_008",
+    "figureId": "figure_emperor_liao_008",
+    "polityId": "liao",
+    "authorityType": "emperor",
+    "nameZh": "耶律洪基",
+    "titleZh": "辽道宗",
+    "startYear": 1055,
+    "endYear": 1101,
+    "eraNames": [
+      "清宁",
+      "咸雍",
+      "大康",
+      "大安",
+      "寿昌"
+    ],
+    "tags": [
+      "由盛转衰"
+    ],
+    "shortDesc": "辽道宗前期尚称安定，后期因内政腐败、部族矛盾与边防衰弛逐渐转衰，埋下女真崛起后覆亡隐患。",
+    "achievements": [
+      "前期维持辽中后期稳定",
+      "继续完善辽朝礼制与文教"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_beisong_005",
+    "figureId": "figure_emperor_beisong_005",
+    "polityId": "beisong",
+    "authorityType": "emperor",
+    "nameZh": "赵曙",
+    "titleZh": "宋英宗",
+    "startYear": 1063,
+    "endYear": 1067,
+    "eraNames": [
+      "治平"
+    ],
+    "tags": [
+      "过渡皇帝"
+    ],
+    "shortDesc": "宋英宗在位短暂，经历濮议等礼制争议，其朝虽政绩有限，却为神宗时期变法前夕的权力更替阶段。",
+    "achievements": [
+      "完成仁宗至神宗之间的平稳过渡",
+      "处理中枢礼制争议，维持朝局稳定"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_beisong_006",
+    "figureId": "figure_emperor_beisong_006",
+    "polityId": "beisong",
+    "authorityType": "emperor",
+    "nameZh": "赵顼",
+    "titleZh": "宋神宗",
+    "startYear": 1067,
+    "endYear": 1085,
+    "eraNames": [
+      "熙宁",
+      "元丰"
+    ],
+    "tags": [
+      "改革皇帝"
+    ],
+    "shortDesc": "宋神宗锐意图强，任用王安石推行熙宁变法，试图以财赋、兵政和吏治改革解决积贫积弱问题。",
+    "achievements": [
+      "支持王安石变法全面展开",
+      "推进青苗法、免役法、市易法等新法",
+      "强化边防并在西北经营取得部分战果"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_xixia_003",
+    "figureId": "figure_emperor_xixia_003",
+    "polityId": "xixia",
+    "authorityType": "emperor",
+    "nameZh": "李秉常",
+    "titleZh": "西夏惠宗",
+    "startYear": 1067,
+    "endYear": 1086,
+    "eraNames": [
+      "乾道",
+      "天赐礼盛国庆"
+    ],
+    "tags": [
+      "守成皇帝"
+    ],
+    "shortDesc": "西夏惠宗朝在母党梁氏影响下与宋关系多有反复，同时继续经营河西和青唐方向势力平衡。",
+    "achievements": [
+      "维持西夏中期政权稳定",
+      "延续河西走廊控制力"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_beisong_007",
+    "figureId": "figure_emperor_beisong_007",
+    "polityId": "beisong",
+    "authorityType": "emperor",
+    "nameZh": "赵煦",
+    "titleZh": "宋哲宗",
+    "startYear": 1085,
+    "endYear": 1100,
+    "eraNames": [
+      "元祐",
+      "绍圣",
+      "元符"
+    ],
+    "tags": [
+      "党争时期"
+    ],
+    "shortDesc": "宋哲宗前期由高太后临朝，元祐更化废新法；亲政后推行绍圣绍述，再度恢复新法，党争加深。",
+    "achievements": [
+      "亲政后恢复新法，重振神宗政策",
+      "西北军事一度有所推进",
+      "其朝奠定北宋后期新旧党争格局"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_xixia_004",
+    "figureId": "figure_emperor_xixia_004",
+    "polityId": "xixia",
+    "authorityType": "emperor",
+    "nameZh": "李乾顺",
+    "titleZh": "西夏崇宗",
+    "startYear": 1086,
+    "endYear": 1139,
+    "eraNames": [
+      "天仪治平",
+      "天祐民安",
+      "永安",
+      "元德",
+      "正德",
+      "大德"
+    ],
+    "tags": [
+      "盛期君主"
+    ],
+    "shortDesc": "西夏崇宗在位极久，政局较稳，能在宋、辽、金之间灵活外交，西夏国力与文化发展达到相对高峰。",
+    "achievements": [
+      "长期维持西夏独立与边疆安全",
+      "推动佛教文化和西夏文典籍传播",
+      "在宋辽金间灵活周旋"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_beisong_008",
+    "figureId": "figure_emperor_beisong_008",
+    "polityId": "beisong",
+    "authorityType": "emperor",
+    "nameZh": "赵佶",
+    "titleZh": "宋徽宗",
+    "startYear": 1100,
+    "endYear": 1126,
+    "eraNames": [
+      "建中靖国",
+      "崇宁",
+      "大观",
+      "政和",
+      "重和",
+      "宣和"
+    ],
+    "tags": [
+      "艺术皇帝"
+    ],
+    "shortDesc": "宋徽宗艺术造诣极高，朝廷文化空前繁盛，但政治腐败、财政困窘，又因联金灭辽与农民起义而迅速走向危局。",
+    "achievements": [
+      "推动书画、道教与宫廷文化发展",
+      "编修书画谱录并倡导瘦金体",
+      "联金灭辽改变北方政治格局"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_liao_009",
+    "figureId": "figure_emperor_liao_009",
+    "polityId": "liao",
+    "authorityType": "emperor",
+    "nameZh": "耶律延禧",
+    "titleZh": "辽天祚帝",
+    "startYear": 1101,
+    "endYear": 1125,
+    "eraNames": [
+      "乾统",
+      "天庆",
+      "保大"
+    ],
+    "tags": [
+      "亡国之君"
+    ],
+    "shortDesc": "天祚帝在位时辽朝面对女真崛起与内部离叛，无力扭转败局，终在辽金战争中被俘，辽朝灭亡。",
+    "achievements": [
+      "在危亡中组织多次抵抗"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_wanyan_aguda_jurchen",
+    "figureId": "figure_wanyan_aguda_jurchen",
+    "polityId": "wanyan_jurchen_regime",
+    "authorityType": "sovereign",
+    "nameZh": "完颜阿骨打",
+    "titleZh": "都勃极烈",
+    "startYear": 1114,
+    "endYear": 1114,
+    "eraNames": [],
+    "tags": [
+      "女真部族领袖"
+    ],
+    "shortDesc": "1114年以都勃极烈身份统领完颜部女真反辽；次年称帝建金。",
+    "achievements": [
+      "取宁江州"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_jindyn_001",
+    "figureId": "figure_emperor_jindyn_001",
+    "polityId": "jindyn",
+    "authorityType": "emperor",
+    "nameZh": "完颜阿骨打",
+    "titleZh": "金太祖",
+    "startYear": 1115,
+    "endYear": 1123,
+    "eraNames": [
+      "收国",
+      "天辅"
+    ],
+    "tags": [
+      "开国皇帝"
+    ],
+    "shortDesc": "完颜阿骨打统一女真诸部后建金，迅速击败辽朝主力，开创女真政权入主华北的历史新阶段。",
+    "achievements": [
+      "建立金朝",
+      "发动辽金战争并基本奠定灭辽胜局",
+      "整合女真部族与猛安谋克制度"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_songjiang",
+    "figureId": "figure_songjiang",
+    "polityId": "songjiang_rebels",
+    "authorityType": "leader",
+    "nameZh": "宋江",
+    "titleZh": "梁山泊起义领袖",
+    "startYear": 1119,
+    "endYear": 1121,
+    "eraNames": [],
+    "tags": [
+      "梁山泊起义领袖"
+    ],
+    "shortDesc": "北宋末年起事领袖；地图仅表示梁山泊活动核心。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_fangla",
+    "figureId": "figure_fangla",
+    "polityId": "fangla_rebels",
+    "authorityType": "leader",
+    "nameZh": "方腊",
+    "titleZh": "两浙起义领袖",
+    "startYear": 1120,
+    "endYear": 1121,
+    "eraNames": [],
+    "tags": [
+      "两浙起义领袖"
+    ],
+    "shortDesc": "1120年起事，控制与行动范围只以史料明确的核心区表示。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_jindyn_002",
+    "figureId": "figure_emperor_jindyn_002",
+    "polityId": "jindyn",
+    "authorityType": "emperor",
+    "nameZh": "完颜晟",
+    "titleZh": "金太宗",
+    "startYear": 1123,
+    "endYear": 1135,
+    "eraNames": [
+      "天会"
+    ],
+    "tags": [
+      "扩张皇帝"
+    ],
+    "shortDesc": "金太宗继承太祖事业，灭辽后大举南下攻宋，制造靖康之变，使金朝成为北方最强政权。",
+    "achievements": [
+      "完成灭辽",
+      "发动两次南侵并攻陷开封",
+      "建立对华北广大地区的统治"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_beisong_009",
+    "figureId": "figure_emperor_beisong_009",
+    "polityId": "beisong",
+    "authorityType": "emperor",
+    "nameZh": "赵桓",
+    "titleZh": "宋钦宗",
+    "startYear": 1126,
+    "endYear": 1127,
+    "eraNames": [
+      "靖康"
+    ],
+    "tags": [
+      "亡国之君"
+    ],
+    "shortDesc": "宋钦宗即位时金军南下已成大势，朝廷和战失措，终致靖康之变，开封陷落，北宋灭亡。",
+    "achievements": [
+      "在危局中尝试组织汴京守御"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_nansong_001",
+    "figureId": "figure_emperor_nansong_001",
+    "polityId": "nansong",
+    "authorityType": "emperor",
+    "nameZh": "赵构",
+    "titleZh": "宋高宗",
+    "startYear": 1127,
+    "endYear": 1162,
+    "eraNames": [
+      "建炎",
+      "绍兴"
+    ],
+    "tags": [
+      "中兴皇帝"
+    ],
+    "shortDesc": "宋高宗南渡建立南宋，依托长江防线重建朝廷，既有抗金中兴，也因绍兴和议与岳飞之死备受争议。",
+    "achievements": [
+      "南渡重建宋廷，稳定江南政局",
+      "依靠韩世忠、岳飞等将领抵御金军",
+      "通过绍兴和议换取相对稳定局面"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_liuzhengyan",
+    "figureId": "figure_liuzhengyan",
+    "polityId": "miao_liu_rebels",
+    "authorityType": "leader",
+    "nameZh": "刘正彦",
+    "titleZh": "苗刘兵变领袖",
+    "startYear": 1129,
+    "endYear": 1129,
+    "eraNames": [],
+    "tags": [
+      "苗刘兵变领袖"
+    ],
+    "shortDesc": "1129年杭州行在兵变的主导者之一。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_miaofu",
+    "figureId": "figure_miaofu",
+    "polityId": "miao_liu_rebels",
+    "authorityType": "leader",
+    "nameZh": "苗傅",
+    "titleZh": "苗刘兵变领袖",
+    "startYear": 1129,
+    "endYear": 1129,
+    "eraNames": [],
+    "tags": [
+      "苗刘兵变领袖"
+    ],
+    "shortDesc": "1129年杭州行在兵变的主导者之一。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_jindyn_003",
+    "figureId": "figure_emperor_jindyn_003",
+    "polityId": "jindyn",
+    "authorityType": "emperor",
+    "nameZh": "完颜亶",
+    "titleZh": "金熙宗",
+    "startYear": 1135,
+    "endYear": 1149,
+    "eraNames": [
+      "天会",
+      "天眷",
+      "皇统"
+    ],
+    "tags": [
+      "汉化推进"
+    ],
+    "shortDesc": "金熙宗时期继续整合华北统治，吸收中原制度文化，但后期政治猜忌严重，为海陵王篡立埋下伏笔。",
+    "achievements": [
+      "推进金朝中原化制度建设",
+      "巩固华北治理结构"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_xixia_005",
+    "figureId": "figure_emperor_xixia_005",
+    "polityId": "xixia",
+    "authorityType": "emperor",
+    "nameZh": "李仁孝",
+    "titleZh": "西夏仁宗",
+    "startYear": 1139,
+    "endYear": 1193,
+    "eraNames": [
+      "大庆",
+      "人庆",
+      "天盛",
+      "乾祐"
+    ],
+    "tags": [
+      "治世君主"
+    ],
+    "shortDesc": "西夏仁宗统治时间长，重视法典、儒学与佛教，国家制度进一步成熟，被视为西夏相对繁荣稳定的时期。",
+    "achievements": [
+      "形成《天盛律令》等制度成果",
+      "推动儒学、佛教与西夏文文化发展",
+      "维持对河西地区的稳定统治"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_jindyn_004",
+    "figureId": "figure_emperor_jindyn_004",
+    "polityId": "jindyn",
+    "authorityType": "emperor",
+    "nameZh": "完颜亮",
+    "titleZh": "金海陵王",
+    "startYear": 1149,
+    "endYear": 1161,
+    "eraNames": [
+      "天德",
+      "贞元",
+      "正隆"
+    ],
+    "tags": [
+      "迁都改革"
+    ],
+    "shortDesc": "海陵王迁都中都，强化中原统治并谋求统一全国，南征南宋时在采石矶战败，旋即被部下所杀。",
+    "achievements": [
+      "迁都中都，推进统治重心南移",
+      "整合金朝中央机构",
+      "发动大规模南征试图统一天下"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_jindyn_005",
+    "figureId": "figure_emperor_jindyn_005",
+    "polityId": "jindyn",
+    "authorityType": "emperor",
+    "nameZh": "完颜雍",
+    "titleZh": "金世宗",
+    "startYear": 1161,
+    "endYear": 1189,
+    "eraNames": [
+      "大定"
+    ],
+    "tags": [
+      "中兴皇帝"
+    ],
+    "shortDesc": "金世宗在位长期推行节俭务实政策，社会较安，史称大定之治，是金朝政治最稳定、国力最盛阶段。",
+    "achievements": [
+      "开创大定之治",
+      "整顿吏治与财政，恢复社会生产",
+      "缓和民族矛盾并稳定边疆"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_nansong_002",
+    "figureId": "figure_emperor_nansong_002",
+    "polityId": "nansong",
+    "authorityType": "emperor",
+    "nameZh": "赵昚",
+    "titleZh": "宋孝宗",
+    "startYear": 1162,
+    "endYear": 1189,
+    "eraNames": [
+      "隆兴",
+      "乾道",
+      "淳熙"
+    ],
+    "tags": [
+      "励精图治"
+    ],
+    "shortDesc": "宋孝宗被视为南宋最有作为的皇帝，整饬朝政，提倡经世务实，曾发动隆兴北伐，后又与金议和。",
+    "achievements": [
+      "推行一定程度的政治整顿与财政修复",
+      "支持隆兴北伐以图恢复中原",
+      "形成南宋相对清明稳定的淳熙时期"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_jindyn_006",
+    "figureId": "figure_emperor_jindyn_006",
+    "polityId": "jindyn",
+    "authorityType": "emperor",
+    "nameZh": "完颜璟",
+    "titleZh": "金章宗",
+    "startYear": 1189,
+    "endYear": 1208,
+    "eraNames": [
+      "明昌",
+      "承安",
+      "泰和"
+    ],
+    "tags": [
+      "文治皇帝"
+    ],
+    "shortDesc": "金章宗前期承接大定之治，形成明昌之治，礼制文教兴盛，但后期内耗和边防压力渐增，盛极而衰。",
+    "achievements": [
+      "形成明昌之治",
+      "推进章宗改制与礼文制度建设",
+      "促进金代文风与曲辞发展"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_nansong_003",
+    "figureId": "figure_emperor_nansong_003",
+    "polityId": "nansong",
+    "authorityType": "emperor",
+    "nameZh": "赵惇",
+    "titleZh": "宋光宗",
+    "startYear": 1189,
+    "endYear": 1194,
+    "eraNames": [
+      "绍熙"
+    ],
+    "tags": [
+      "短暂在位"
+    ],
+    "shortDesc": "宋光宗在位时间不长，因疾病与宫廷矛盾导致政务多废，最终在孝宗丧礼风波后被迫内禅。",
+    "achievements": [
+      "完成淳熙末年的权力承接"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_xixia_006",
+    "figureId": "figure_emperor_xixia_006",
+    "polityId": "xixia",
+    "authorityType": "emperor",
+    "nameZh": "李纯祐",
+    "titleZh": "西夏桓宗",
+    "startYear": 1193,
+    "endYear": 1206,
+    "eraNames": [
+      "天庆"
+    ],
+    "tags": [
+      "衰落前夕"
+    ],
+    "shortDesc": "西夏桓宗时期内部权力斗争加剧，面对草原新兴势力的压力，西夏开始进入国势转弱阶段。",
+    "achievements": [
+      "维持王朝末期的基本秩序"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_nansong_004",
+    "figureId": "figure_emperor_nansong_004",
+    "polityId": "nansong",
+    "authorityType": "emperor",
+    "nameZh": "赵扩",
+    "titleZh": "宋宁宗",
+    "startYear": 1194,
+    "endYear": 1224,
+    "eraNames": [
+      "庆元",
+      "嘉泰",
+      "开禧",
+      "嘉定"
+    ],
+    "tags": [
+      "权臣政治"
+    ],
+    "shortDesc": "宋宁宗朝先有韩侂胄主持开禧北伐，失败后签订嘉定和议；其时理学复兴，朝局则长期受权臣牵制。",
+    "achievements": [
+      "开禧北伐一度试图恢复故土",
+      "嘉定以后南宋政局短暂趋稳",
+      "理学与士林文化继续发展"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_khwarezmid_muhammad_ii",
+    "figureId": "figure_khwarezmid_muhammad_ii",
+    "polityId": "khwarezmid_empire",
+    "authorityType": "sovereign",
+    "nameZh": "阿拉丁·穆罕默德二世",
+    "titleZh": "花剌子模沙阿",
+    "startYear": 1200,
+    "endYear": 1220,
+    "eraNames": [],
+    "tags": [
+      "花剌子模"
+    ],
+    "shortDesc": "蒙古西征爆发时的花剌子模统治者。",
+    "achievements": [
+      "维持帝国广阔领土"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_xixia_007",
+    "figureId": "figure_emperor_xixia_007",
+    "polityId": "xixia",
+    "authorityType": "emperor",
+    "nameZh": "李安全",
+    "titleZh": "西夏襄宗",
+    "startYear": 1206,
+    "endYear": 1211,
+    "eraNames": [
+      "应天",
+      "皇建"
+    ],
+    "tags": [
+      "末期皇帝"
+    ],
+    "shortDesc": "西夏襄宗在位时蒙古已迅速崛起，西夏对外应对失措，成为成吉思汗持续征伐的重要目标。",
+    "achievements": [
+      "在蒙古压力下维系西夏政权"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_yuan_001",
+    "figureId": "figure_emperor_yuan_001",
+    "polityId": "mongol_empire",
+    "authorityType": "emperor",
+    "nameZh": "铁木真",
+    "titleZh": "成吉思汗",
+    "startYear": 1206,
+    "endYear": 1227,
+    "eraNames": [],
+    "tags": [
+      "开国君主",
+      "蒙古前史"
+    ],
+    "shortDesc": "蒙古诸部统一者与大蒙古国创建者，1206年即成吉思汗，建立横跨欧亚的大征服帝国基础，并奠定后来元朝的政治与军事传统。",
+    "achievements": [
+      "统一蒙古高原诸部，建立大蒙古国",
+      "发动西征，打通欧亚草原交通网络",
+      "确立千户百户等军政编制"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_jindyn_007",
+    "figureId": "figure_emperor_jindyn_007",
+    "polityId": "jindyn",
+    "authorityType": "emperor",
+    "nameZh": "完颜永济",
+    "titleZh": "金卫绍王",
+    "startYear": 1208,
+    "endYear": 1213,
+    "eraNames": [
+      "大安",
+      "崇庆",
+      "至宁"
+    ],
+    "tags": [
+      "衰乱之君"
+    ],
+    "shortDesc": "卫绍王在位时蒙古兴起，金朝边防屡败，野狐岭惨败后中都危急，统治威信迅速崩溃。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_xixia_008",
+    "figureId": "figure_emperor_xixia_008",
+    "polityId": "xixia",
+    "authorityType": "emperor",
+    "nameZh": "李遵顼",
+    "titleZh": "西夏神宗",
+    "startYear": 1211,
+    "endYear": 1223,
+    "eraNames": [
+      "光定"
+    ],
+    "tags": [
+      "蒙古压境"
+    ],
+    "shortDesc": "西夏神宗时蒙古多次南下西征，西夏疲于应付，国力严重消耗，灭亡趋势已不可逆。",
+    "achievements": [
+      "多次组织对蒙古防御"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_jindyn_008",
+    "figureId": "figure_emperor_jindyn_008",
+    "polityId": "jindyn",
+    "authorityType": "emperor",
+    "nameZh": "完颜珣",
+    "titleZh": "金宣宗",
+    "startYear": 1213,
+    "endYear": 1224,
+    "eraNames": [
+      "贞祐",
+      "兴定",
+      "元光"
+    ],
+    "tags": [
+      "南迁皇帝"
+    ],
+    "shortDesc": "金宣宗面对蒙古连年进攻，被迫南迁开封，虽求自保却丧失华北核心区域，使金朝国势急转直下。",
+    "achievements": [
+      "在危局中南迁延续国祚",
+      "尝试重建河南防线"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_xixia_009",
+    "figureId": "figure_emperor_xixia_009",
+    "polityId": "xixia",
+    "authorityType": "emperor",
+    "nameZh": "李德旺",
+    "titleZh": "西夏献宗",
+    "startYear": 1223,
+    "endYear": 1226,
+    "eraNames": [
+      "乾定"
+    ],
+    "tags": [
+      "危亡皇帝"
+    ],
+    "shortDesc": "西夏献宗在位极短，面对蒙古持续围攻与国内凋敝，已无力重振国势，只能勉强支撑残局。",
+    "achievements": [
+      "勉力维持末期政权"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_jindyn_009",
+    "figureId": "figure_emperor_jindyn_009",
+    "polityId": "jindyn",
+    "authorityType": "emperor",
+    "nameZh": "完颜守绪",
+    "titleZh": "金哀宗",
+    "startYear": 1224,
+    "endYear": 1234,
+    "eraNames": [
+      "正大",
+      "开兴",
+      "天兴"
+    ],
+    "tags": [
+      "末世奋战"
+    ],
+    "shortDesc": "金哀宗面对蒙古与南宋夹击，仍力图恢复，辗转于汴京、归德、蔡州等地，最终国亡身殉。",
+    "achievements": [
+      "在极端不利条件下坚持抗蒙十年左右",
+      "努力整顿军政与守城防线"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_nansong_005",
+    "figureId": "figure_emperor_nansong_005",
+    "polityId": "nansong",
+    "authorityType": "emperor",
+    "nameZh": "赵昀",
+    "titleZh": "宋理宗",
+    "startYear": 1224,
+    "endYear": 1264,
+    "eraNames": [
+      "宝庆",
+      "绍定",
+      "端平",
+      "嘉熙",
+      "淳祐",
+      "宝祐",
+      "开庆",
+      "景定"
+    ],
+    "tags": [
+      "晚期转折"
+    ],
+    "shortDesc": "宋理宗朝南宋与蒙古关系急剧变化，先联合灭金，后端平入洛失利，襄阳、鄂州等战事揭开宋元长期战争序幕。",
+    "achievements": [
+      "参与蒙宋联合灭金",
+      "重视理学名教并尊朱熹地位",
+      "其朝成为南宋由守成转入危局的关键时期"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_xixia_010",
+    "figureId": "figure_emperor_xixia_010",
+    "polityId": "xixia",
+    "authorityType": "emperor",
+    "nameZh": "李睍",
+    "titleZh": "西夏末帝",
+    "startYear": 1226,
+    "endYear": 1227,
+    "eraNames": [
+      "宝义"
+    ],
+    "tags": [
+      "亡国之君"
+    ],
+    "shortDesc": "西夏末帝即位时蒙古发动最后打击，兴庆府陷落，西夏王朝于1227年正式灭亡。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_mongol_ogedei",
+    "figureId": "figure_mongol_ogedei",
+    "polityId": "mongol_empire",
+    "authorityType": "leader",
+    "nameZh": "窝阔台",
+    "titleZh": "蒙古大汗",
+    "startYear": 1229,
+    "endYear": 1241,
+    "eraNames": [],
+    "tags": [
+      "蒙古大汗"
+    ],
+    "shortDesc": "蒙宋联合灭金时的蒙古大汗。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_jindyn_010",
+    "figureId": "figure_emperor_jindyn_010",
+    "polityId": "jindyn",
+    "authorityType": "emperor",
+    "nameZh": "完颜承麟",
+    "titleZh": "金末帝",
+    "startYear": 1234,
+    "endYear": 1234,
+    "eraNames": [],
+    "tags": [
+      "亡国之君"
+    ],
+    "shortDesc": "完颜承麟在蔡州城破前夕仓促即位，仅一日即随城陷而亡，成为金朝名义上的最后一位皇帝。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_mongol_mongke",
+    "figureId": "figure_mongol_mongke",
+    "polityId": "mongol_empire",
+    "authorityType": "sovereign",
+    "nameZh": "蒙哥",
+    "titleZh": "蒙古大汗",
+    "startYear": 1251,
+    "endYear": 1259,
+    "eraNames": [],
+    "tags": [
+      "蒙古大汗"
+    ],
+    "shortDesc": "1251—1259年蒙古大汗，发动攻宋战役。",
+    "achievements": [
+      "整顿帝国",
+      "发动攻宋"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_mongol_kublai",
+    "figureId": "figure_mongol_kublai",
+    "polityId": "mongol_empire",
+    "authorityType": "leader",
+    "nameZh": "忽必烈",
+    "titleZh": "蒙古大汗",
+    "startYear": 1260,
+    "endYear": 1271,
+    "eraNames": [],
+    "tags": [
+      "蒙古大汗"
+    ],
+    "shortDesc": "1260年即大汗，1271年定国号为大元；任期不与元朝皇帝任期混写。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_nansong_006",
+    "figureId": "figure_emperor_nansong_006",
+    "polityId": "nansong",
+    "authorityType": "emperor",
+    "nameZh": "赵禥",
+    "titleZh": "宋度宗",
+    "startYear": 1264,
+    "endYear": 1274,
+    "eraNames": [
+      "咸淳"
+    ],
+    "tags": [
+      "晚期皇帝"
+    ],
+    "shortDesc": "宋度宗在位时国势日衰，贾似道专权，边防空虚，襄阳保卫战失败后南宋基本失去战略主动。",
+    "achievements": [
+      "维持末期朝廷运转与财政征发"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_kamakura_hojo_tokimune",
+    "figureId": "figure_kamakura_hojo_tokimune",
+    "polityId": "kamakura_shogunate",
+    "authorityType": "leader",
+    "nameZh": "北条时宗",
+    "titleZh": "镰仓幕府执权",
+    "startYear": 1268,
+    "endYear": 1284,
+    "eraNames": [],
+    "tags": [
+      "执权"
+    ],
+    "shortDesc": "弘安之役时主持镰仓幕府防御的实际执政者。",
+    "achievements": [
+      "组织抵御元军"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_yuan_002",
+    "figureId": "figure_emperor_yuan_002",
+    "polityId": "yuan",
+    "authorityType": "emperor",
+    "nameZh": "忽必烈",
+    "titleZh": "元世祖",
+    "startYear": 1271,
+    "endYear": 1294,
+    "eraNames": [
+      "中统",
+      "至元"
+    ],
+    "tags": [
+      "统一中国",
+      "定都大都"
+    ],
+    "shortDesc": "元朝实际建立者，1260年即位后迁都大都、1271年定国号大元，最终灭南宋，完成全国统一并推动制度汉化。",
+    "achievements": [
+      "迁都大都，建立稳定中央统治中心",
+      "改国号大元，完成王朝建制",
+      "灭南宋，实现全国统一",
+      "推行行省制度与多民族治理"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_nansong_007",
+    "figureId": "figure_emperor_nansong_007",
+    "polityId": "nansong",
+    "authorityType": "emperor",
+    "nameZh": "赵㬎",
+    "titleZh": "宋恭帝",
+    "startYear": 1274,
+    "endYear": 1276,
+    "eraNames": [
+      "德祐"
+    ],
+    "tags": [
+      "末代幼主"
+    ],
+    "shortDesc": "宋恭帝即位时元军大举南下，朝廷内外无力回天，临安失守后被迫降元，南宋中央政权实际上终结。",
+    "achievements": [
+      "在临安失守前名义上维系统一朝廷"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_nansong_008",
+    "figureId": "figure_emperor_nansong_008",
+    "polityId": "nansong",
+    "authorityType": "emperor",
+    "nameZh": "赵昰",
+    "titleZh": "宋端宗",
+    "startYear": 1276,
+    "endYear": 1278,
+    "eraNames": [
+      "景炎"
+    ],
+    "tags": [
+      "流亡皇帝"
+    ],
+    "shortDesc": "宋端宗在闽粤沿海流亡称帝，依靠张世杰、陆秀夫等继续抗元，但局势已不可逆转，病逝于流亡途中。",
+    "achievements": [
+      "维持流亡政权的抗元旗帜"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_nansong_009",
+    "figureId": "figure_emperor_nansong_009",
+    "polityId": "nansong",
+    "authorityType": "emperor",
+    "nameZh": "赵昺",
+    "titleZh": "宋末帝",
+    "startYear": 1278,
+    "endYear": 1279,
+    "eraNames": [
+      "祥兴"
+    ],
+    "tags": [
+      "亡国之君"
+    ],
+    "shortDesc": "宋末帝年幼即位，张世杰、陆秀夫拥立于海上，崖山海战失败后投海殉国，南宋最终覆灭。",
+    "achievements": [
+      "作为南宋最后象征维系抗元名义"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_yuan_003",
+    "figureId": "figure_emperor_yuan_003",
+    "polityId": "yuan",
+    "authorityType": "emperor",
+    "nameZh": "铁穆耳",
+    "titleZh": "元成宗",
+    "startYear": 1294,
+    "endYear": 1307,
+    "eraNames": [
+      "元贞",
+      "大德"
+    ],
+    "tags": [
+      "守成之君"
+    ],
+    "shortDesc": "忽必烈之孙，统治时期大体维持世祖旧制，停止大规模海外用兵，财政与边政渐显压力，但帝国总体仍处相对安定阶段。",
+    "achievements": [
+      "延续世祖政制，维持帝国基本稳定",
+      "调整对外政策，减少远征消耗",
+      "继续经营大都与南北交通体系"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_yuan_004",
+    "figureId": "figure_emperor_yuan_004",
+    "polityId": "yuan",
+    "authorityType": "emperor",
+    "nameZh": "海山",
+    "titleZh": "元武宗",
+    "startYear": 1307,
+    "endYear": 1311,
+    "eraNames": [
+      "至大"
+    ],
+    "tags": [
+      "中兴尝试"
+    ],
+    "shortDesc": "以北边军功入主大位，在位时间虽短，却试图整顿军政与财政，强化皇权，不过滥赏与开支亦加重了朝廷财力负担。",
+    "achievements": [
+      "凭边镇军功取得帝位",
+      "整顿部分军政机构，强化中央控制"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_yuan_005",
+    "figureId": "figure_emperor_yuan_005",
+    "polityId": "yuan",
+    "authorityType": "emperor",
+    "nameZh": "爱育黎拔力八达",
+    "titleZh": "元仁宗",
+    "startYear": 1311,
+    "endYear": 1320,
+    "eraNames": [
+      "皇庆",
+      "延祐"
+    ],
+    "tags": [
+      "儒治倾向"
+    ],
+    "shortDesc": "元代中期较重视儒治的皇帝，恢复科举、提倡汉法，力图以文治修补武功帝国的治理裂缝，是元朝制度转向的重要人物。",
+    "achievements": [
+      "恢复科举，提升儒臣政治地位",
+      "提倡汉法与文治，缓和统治矛盾",
+      "整饬中书省与财政制度"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_yuan_006",
+    "figureId": "figure_emperor_yuan_006",
+    "polityId": "yuan",
+    "authorityType": "emperor",
+    "nameZh": "硕德八剌",
+    "titleZh": "元英宗",
+    "startYear": 1320,
+    "endYear": 1323,
+    "eraNames": [
+      "至治"
+    ],
+    "tags": [
+      "改革遇刺"
+    ],
+    "shortDesc": "承继仁宗文治路线，继续推进整饬朝政与法制建设，但改革触动权贵利益，最终在南坡之变中遇刺，政局再度震荡。",
+    "achievements": [
+      "继续推行整饬朝政的改革",
+      "支持法令编修与政治清理"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_yuan_007",
+    "figureId": "figure_emperor_yuan_007",
+    "polityId": "yuan",
+    "authorityType": "emperor",
+    "nameZh": "也孙铁木儿",
+    "titleZh": "元泰定帝",
+    "startYear": 1323,
+    "endYear": 1328,
+    "eraNames": [
+      "泰定",
+      "致和"
+    ],
+    "tags": [
+      "上都系"
+    ],
+    "shortDesc": "南坡之变后即位，朝局受上都与大都两系角力影响，其统治总体偏守成，未能根本解决贵族集团纷争与中央失衡问题。",
+    "achievements": [
+      "在权力震荡后维持朝廷基本运作",
+      "延续中期元朝的行政体系"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_yuan_008",
+    "figureId": "figure_emperor_yuan_008",
+    "polityId": "yuan",
+    "authorityType": "emperor",
+    "nameZh": "阿速吉八",
+    "titleZh": "元天顺帝",
+    "startYear": 1328,
+    "endYear": 1328,
+    "eraNames": [
+      "天顺"
+    ],
+    "tags": [
+      "短命君主"
+    ],
+    "shortDesc": "也孙铁木儿死后在上都即位，旋即卷入两都之战，统治时间极短，未能建立稳固统治基础，迅速在内战中失败。",
+    "achievements": [
+      "短暂维系上都系皇统名义"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_yuan_009",
+    "figureId": "figure_emperor_yuan_009",
+    "polityId": "yuan",
+    "authorityType": "emperor",
+    "nameZh": "图帖睦尔",
+    "titleZh": "元文宗",
+    "startYear": 1328,
+    "endYear": 1332,
+    "eraNames": [
+      "天历",
+      "至顺"
+    ],
+    "tags": [
+      "两都之战",
+      "文治色彩"
+    ],
+    "shortDesc": "在两都之战中获胜入主大都，曾一度让位于兄长后再度即位，崇尚文艺与儒学，但朝廷实权仍深受权臣与宗王格局牵制。",
+    "achievements": [
+      "在两都之战后稳定大都政权",
+      "提倡文艺与经史，设置奎章阁学士院"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_yuan_010",
+    "figureId": "figure_emperor_yuan_010",
+    "polityId": "yuan",
+    "authorityType": "emperor",
+    "nameZh": "和世㻋",
+    "titleZh": "元明宗",
+    "startYear": 1329,
+    "endYear": 1329,
+    "eraNames": [
+      "天历"
+    ],
+    "tags": [
+      "短暂在位"
+    ],
+    "shortDesc": "文宗之兄，受迎返国后短暂即位，旋即暴卒，其死因历来多有争议；这场骤变使元廷内部权力重组更加复杂。",
+    "achievements": [
+      "名义上完成皇位交接"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_yuan_011",
+    "figureId": "figure_emperor_yuan_011",
+    "polityId": "yuan",
+    "authorityType": "emperor",
+    "nameZh": "懿璘质班",
+    "titleZh": "元宁宗",
+    "startYear": 1332,
+    "endYear": 1332,
+    "eraNames": [
+      "至顺"
+    ],
+    "tags": [
+      "幼主"
+    ],
+    "shortDesc": "幼年即位，仅在位数月即病逝，朝政完全操于权臣之手，其短促统治反映出元末前夕皇位传承与中枢权力的深度脆弱。",
+    "achievements": [
+      "维持皇统延续的象征作用"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_yuan_012",
+    "figureId": "figure_emperor_yuan_012",
+    "polityId": "yuan",
+    "authorityType": "emperor",
+    "nameZh": "妥懽帖睦尔",
+    "titleZh": "元惠宗",
+    "startYear": 1333,
+    "endYear": 1368,
+    "eraNames": [
+      "元统",
+      "至元",
+      "至正"
+    ],
+    "tags": [
+      "末代皇帝",
+      "顺帝"
+    ],
+    "shortDesc": "元朝末代皇帝，前期受权臣挟制，后期又遭财政崩坏、灾荒与红巾军起义冲击，1368年退出大都，元朝在中原的统治结束。",
+    "achievements": [
+      "在长期动荡中维持朝廷名义统治",
+      "元末继续使用大都为政治中心",
+      "北归后延续北元政权"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_ming_001",
+    "figureId": "figure_emperor_ming_001",
+    "polityId": "ming",
+    "authorityType": "emperor",
+    "nameZh": "朱元璋",
+    "titleZh": "明太祖",
+    "startYear": 1368,
+    "endYear": 1398,
+    "eraNames": [
+      "洪武"
+    ],
+    "tags": [
+      "开国皇帝",
+      "洪武之治"
+    ],
+    "shortDesc": "明朝开国皇帝，定都南京，整顿吏治、重建制度，奠定明代二百余年统治基础。",
+    "achievements": [
+      "推翻元朝残余，建立明朝",
+      "制定《大明律》并整顿官制",
+      "推行屯田、里甲与赋役制度"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_ming_002",
+    "figureId": "figure_emperor_ming_002",
+    "polityId": "ming",
+    "authorityType": "emperor",
+    "nameZh": "朱允炆",
+    "titleZh": "明惠宗",
+    "startYear": 1398,
+    "endYear": 1402,
+    "eraNames": [
+      "建文"
+    ],
+    "tags": [
+      "建文帝",
+      "削藩"
+    ],
+    "shortDesc": "明太祖孙，继位后力行削藩，引发燕王朱棣靖难之役，南京失守后下落成谜。",
+    "achievements": [
+      "推行削藩以加强中央集权",
+      "任用齐泰、黄子澄等改革政务",
+      "其统治引发明初权力格局重组"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_ming_003",
+    "figureId": "figure_emperor_ming_003",
+    "polityId": "ming",
+    "authorityType": "emperor",
+    "nameZh": "朱棣",
+    "titleZh": "明成祖",
+    "startYear": 1402,
+    "endYear": 1424,
+    "eraNames": [
+      "永乐"
+    ],
+    "tags": [
+      "永乐盛世",
+      "迁都北京"
+    ],
+    "shortDesc": "靖难夺位后开创永乐局面，迁都北京，派郑和下西洋，修《永乐大典》。",
+    "achievements": [
+      "迁都北京并营建紫禁城",
+      "派郑和七下西洋",
+      "组织编纂《永乐大典》"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_ming_004",
+    "figureId": "figure_emperor_ming_004",
+    "polityId": "ming",
+    "authorityType": "emperor",
+    "nameZh": "朱高炽",
+    "titleZh": "明仁宗",
+    "startYear": 1424,
+    "endYear": 1425,
+    "eraNames": [
+      "洪熙"
+    ],
+    "tags": [
+      "仁宣之治"
+    ],
+    "shortDesc": "在位不足一年，重视休养生息、减省徭役，纠正永乐后期用兵与营建之弊。",
+    "achievements": [
+      "宽刑减赋，推行休养生息",
+      "重用杨士奇等贤臣",
+      "为仁宣之治奠基"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_ming_005",
+    "figureId": "figure_emperor_ming_005",
+    "polityId": "ming",
+    "authorityType": "emperor",
+    "nameZh": "朱瞻基",
+    "titleZh": "明宣宗",
+    "startYear": 1425,
+    "endYear": 1435,
+    "eraNames": [
+      "宣德"
+    ],
+    "tags": [
+      "仁宣之治",
+      "宣德炉"
+    ],
+    "shortDesc": "承继仁宗政策，政治较清明，经济恢复，文治武功兼备，被视为明代盛治时期。",
+    "achievements": [
+      "平定汉王朱高煦叛乱",
+      "任用三杨辅政，整饬吏治",
+      "延续休养生息与财政恢复"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_ming_006",
+    "figureId": "figure_emperor_ming_006",
+    "polityId": "ming",
+    "authorityType": "emperor",
+    "nameZh": "朱祁镇",
+    "titleZh": "明英宗",
+    "startYear": 1435,
+    "endYear": 1449,
+    "eraNames": [
+      "正统"
+    ],
+    "tags": [
+      "正统",
+      "土木堡之变"
+    ],
+    "shortDesc": "幼年即位，宦官王振专权；亲征瓦剌遭土木堡之变被俘，明朝国势受挫。",
+    "achievements": [
+      "初期由太皇太后与内阁维持政局",
+      "正统年间延续明初制度",
+      "土木之变促成北京保卫战格局"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_four_oirats_esen",
+    "figureId": "figure_oirat_esen",
+    "polityId": "four_oirats",
+    "authorityType": "leader",
+    "nameZh": "也先",
+    "titleZh": "卫拉特太师、诸部领袖",
+    "startYear": 1439,
+    "endYear": 1455,
+    "eraNames": [],
+    "tags": [
+      "土木堡之变"
+    ],
+    "shortDesc": "1449年土木堡之变中率卫拉特军俘获明英宗。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_ming_007",
+    "figureId": "figure_emperor_ming_007",
+    "polityId": "ming",
+    "authorityType": "emperor",
+    "nameZh": "朱祁钰",
+    "titleZh": "明代宗",
+    "startYear": 1449,
+    "endYear": 1457,
+    "eraNames": [
+      "景泰"
+    ],
+    "tags": [
+      "景泰",
+      "北京保卫战"
+    ],
+    "shortDesc": "土木之变后即位，倚重于谦组织北京保卫战，稳定危局，后因夺门之变退位。",
+    "achievements": [
+      "任用于谦守卫北京",
+      "稳定土木之变后的朝局",
+      "推行景泰年间军政整顿"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_ming_008",
+    "figureId": "figure_emperor_ming_008",
+    "polityId": "ming",
+    "authorityType": "emperor",
+    "nameZh": "朱祁镇",
+    "titleZh": "明英宗",
+    "startYear": 1457,
+    "endYear": 1464,
+    "eraNames": [
+      "天顺"
+    ],
+    "tags": [
+      "复辟",
+      "夺门之变"
+    ],
+    "shortDesc": "夺门之变后复辟，改元天顺，诛杀于谦，恢复皇权但政治评价多有争议。",
+    "achievements": [
+      "复辟后重建朝廷秩序",
+      "恢复若干被废官员名位",
+      "晚年释放建庶人后裔体现宽政"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_ming_009",
+    "figureId": "figure_emperor_ming_009",
+    "polityId": "ming",
+    "authorityType": "emperor",
+    "nameZh": "朱见深",
+    "titleZh": "明宪宗",
+    "startYear": 1464,
+    "endYear": 1487,
+    "eraNames": [
+      "成化"
+    ],
+    "tags": [
+      "成化",
+      "西厂"
+    ],
+    "shortDesc": "即位后为于谦平反，前期尚能修政，后期宠信万贵妃与宦官，政治趋于弊坏。",
+    "achievements": [
+      "为于谦昭雪平反",
+      "成化犁庭打击建州女真",
+      "恢复景泰帝号并缓和政治创伤"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_ming_010",
+    "figureId": "figure_emperor_ming_010",
+    "polityId": "ming",
+    "authorityType": "emperor",
+    "nameZh": "朱祐樘",
+    "titleZh": "明孝宗",
+    "startYear": 1487,
+    "endYear": 1505,
+    "eraNames": [
+      "弘治"
+    ],
+    "tags": [
+      "弘治中兴"
+    ],
+    "shortDesc": "勤政节俭，任用贤臣，抑制宦官与外戚，弘治年间政治清明，被称中兴。",
+    "achievements": [
+      "整饬吏治，裁汰冗员",
+      "减轻赋役，重视民生",
+      "形成弘治中兴局面"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_ming_011",
+    "figureId": "figure_emperor_ming_011",
+    "polityId": "ming",
+    "authorityType": "emperor",
+    "nameZh": "朱厚照",
+    "titleZh": "明武宗",
+    "startYear": 1505,
+    "endYear": 1521,
+    "eraNames": [
+      "正德"
+    ],
+    "tags": [
+      "正德",
+      "宦官政治"
+    ],
+    "shortDesc": "性格好武任性，宠信刘瑾等宦官，亦亲征平叛；其朝政多动荡与荒诞色彩。",
+    "achievements": [
+      "诛除刘瑾，缓解宦官专权",
+      "亲征平定宁王朱宸濠之乱",
+      "维持边防与财政基本运转"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_ming_012",
+    "figureId": "figure_emperor_ming_012",
+    "polityId": "ming",
+    "authorityType": "emperor",
+    "nameZh": "朱厚熜",
+    "titleZh": "明世宗",
+    "startYear": 1521,
+    "endYear": 1567,
+    "eraNames": [
+      "嘉靖"
+    ],
+    "tags": [
+      "嘉靖",
+      "大礼议",
+      "倭患"
+    ],
+    "shortDesc": "以藩王入继大统，因大礼议强化皇权；后期崇道怠政，倭患与边患加剧。",
+    "achievements": [
+      "通过大礼议重塑皇统名分",
+      "前期整顿朝政与财政",
+      "任用抗倭将领应对东南危机"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_mongol_altan_khan",
+    "figureId": "figure_mongol_altan_khan",
+    "polityId": "mongol_khanate",
+    "authorityType": "leader",
+    "nameZh": "俺答汗",
+    "titleZh": "土默特部领袖、蒙古右翼首领",
+    "startYear": 1543,
+    "endYear": 1582,
+    "eraNames": [],
+    "tags": [
+      "土默特",
+      "俺答封贡"
+    ],
+    "shortDesc": "1571年与明朝达成封贡互市安排的蒙古方面领袖。",
+    "achievements": [],
+    "note": "地图使用来源中的蒙古汗国范围，不能把它等同为土默特部单独国界。"
+  },
+  {
+    "id": "emperor_ming_013",
+    "figureId": "figure_emperor_ming_013",
+    "polityId": "ming",
+    "authorityType": "emperor",
+    "nameZh": "朱载坖",
+    "titleZh": "明穆宗",
+    "startYear": 1567,
+    "endYear": 1572,
+    "eraNames": [
+      "隆庆"
+    ],
+    "tags": [
+      "隆庆开关",
+      "俺答封贡"
+    ],
+    "shortDesc": "在位六年，任用高拱、张居正等，实行隆庆开关并促成俺答封贡，缓和边患。",
+    "achievements": [
+      "开放海禁，形成隆庆开关",
+      "促成俺答封贡与边市贸易",
+      "为张居正改革创造条件"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_joseon_seonjo",
+    "figureId": "figure_joseon_seonjo",
+    "polityId": "joseon",
+    "authorityType": "sovereign",
+    "nameZh": "李昖",
+    "titleZh": "朝鲜宣祖",
+    "startYear": 1567,
+    "endYear": 1608,
+    "eraNames": [],
+    "tags": [
+      "壬辰战争"
+    ],
+    "shortDesc": "壬辰战争时的朝鲜国王。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_ming_014",
+    "figureId": "figure_emperor_ming_014",
+    "polityId": "ming",
+    "authorityType": "emperor",
+    "nameZh": "朱翊钧",
+    "titleZh": "明神宗",
+    "startYear": 1572,
+    "endYear": 1620,
+    "eraNames": [
+      "万历"
+    ],
+    "tags": [
+      "万历",
+      "张居正改革"
+    ],
+    "shortDesc": "前期由张居正辅政推行改革，后期长期怠政；万历三大征后财政与党争压力加重。",
+    "achievements": [
+      "支持张居正改革与一条鞭法",
+      "赢得万历三大征",
+      "维持明朝晚期疆域格局"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_jianzhou_nurhaci",
+    "figureId": "figure_emperor_qing_001",
+    "polityId": "jianzhou_jurchen",
+    "authorityType": "leader",
+    "nameZh": "努尔哈赤",
+    "titleZh": "建州女真军政领袖",
+    "startYear": 1583,
+    "endYear": 1616,
+    "eraNames": [],
+    "tags": [
+      "建州女真军政领袖"
+    ],
+    "shortDesc": "努尔哈赤起兵并统一女真诸部，1616年建立后金。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_warring_japan_hideyoshi",
+    "figureId": "figure_toyotomi_hideyoshi",
+    "polityId": "warring_states_japan",
+    "authorityType": "leader",
+    "nameZh": "丰臣秀吉",
+    "titleZh": "丰臣政权领袖",
+    "startYear": 1585,
+    "endYear": 1598,
+    "eraNames": [],
+    "tags": [
+      "壬辰战争"
+    ],
+    "shortDesc": "1592年发动侵朝战争的丰臣政权领袖。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_qing_001",
+    "figureId": "figure_emperor_qing_001",
+    "polityId": "later_jin",
+    "authorityType": "emperor",
+    "nameZh": "努尔哈赤",
+    "titleZh": "清太祖",
+    "startYear": 1616,
+    "endYear": 1626,
+    "eraNames": [
+      "天命"
+    ],
+    "tags": [
+      "开国皇帝",
+      "后金建立者"
+    ],
+    "shortDesc": "建州女真首领，统一女真诸部并建立后金，奠定清朝国家与军事制度基础，晚年迁都沈阳，持续对明扩张。",
+    "achievements": [
+      "统一建州、海西等女真诸部",
+      "1616年建后金并建构八旗制度",
+      "攻明扩张，奠定清朝入关前基础"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_ming_015",
+    "figureId": "figure_emperor_ming_015",
+    "polityId": "ming",
+    "authorityType": "emperor",
+    "nameZh": "朱常洛",
+    "titleZh": "明光宗",
+    "startYear": 1620,
+    "endYear": 1620,
+    "eraNames": [
+      "泰昌"
+    ],
+    "tags": [
+      "泰昌",
+      "红丸案"
+    ],
+    "shortDesc": "即位仅一月，试图任用东林人士、革除积弊，旋因红丸案去世，政局更趋复杂。",
+    "achievements": [
+      "即位后起用东林官员",
+      "罢免部分矿税弊政人物",
+      "其猝逝引发晚明三案争议"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_ming_016",
+    "figureId": "figure_emperor_ming_016",
+    "polityId": "ming",
+    "authorityType": "emperor",
+    "nameZh": "朱由校",
+    "titleZh": "明熹宗",
+    "startYear": 1620,
+    "endYear": 1627,
+    "eraNames": [
+      "天启"
+    ],
+    "tags": [
+      "天启",
+      "魏忠贤"
+    ],
+    "shortDesc": "酷好木作，政事多委宦官魏忠贤，东林党人遭残酷打击，晚明政治黑暗加深。",
+    "achievements": [
+      "维持辽东防务与朝廷运作",
+      "天启年间兴修部分宫室工程",
+      "其朝弊政成为崇祯初年整肃对象"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_qing_002",
+    "figureId": "figure_emperor_qing_002",
+    "polityId": "later_jin",
+    "authorityType": "emperor",
+    "nameZh": "皇太极",
+    "titleZh": "清太宗",
+    "startYear": 1626,
+    "endYear": 1636,
+    "eraNames": [
+      "天聪",
+      "崇德"
+    ],
+    "tags": [
+      "国号改定者",
+      "制度扩建"
+    ],
+    "shortDesc": "继承后金汗位后整饬政权与军制，广纳汉官，1636年改国号为大清，为入主中原完成制度与战略准备。",
+    "achievements": [
+      "1636年改国号大清",
+      "完善满汉蒙联合统治结构",
+      "在辽东战争中取得对明优势"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_ming_017",
+    "figureId": "figure_emperor_ming_017",
+    "polityId": "ming",
+    "authorityType": "emperor",
+    "nameZh": "朱由检",
+    "titleZh": "明思宗",
+    "startYear": 1627,
+    "endYear": 1644,
+    "eraNames": [
+      "崇祯"
+    ],
+    "tags": [
+      "崇祯",
+      "明亡"
+    ],
+    "shortDesc": "勤政而多疑，诛魏忠贤后仍难挽财政、灾荒、内乱与清军压力，最终自缢煤山。",
+    "achievements": [
+      "即位后清除魏忠贤势力",
+      "多次整顿财政与边防",
+      "坚持抗清与镇压农民军至明亡"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_dashun_lizicheng",
+    "figureId": "ming_lizicheng",
+    "polityId": "dashun",
+    "authorityType": "leader",
+    "nameZh": "李自成",
+    "titleZh": "大顺皇帝",
+    "startYear": 1636,
+    "endYear": 1645,
+    "eraNames": [],
+    "tags": [
+      "大顺皇帝"
+    ],
+    "shortDesc": "大顺政权领袖，1644年入北京后与清军、明旧部争夺天下。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_qing_huangtaiji",
+    "figureId": "figure_emperor_qing_002",
+    "polityId": "qing",
+    "authorityType": "leader",
+    "nameZh": "皇太极",
+    "titleZh": "清太宗",
+    "startYear": 1636,
+    "endYear": 1643,
+    "eraNames": [],
+    "tags": [
+      "清太宗"
+    ],
+    "shortDesc": "1636年改国号大清；该任期与其后金汗位阶段分开。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_qing_003",
+    "figureId": "figure_emperor_qing_003",
+    "polityId": "qing",
+    "authorityType": "emperor",
+    "nameZh": "福临",
+    "titleZh": "清世祖",
+    "startYear": 1643,
+    "endYear": 1661,
+    "eraNames": [
+      "顺治"
+    ],
+    "tags": [
+      "入关皇帝",
+      "定都北京"
+    ],
+    "shortDesc": "幼年即位，由多尔衮辅政。清军1644年入关后迁都北京，在其朝完成全国统治的初步建立与南北战事推进。",
+    "achievements": [
+      "清朝正式迁都北京",
+      "在多尔衮辅政下建立中原统治框架",
+      "推进统一战争并压制南明势力"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_qing_dorgon",
+    "figureId": "figure_qing_dorgon",
+    "polityId": "qing",
+    "authorityType": "leader",
+    "nameZh": "多尔衮",
+    "titleZh": "摄政王",
+    "startYear": 1643,
+    "endYear": 1650,
+    "eraNames": [],
+    "tags": [
+      "摄政王"
+    ],
+    "shortDesc": "顺治初年摄政，主导清军入关与定鼎北京。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_nanming_001",
+    "figureId": "figure_emperor_nanming_001",
+    "polityId": "nanming",
+    "authorityType": "emperor",
+    "nameZh": "朱由崧",
+    "titleZh": "弘光帝",
+    "startYear": 1644,
+    "endYear": 1645,
+    "eraNames": [
+      "弘光"
+    ],
+    "tags": [
+      "南明",
+      "弘光政权"
+    ],
+    "shortDesc": "福王朱由崧在南京即位，依托江南财赋建立弘光朝廷，内争不断，迅速覆亡。",
+    "achievements": [
+      "建立南明首个朝廷",
+      "延续明朝正朔于江南",
+      "组织江北防线抵御清军"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_nanming_002",
+    "figureId": "figure_emperor_nanming_002",
+    "polityId": "nanming",
+    "authorityType": "emperor",
+    "nameZh": "朱聿键",
+    "titleZh": "隆武帝",
+    "startYear": 1645,
+    "endYear": 1646,
+    "eraNames": [
+      "隆武"
+    ],
+    "tags": [
+      "南明",
+      "隆武政权"
+    ],
+    "shortDesc": "唐王朱聿键在福州称帝，图谋整合东南抗清力量，受制于军阀与郑氏，兵败被杀。",
+    "achievements": [
+      "在福建重建南明政权",
+      "联络郑芝龙等东南势力抗清",
+      "号召恢复中原与整顿军政"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_nanming_003",
+    "figureId": "figure_emperor_nanming_003",
+    "polityId": "nanming",
+    "authorityType": "emperor",
+    "nameZh": "朱聿鐭",
+    "titleZh": "绍武帝",
+    "startYear": 1646,
+    "endYear": 1646,
+    "eraNames": [
+      "绍武"
+    ],
+    "tags": [
+      "南明",
+      "绍武政权"
+    ],
+    "shortDesc": "唐王族朱聿鐭在广州短暂称帝，与永历政权争立，清军入粤后迅速覆灭。",
+    "achievements": [
+      "在广州建立短命南明政权",
+      "试图争取两广抗清资源",
+      "反映南明诸王并立困局"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_nanming_004",
+    "figureId": "figure_emperor_nanming_004",
+    "polityId": "nanming",
+    "authorityType": "emperor",
+    "nameZh": "朱由榔",
+    "titleZh": "永历帝",
+    "startYear": 1646,
+    "endYear": 1662,
+    "eraNames": [
+      "永历"
+    ],
+    "tags": [
+      "南明",
+      "永历政权"
+    ],
+    "shortDesc": "桂王朱由榔辗转两广、云贵，坚持抗清最久，后逃缅甸，被吴三桂俘杀。",
+    "achievements": [
+      "维持南明正朔十余年",
+      "依托西南与郑成功等力量抗清",
+      "成为明朝宗室最后主要象征"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_qing_004",
+    "figureId": "figure_emperor_qing_004",
+    "polityId": "qing",
+    "authorityType": "emperor",
+    "nameZh": "玄烨",
+    "titleZh": "清圣祖",
+    "startYear": 1661,
+    "endYear": 1722,
+    "eraNames": [
+      "康熙"
+    ],
+    "tags": [
+      "盛世奠基",
+      "统一拓边"
+    ],
+    "shortDesc": "在位六十一年，平定三藩、收复台湾、抗击沙俄并亲征噶尔丹，巩固大一统格局，开启康乾盛世前期局面。",
+    "achievements": [
+      "平定三藩之乱",
+      "1683年收复台湾",
+      "签订《尼布楚条约》并稳定北疆"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_dzungar_galdan",
+    "figureId": "qing_gaerdan",
+    "polityId": "dzungar",
+    "authorityType": "leader",
+    "nameZh": "噶尔丹",
+    "titleZh": "准噶尔汗",
+    "startYear": 1671,
+    "endYear": 1697,
+    "eraNames": [],
+    "tags": [
+      "准噶尔汗"
+    ],
+    "shortDesc": "康熙亲征时期的准噶尔领袖。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_sanfan_wusangui",
+    "figureId": "ming_wusangui",
+    "polityId": "san_fan",
+    "authorityType": "leader",
+    "nameZh": "吴三桂",
+    "titleZh": "三藩叛军领袖",
+    "startYear": 1673,
+    "endYear": 1678,
+    "eraNames": [],
+    "tags": [
+      "三藩叛军领袖"
+    ],
+    "shortDesc": "三藩之乱主要发起者；1678年称帝后不久去世。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_tungning_zhengkeshuang",
+    "figureId": "figure_tungning_zhengkeshuang",
+    "polityId": "tungning",
+    "authorityType": "leader",
+    "nameZh": "郑克塽",
+    "titleZh": "东宁末主",
+    "startYear": 1681,
+    "endYear": 1683,
+    "eraNames": [],
+    "tags": [
+      "东宁末主"
+    ],
+    "shortDesc": "1683年郑氏东宁政权向清降附。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_russian_peter",
+    "figureId": "figure_russian_peter",
+    "polityId": "tsardom_of_russia",
+    "authorityType": "leader",
+    "nameZh": "彼得一世",
+    "titleZh": "俄罗斯沙皇",
+    "startYear": 1682,
+    "endYear": 1721,
+    "eraNames": [],
+    "tags": [
+      "俄罗斯沙皇"
+    ],
+    "shortDesc": "雅克萨战争与《尼布楚条约》时期的俄罗斯统治者。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_qing_005",
+    "figureId": "figure_emperor_qing_005",
+    "polityId": "qing",
+    "authorityType": "emperor",
+    "nameZh": "胤禛",
+    "titleZh": "清世宗",
+    "startYear": 1722,
+    "endYear": 1735,
+    "eraNames": [
+      "雍正"
+    ],
+    "tags": [
+      "改革皇帝",
+      "财政整顿"
+    ],
+    "shortDesc": "即位后整饬吏治与财政，设军机处、推行摊丁入亩并扩大改土归流，强化皇权与中央集权，为盛世中期奠基。",
+    "achievements": [
+      "1729年设军机处",
+      "推行摊丁入亩与耗羡归公",
+      "大力推进西南改土归流"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_qing_006",
+    "figureId": "figure_emperor_qing_006",
+    "polityId": "qing",
+    "authorityType": "emperor",
+    "nameZh": "弘历",
+    "titleZh": "清高宗",
+    "startYear": 1735,
+    "endYear": 1796,
+    "eraNames": [
+      "乾隆"
+    ],
+    "tags": [
+      "盛世极盛",
+      "文治武功"
+    ],
+    "shortDesc": "在位前期国力强盛，完成对准噶尔等地的征服，组织修纂《四库全书》，将康乾盛世推至顶峰，晚年政治趋于保守。",
+    "achievements": [
+      "平定准噶尔并巩固新疆版图",
+      "修纂《四库全书》",
+      "将康乾盛世推向极盛"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_dzungar_dawachi",
+    "figureId": "figure_dzungar_dawachi",
+    "polityId": "dzungar",
+    "authorityType": "leader",
+    "nameZh": "达瓦齐",
+    "titleZh": "准噶尔汗",
+    "startYear": 1752,
+    "endYear": 1755,
+    "eraNames": [],
+    "tags": [
+      "准噶尔汗"
+    ],
+    "shortDesc": "1755年清军西进时的准噶尔政权领袖。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_qing_007",
+    "figureId": "figure_emperor_qing_007",
+    "polityId": "qing",
+    "authorityType": "emperor",
+    "nameZh": "颙琰",
+    "titleZh": "清仁宗",
+    "startYear": 1796,
+    "endYear": 1820,
+    "eraNames": [
+      "嘉庆"
+    ],
+    "tags": [
+      "由盛转衰",
+      "整饬权臣"
+    ],
+    "shortDesc": "亲政后诛和珅，试图整顿积弊，但财政与社会矛盾加重，白莲教起义长期延烧，清朝由盛转衰趋势日益明显。",
+    "achievements": [
+      "诛和珅并整顿朝政",
+      "处理白莲教起义残局",
+      "尝试缓解乾隆末年财政积弊"
+    ],
+    "note": ""
+  },
+  {
+    "id": "emperor_qing_008",
+    "figureId": "figure_emperor_qing_008",
+    "polityId": "qing",
+    "authorityType": "emperor",
+    "nameZh": "旻宁",
+    "titleZh": "清宣宗",
+    "startYear": 1820,
+    "endYear": 1850,
+    "eraNames": [
+      "道光"
+    ],
+    "tags": [
+      "鸦片战争时期",
+      "内忧外患"
+    ],
+    "shortDesc": "统治时期财政困窘、社会矛盾尖锐，禁烟与鸦片战争爆发并签订《南京条约》，清朝开始被迫纳入近代不平等体系。",
+    "achievements": [
+      "支持林则徐禁烟",
+      "面对鸦片战争冲击并开始近代外交接触"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_british_victoria",
+    "figureId": "figure_british_victoria",
+    "polityId": "british_empire",
+    "authorityType": "leader",
+    "nameZh": "维多利亚",
+    "titleZh": "英国女王",
+    "startYear": 1837,
+    "endYear": 1901,
+    "eraNames": [],
+    "tags": [
+      "英国女王"
+    ],
+    "shortDesc": "鸦片战争、第二次鸦片战争和晚清外交时期的英国君主。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_qing_009",
+    "figureId": "figure_emperor_qing_009",
+    "polityId": "qing",
+    "authorityType": "emperor",
+    "nameZh": "奕詝",
+    "titleZh": "清文宗",
+    "startYear": 1850,
+    "endYear": 1861,
+    "eraNames": [
+      "咸丰"
+    ],
+    "tags": [
+      "危机皇帝",
+      "内战外患"
+    ],
+    "shortDesc": "在位期间太平天国席卷南方，第二次鸦片战争再起，北京失守，圆明园被焚，清廷统治遭受近代以来最沉重冲击。",
+    "achievements": [
+      "在危局中维持清廷延续",
+      "为战后同治中兴与洋务起步留下转圜空间"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_taiping_hongxiuquan",
+    "figureId": "qing_hongxiuquan",
+    "polityId": "taiping",
+    "authorityType": "leader",
+    "nameZh": "洪秀全",
+    "titleZh": "天王",
+    "startYear": 1851,
+    "endYear": 1864,
+    "eraNames": [],
+    "tags": [
+      "天王"
+    ],
+    "shortDesc": "太平天国领袖；1851年金田起事，1864年天京陷落前去世。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_french_second_napoleon",
+    "figureId": "figure_french_napoleon3",
+    "polityId": "french_second_empire",
+    "authorityType": "leader",
+    "nameZh": "拿破仑三世",
+    "titleZh": "法国皇帝",
+    "startYear": 1852,
+    "endYear": 1870,
+    "eraNames": [],
+    "tags": [
+      "法国皇帝"
+    ],
+    "shortDesc": "第二次鸦片战争时期的法国皇帝。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_qing_010",
+    "figureId": "figure_emperor_qing_010",
+    "polityId": "qing",
+    "authorityType": "emperor",
+    "nameZh": "载淳",
+    "titleZh": "清穆宗",
+    "startYear": 1861,
+    "endYear": 1875,
+    "eraNames": [
+      "同治"
+    ],
+    "tags": [
+      "同治中兴",
+      "洋务起步"
+    ],
+    "shortDesc": "幼年即位，由慈禧等实际执政。其朝平定太平天国余波，出现同治中兴景象，洋务运动逐步展开，旧体制暂获修补。",
+    "achievements": [
+      "同治时期局部恢复社会秩序",
+      "洋务运动在中央与地方展开",
+      "延续战后财政与军政整顿"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_yaqub_beg",
+    "figureId": "figure_yaqub_beg",
+    "polityId": "yaqub_beg_regime",
+    "authorityType": "leader",
+    "nameZh": "阿古柏",
+    "titleZh": "南疆政权领袖",
+    "startYear": 1865,
+    "endYear": 1877,
+    "eraNames": [],
+    "tags": [
+      "南疆政权领袖"
+    ],
+    "shortDesc": "南疆阿古柏政权领袖；左宗棠西征期间其政权瓦解。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_japan_meiji",
+    "figureId": "figure_japan_meiji",
+    "polityId": "japanese_empire",
+    "authorityType": "leader",
+    "nameZh": "明治天皇",
+    "titleZh": "日本天皇",
+    "startYear": 1868,
+    "endYear": 1912,
+    "eraNames": [],
+    "tags": [
+      "日本天皇"
+    ],
+    "shortDesc": "甲午战争与八国联军时期的日本君主。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_qing_011",
+    "figureId": "figure_emperor_qing_011",
+    "polityId": "qing",
+    "authorityType": "emperor",
+    "nameZh": "载湉",
+    "titleZh": "清德宗",
+    "startYear": 1875,
+    "endYear": 1908,
+    "eraNames": [
+      "光绪"
+    ],
+    "tags": [
+      "变法时期",
+      "甲午战败"
+    ],
+    "shortDesc": "亲政后经历甲午战败与列强压力，支持戊戌变法未成，庚子事变后清廷推行新政，帝国在危机中艰难求变。",
+    "achievements": [
+      "支持戊戌变法",
+      "在战败后推动新政与制度改革",
+      "其朝废除科举并启动预备立宪"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_french_third_grevy",
+    "figureId": "figure_french_grevy",
+    "polityId": "french_third_republic",
+    "authorityType": "leader",
+    "nameZh": "儒勒·格雷维",
+    "titleZh": "法国总统",
+    "startYear": 1879,
+    "endYear": 1887,
+    "eraNames": [],
+    "tags": [
+      "法国总统"
+    ],
+    "shortDesc": "中法战争时期的法国总统。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_german_wilhelm2",
+    "figureId": "figure_german_wilhelm2",
+    "polityId": "german_empire",
+    "authorityType": "leader",
+    "nameZh": "威廉二世",
+    "titleZh": "德国皇帝",
+    "startYear": 1888,
+    "endYear": 1918,
+    "eraNames": [],
+    "tags": [
+      "德国皇帝"
+    ],
+    "shortDesc": "胶州湾事件、租借危机及八国联军时期的德国皇帝。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_russian_nicholas",
+    "figureId": "figure_russian_nicholas",
+    "polityId": "russian_empire",
+    "authorityType": "leader",
+    "nameZh": "尼古拉二世",
+    "titleZh": "俄罗斯皇帝",
+    "startYear": 1894,
+    "endYear": 1917,
+    "eraNames": [],
+    "tags": [
+      "俄罗斯皇帝"
+    ],
+    "shortDesc": "1897年租借危机及1900年对华干涉时期的俄罗斯皇帝。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_french_third_faure",
+    "figureId": "figure_french_faure",
+    "polityId": "french_third_republic",
+    "authorityType": "leader",
+    "nameZh": "费利·福尔",
+    "titleZh": "法国总统",
+    "startYear": 1895,
+    "endYear": 1899,
+    "eraNames": [],
+    "tags": [
+      "法国总统"
+    ],
+    "shortDesc": "1897年租借危机时期的法国总统。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_eight_nation_command",
+    "figureId": "figure_eight_nation_command",
+    "polityId": "eight_nation_alliance",
+    "authorityType": "leader",
+    "nameZh": "八国联军联合指挥体系",
+    "titleZh": "多国军事联盟指挥体系",
+    "startYear": 1900,
+    "endYear": 1901,
+    "eraNames": [],
+    "tags": [
+      "多国军事联盟指挥体系"
+    ],
+    "shortDesc": "联盟没有单一主权君主；本记录只用于标识联合军事行动主体。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "emperor_qing_012",
+    "figureId": "figure_emperor_qing_012",
+    "polityId": "qing",
+    "authorityType": "emperor",
+    "nameZh": "溥仪",
+    "titleZh": "宣统帝",
+    "startYear": 1908,
+    "endYear": 1912,
+    "eraNames": [
+      "宣统"
+    ],
+    "tags": [
+      "末代皇帝",
+      "清朝终结"
+    ],
+    "shortDesc": "幼年即位时清廷已深陷立宪与革命双重危机，辛亥革命后于1912年退位，延续两千余年的帝制在中国正式终结。",
+    "achievements": [
+      "作为清朝末代皇帝完成退位",
+      "其退位标志中国君主专制时代结束"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_revolutionary_sun",
+    "figureId": "qing_sunzhongshan",
+    "polityId": "revolutionary_forces",
+    "authorityType": "leader",
+    "nameZh": "孙中山",
+    "titleZh": "革命政治领袖",
+    "startYear": 1911,
+    "endYear": 1912,
+    "eraNames": [],
+    "tags": [
+      "革命政治领袖"
+    ],
+    "shortDesc": "辛亥革命时期的革命政治领袖，1912年就任临时大总统。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_roc_sun",
+    "figureId": "qing_sunzhongshan",
+    "polityId": "republic_of_china",
+    "authorityType": "leader",
+    "nameZh": "孙中山",
+    "titleZh": "中华民国临时大总统",
+    "startYear": 1912,
+    "endYear": 1912,
+    "eraNames": [],
+    "tags": [
+      "中华民国临时大总统"
+    ],
+    "shortDesc": "1912年南京临时政府的临时大总统。",
+    "achievements": [],
+    "note": ""
+  },
+  {
+    "id": "ruler_dayuan_wugua",
+    "figureId": "dayuan_wugua",
+    "polityId": "dayuan",
+    "authorityType": "sovereign",
+    "nameZh": "毋寡",
+    "titleZh": "大宛王",
+    "startYear": -101,
+    "endYear": -101,
+    "eraNames": [],
+    "tags": [
+      "大宛"
+    ],
+    "shortDesc": "贰师之战时期《史记》所见的大宛王。",
+    "achievements": [
+      "与汉军议和"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_zhanglu_hanzhong",
+    "figureId": "han_zhanglu",
+    "polityId": "zhanglu_hanzhong_regime",
+    "authorityType": "leader",
+    "nameZh": "张鲁",
+    "titleZh": "汉宁太守、汉中首领",
+    "startYear": 190,
+    "endYear": 215,
+    "eraNames": [],
+    "tags": [
+      "汉中"
+    ],
+    "shortDesc": "汉中地方军政与宗教组织的首领，215年降曹。",
+    "achievements": [
+      "据守汉中"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_caowei_simayi_liaodong",
+    "figureId": "jin_simayi",
+    "polityId": "caowei",
+    "authorityType": "leader",
+    "nameZh": "司马懿",
+    "titleZh": "太尉、辽东征讨统帅",
+    "startYear": 238,
+    "endYear": 238,
+    "eraNames": [],
+    "tags": [
+      "辽东"
+    ],
+    "shortDesc": "景初二年奉命率军征辽东、围襄平的曹魏统帅。",
+    "achievements": [
+      "平定公孙渊"
+    ],
+    "note": ""
+  },
+  {
+    "id": "ruler_gongsun_yuan",
+    "figureId": "gongsun_yuan",
+    "polityId": "gongsun_yuan_liaodong_regime",
+    "authorityType": "sovereign",
+    "nameZh": "公孙渊",
+    "titleZh": "燕王",
+    "startYear": 237,
+    "endYear": 238,
+    "eraNames": [],
+    "tags": [
+      "辽东"
+    ],
+    "shortDesc": "237年自立燕王，238年辽东政权覆亡。",
+    "achievements": [
+      "据辽东自立"
+    ],
+    "note": ""
+  }
+]

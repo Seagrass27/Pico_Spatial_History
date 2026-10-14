@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "purposeZh": "事件关系政权在中国历史地图中的最低语境要求。未列出的规范政权默认属于 china；仅下列明确的域外政权为 world。该规则不评价与事件无关的世界图层要素。",
+  "defaultHistoricalContext": "china",
+  "worldPolityIds": [
+    "abbasid_caliphate",
+    "baekje",
+    "british_empire",
+    "dayuan",
+    "french_second_empire",
+    "french_third_republic",
+    "german_empire",
+    "goguryeo",
+    "japanese_empire",
+    "joseon",
+    "kamakura_shogunate",
+    "khwarezmid_empire",
+    "mongol_khanate",
+    "russian_empire",
+    "silla",
+    "tsardom_of_russia",
+    "warring_states_japan",
+    "wiman_joseon"
+  ],
+  "notesZh": {
+    "eastern_turkic": "东突厥是本应用中国历史边疆政治图的事件主体，需以 china 语境表示；不得因原始全球来源默认分类被放入 world。",
+    "western_turkic": "西突厥与唐朝经营西域的相关事件使用 china 语境。",
+    "turkic_khaganate": "北朝—隋唐边疆互动中的突厥汗国使用 china 语境。",
+    "four_oirats": "明清边疆史中的卫拉特诸部使用 china 语境。",
+    "northern_xiongnu": "两汉北方边疆史中的北匈奴使用 china 语境。"
+  }
+}

@@ -1,0 +1,171 @@
+{
+  "generatedOn": "2026-07-26",
+  "outlineFileCount": 20,
+  "contextualParallelPolityCount": 6,
+  "allGeometryValid": true,
+  "allFilesNoPositiveOverlap": true,
+  "allFilesTimelineParserCompatible": true,
+  "allContextualFilesHaveOnePrimary": true,
+  "files": [
+    {
+      "file": "chu_han_transition.geojson",
+      "featureCount": 18,
+      "primaryFeatureCount": 0,
+      "invalidGeometry": [],
+      "positiveOverlapPairs": 0,
+      "timelineParserCompatible": true
+    },
+    {
+      "file": "dali.geojson",
+      "featureCount": 6,
+      "primaryFeatureCount": 1,
+      "invalidGeometry": [],
+      "positiveOverlapPairs": 0,
+      "timelineParserCompatible": true
+    },
+    {
+      "file": "eastern_jin_sixteen_kingdoms.geojson",
+      "featureCount": 5,
+      "primaryFeatureCount": 0,
+      "invalidGeometry": [],
+      "positiveOverlapPairs": 0,
+      "timelineParserCompatible": true
+    },
+    {
+      "file": "five_dynasties_ten_kingdoms.geojson",
+      "featureCount": 13,
+      "primaryFeatureCount": 0,
+      "invalidGeometry": [],
+      "positiveOverlapPairs": 0,
+      "timelineParserCompatible": true
+    },
+    {
+      "file": "han.geojson",
+      "featureCount": 2,
+      "primaryFeatureCount": 0,
+      "invalidGeometry": [],
+      "positiveOverlapPairs": 0,
+      "timelineParserCompatible": true
+    },
+    {
+      "file": "jin.geojson",
+      "featureCount": 5,
+      "primaryFeatureCount": 1,
+      "invalidGeometry": [],
+      "positiveOverlapPairs": 0,
+      "timelineParserCompatible": true
+    },
+    {
+      "file": "liao.geojson",
+      "featureCount": 6,
+      "primaryFeatureCount": 1,
+      "invalidGeometry": [],
+      "positiveOverlapPairs": 0,
+      "timelineParserCompatible": true
+    },
+    {
+      "file": "ming.geojson",
+      "featureCount": 2,
+      "primaryFeatureCount": 0,
+      "invalidGeometry": [],
+      "positiveOverlapPairs": 0,
+      "timelineParserCompatible": true
+    },
+    {
+      "file": "mongol.geojson",
+      "featureCount": 6,
+      "primaryFeatureCount": 1,
+      "invalidGeometry": [],
+      "positiveOverlapPairs": 0,
+      "timelineParserCompatible": true
+    },
+    {
+      "file": "northern_southern_dynasties.geojson",
+      "featureCount": 4,
+      "primaryFeatureCount": 0,
+      "invalidGeometry": [],
+      "positiveOverlapPairs": 0,
+      "timelineParserCompatible": true
+    },
+    {
+      "file": "qin.geojson",
+      "featureCount": 1,
+      "primaryFeatureCount": 0,
+      "invalidGeometry": [],
+      "positiveOverlapPairs": 0,
+      "timelineParserCompatible": true
+    },
+    {
+      "file": "qing.geojson",
+      "featureCount": 1,
+      "primaryFeatureCount": 0,
+      "invalidGeometry": [],
+      "positiveOverlapPairs": 0,
+      "timelineParserCompatible": true
+    },
+    {
+      "file": "qocho.geojson",
+      "featureCount": 6,
+      "primaryFeatureCount": 1,
+      "invalidGeometry": [],
+      "positiveOverlapPairs": 0,
+      "timelineParserCompatible": true
+    },
+    {
+      "file": "song.geojson",
+      "featureCount": 6,
+      "primaryFeatureCount": 0,
+      "invalidGeometry": [],
+      "positiveOverlapPairs": 0,
+      "timelineParserCompatible": true
+    },
+    {
+      "file": "sui.geojson",
+      "featureCount": 2,
+      "primaryFeatureCount": 0,
+      "invalidGeometry": [],
+      "positiveOverlapPairs": 0,
+      "timelineParserCompatible": true
+    },
+    {
+      "file": "tang.geojson",
+      "featureCount": 3,
+      "primaryFeatureCount": 0,
+      "invalidGeometry": [],
+      "positiveOverlapPairs": 0,
+      "timelineParserCompatible": true
+    },
+    {
+      "file": "three_kingdoms.geojson",
+      "featureCount": 3,
+      "primaryFeatureCount": 0,
+      "invalidGeometry": [],
+      "positiveOverlapPairs": 0,
+      "timelineParserCompatible": true
+    },
+    {
+      "file": "western_jin.geojson",
+      "featureCount": 2,
+      "primaryFeatureCount": 0,
+      "invalidGeometry": [],
+      "positiveOverlapPairs": 0,
+      "timelineParserCompatible": true
+    },
+    {
+      "file": "western_xia.geojson",
+      "featureCount": 6,
+      "primaryFeatureCount": 1,
+      "invalidGeometry": [],
+      "positiveOverlapPairs": 0,
+      "timelineParserCompatible": true
+    },
+    {
+      "file": "yuan.geojson",
+      "featureCount": 1,
+      "primaryFeatureCount": 0,
+      "invalidGeometry": [],
+      "positiveOverlapPairs": 0,
+      "timelineParserCompatible": true
+    }
+  ]
+}

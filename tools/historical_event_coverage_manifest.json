@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "purposeZh": "这是一份经史料目录审阅后的‘重大事件最小集’，用于检查应用事件轴是否漏收关键断裂、建政、战争、制度或文化节点。它不是用条目数量替代史实审阅；每一范围须先建立来源与最小集，才允许声明事件覆盖完成。",
+  "sourceCatalog": {
+    "shiji": {
+      "titleZh": "《史记》",
+      "url": "https://ctext.org/shiji"
+    },
+    "hanshu": {
+      "titleZh": "《汉书》",
+      "url": "https://ctext.org/han-shu"
+    },
+    "houhanshu": {
+      "titleZh": "《后汉书》",
+      "url": "https://ctext.org/hou-han-shu"
+    },
+    "sanguozhi": {
+      "titleZh": "《三国志》",
+      "url": "https://ctext.org/sanguozhi"
+    },
+    "zizhitongjian": {
+      "titleZh": "《资治通鉴》",
+      "url": "https://ctext.org/zizhi-tongjian"
+    },
+    "weishu": {
+      "titleZh": "《魏书》",
+      "url": "https://ctext.org/wiki.pl?if=en&res=801592"
+    },
+    "songshu": {
+      "titleZh": "《宋书》",
+      "url": "https://ctext.org/wiki.pl?if=en&res=731001"
+    },
+    "nanqishu": {
+      "titleZh": "《南齐书》",
+      "url": "https://ctext.org/wiki.pl?if=en&res=831146"
+    },
+    "songshi": {
+      "titleZh": "《宋史》",
+      "url": "https://ctext.org/wiki.pl?if=gb&res=889645"
+    },
+    "jinshi": {
+      "titleZh": "《金史》",
+      "url": "https://ctext.org/wiki.pl?if=gb&remap=gb&res=841445"
+    },
+    "yuanshi": {
+      "titleZh": "《元史》",
+      "url": "https://ctext.org/wiki.pl?if=gb&res=378457"
+    },
+    "qingshigao": {
+      "titleZh": "《清史稿》",
+      "url": "https://ctext.org/wiki.pl?if=gb&res=98755"
+    }
+  },
+  "scopes": [
+    {
+      "id": "chu_han_transition",
+      "titleZh": "秦末、楚汉之争",
+      "dynastyIds": ["qin", "han"],
+      "timelinePeriodIds": ["chu_han_transition"],
+      "sourceRefs": ["shiji", "zizhitongjian"],
+      "referenceEvents": [
+        {"id": "daze", "titleZh": "陈胜吴广起义", "minYear": -209, "maxYear": -209, "eventIds": ["event_qin_014"]},
+        {"id": "julu", "titleZh": "巨鹿之战", "minYear": -207, "maxYear": -207, "eventIds": ["event_qin_015"]},
+        {"id": "qin_fall", "titleZh": "刘邦入关、子婴降秦", "minYear": -206, "maxYear": -206, "eventIds": ["event_qin_016"]},
+        {"id": "hongmen", "titleZh": "鸿门宴", "minYear": -206, "maxYear": -206, "eventIds": ["event_qin_017"]},
+        {"id": "feudal", "titleZh": "项羽分封诸侯", "minYear": -206, "maxYear": -206, "eventIds": ["event_xihan_001"]},
+        {"id": "three_qin", "titleZh": "刘邦还定三秦", "minYear": -206, "maxYear": -206, "eventIds": ["event_chuhan_004"]},
+        {"id": "pengcheng", "titleZh": "彭城之战", "minYear": -205, "maxYear": -205, "eventIds": ["event_chuhan_001"]},
+        {"id": "xingyang", "titleZh": "荥阳、成皋相持", "minYear": -204, "maxYear": -204, "eventIds": ["event_chuhan_005"]},
+        {"id": "honggou", "titleZh": "鸿沟议和", "minYear": -203, "maxYear": -203, "eventIds": ["event_chuhan_006"]},
+        {"id": "gaixia", "titleZh": "垓下之战", "minYear": -202, "maxYear": -202, "eventIds": ["event_chuhan_002"]}
+      ]
+    },
+    {
+      "id": "han",
+      "titleZh": "两汉与新莽",
+      "dynastyIds": ["han", "xin"],
+      "timelinePeriodIds": ["han"],
+      "sourceRefs": ["hanshu", "houhanshu", "zizhitongjian", "sanguozhi"],
+      "referenceEvents": [
+        {"id": "xihan_founding", "titleZh": "西汉建立", "minYear": -202, "maxYear": -202, "eventIds": ["event_xihan_023"]},
+        {"id": "baideng", "titleZh": "白登之围", "minYear": -200, "maxYear": -200, "eventIds": ["event_xihan_002"]},
+        {"id": "lv", "titleZh": "吕后临朝与诛诸吕", "minYear": -188, "maxYear": -180, "eventIds": ["event_xihan_004", "event_xihan_005"]},
+        {"id": "seven_states", "titleZh": "七国之乱", "minYear": -154, "maxYear": -154, "eventIds": ["event_xihan_007"]},
+        {"id": "zhangqian", "titleZh": "张骞通西域", "minYear": -138, "maxYear": -138, "eventIds": ["event_xihan_010"]},
+        {"id": "wudi_north", "titleZh": "卫青、霍去病北伐与漠北之战", "minYear": -127, "maxYear": -119, "eventIds": ["event_xihan_011", "event_xihan_012", "event_xihan_013"]},
+        {"id": "dayuan", "titleZh": "李广利伐大宛（贰师之战）", "minYear": -101, "maxYear": -101, "eventIds": ["event_xihan_dayuan_campaign"]},
+        {"id": "western_regions", "titleZh": "西域都护设立", "minYear": -60, "maxYear": -60, "eventIds": ["event_xihan_020"]},
+        {"id": "xin_founding", "titleZh": "王莽建新、西汉亡", "minYear": 9, "maxYear": 9, "eventIds": ["event_xihan_022"]},
+        {"id": "green_forest", "titleZh": "绿林军起事", "minYear": 17, "maxYear": 17, "eventIds": ["event_xin_003"]},
+        {"id": "red_eyebrows", "titleZh": "赤眉军起事", "minYear": 18, "maxYear": 18, "eventIds": ["event_xin_006"]},
+        {"id": "kunyang", "titleZh": "昆阳之战", "minYear": 23, "maxYear": 23, "eventIds": ["event_xin_004"]},
+        {"id": "xin_fall", "titleZh": "长安陷落、新朝覆灭", "minYear": 23, "maxYear": 23, "eventIds": ["event_xin_005"]},
+        {"id": "donghan_founding", "titleZh": "光武中兴与东汉建立", "minYear": 25, "maxYear": 25, "eventIds": ["event_donghan_001"]},
+        {"id": "ban_chao", "titleZh": "班超经营西域", "minYear": 73, "maxYear": 73, "eventIds": ["event_donghan_005"]},
+        {"id": "northern_xiongnu", "titleZh": "窦宪破北匈奴", "minYear": 89, "maxYear": 89, "eventIds": ["event_donghan_007"]},
+        {"id": "paper", "titleZh": "蔡伦改进造纸术", "minYear": 105, "maxYear": 105, "eventIds": ["event_donghan_009"]},
+        {"id": "party_prohibitions", "titleZh": "两次党锢之祸", "minYear": 166, "maxYear": 169, "eventIds": ["event_donghan_012", "event_donghan_013"]},
+        {"id": "yellow_turban", "titleZh": "黄巾起义", "minYear": 184, "maxYear": 184, "eventIds": ["event_donghan_014"]},
+        {"id": "dong_zhuo", "titleZh": "董卓乱政与关东诸侯讨董", "minYear": 189, "maxYear": 190, "eventIds": ["event_donghan_015", "event_donghan_016"]},
+        {"id": "jiangdong", "titleZh": "孙策经营江东、孙权继承", "minYear": 195, "maxYear": 200, "eventIds": ["event_sunwu_001", "event_sunwu_002"]},
+        {"id": "xuchang", "titleZh": "曹操迎献帝都许", "minYear": 196, "maxYear": 196, "eventIds": ["event_donghan_017"]},
+        {"id": "guandu", "titleZh": "官渡之战", "minYear": 200, "maxYear": 200, "eventIds": ["event_donghan_018"]},
+        {"id": "xinye", "titleZh": "刘备依刘表屯新野", "minYear": 201, "maxYear": 201, "eventIds": ["event_donghan_022"]},
+        {"id": "longzhong", "titleZh": "三顾茅庐与隆中对", "minYear": 207, "maxYear": 207, "eventIds": ["event_donghan_023"]},
+        {"id": "jingzhou", "titleZh": "荆州降曹与刘备南撤", "minYear": 208, "maxYear": 208, "eventIds": ["event_donghan_024"]},
+        {"id": "chibi", "titleZh": "赤壁之战", "minYear": 208, "maxYear": 208, "eventIds": ["event_donghan_019"]},
+        {"id": "jingnan_gongan", "titleZh": "刘备收取荆南四郡、治公安", "minYear": 209, "maxYear": 209, "eventIds": ["event_donghan_025"]},
+        {"id": "yizhou", "titleZh": "刘备夺取益州", "minYear": 214, "maxYear": 214, "eventIds": ["event_donghan_026"]},
+        {"id": "cao_hanzhong", "titleZh": "曹操平定汉中、张鲁降曹", "minYear": 215, "maxYear": 215, "eventIds": ["event_donghan_cao_hanzhong"]},
+        {"id": "xiang_river", "titleZh": "孙刘湘水划界", "minYear": 215, "maxYear": 215, "eventIds": ["event_donghan_027"]},
+        {"id": "hanzhong_campaign", "titleZh": "刘备进军汉中", "minYear": 217, "maxYear": 217, "eventIds": ["event_donghan_028"]},
+        {"id": "hanzhong_capture", "titleZh": "刘备夺取汉中、自称汉中王", "minYear": 219, "maxYear": 219, "eventIds": ["event_donghan_029"]},
+        {"id": "fancheng", "titleZh": "樊城之战与关羽北伐", "minYear": 219, "maxYear": 219, "eventIds": ["event_donghan_fancheng"]},
+        {"id": "jingzhou_fall", "titleZh": "吕蒙袭取荆州、关羽败亡", "minYear": 219, "maxYear": 219, "eventIds": ["event_donghan_jingzhou_fall"]},
+        {"id": "abdication", "titleZh": "曹丕代汉", "minYear": 220, "maxYear": 220, "eventIds": ["event_donghan_021"]}
+      ]
+    },
+    {
+      "id": "three_kingdoms",
+      "titleZh": "三国鼎立与魏末",
+      "dynastyIds": ["sanguo"],
+      "timelinePeriodIds": ["three_kingdoms"],
+      "sourceRefs": ["sanguozhi", "zizhitongjian"],
+      "referenceEvents": [
+        {"id": "wei_capital", "titleZh": "曹魏定都洛阳", "minYear": 220, "maxYear": 220, "eventIds": ["event_caowei_004"]},
+        {"id": "shuhan_founding", "titleZh": "刘备称帝建蜀汉", "minYear": 221, "maxYear": 221, "eventIds": ["event_shuhan_001"]},
+        {"id": "yiling", "titleZh": "夷陵之战", "minYear": 222, "maxYear": 222, "eventIds": ["event_shuhan_002"]},
+        {"id": "wu_independence", "titleZh": "孙权改元黄武、脱离魏臣属", "minYear": 222, "maxYear": 222, "eventIds": ["event_dongwu_001"]},
+        {"id": "nanzhong", "titleZh": "诸葛亮南征平定南中", "minYear": 225, "maxYear": 225, "eventIds": ["event_shuhan_003"]},
+        {"id": "northern_expeditions", "titleZh": "诸葛亮北伐与五丈原", "minYear": 228, "maxYear": 234, "eventIds": ["event_shuhan_004", "event_shuhan_005", "event_shuhan_006"]},
+        {"id": "wu_emperor", "titleZh": "孙权称帝", "minYear": 229, "maxYear": 229, "eventIds": ["event_dongwu_003"]},
+        {"id": "liaodong", "titleZh": "司马懿平辽东、灭公孙渊", "minYear": 238, "maxYear": 238, "eventIds": ["event_caowei_liaodong"]},
+        {"id": "gaoping", "titleZh": "高平陵之变", "minYear": 249, "maxYear": 249, "eventIds": ["event_caowei_009"]},
+        {"id": "shu_fall", "titleZh": "魏灭蜀", "minYear": 263, "maxYear": 263, "eventIds": ["event_caowei_012"]},
+        {"id": "jin_king", "titleZh": "司马昭进爵晋王", "minYear": 264, "maxYear": 264, "eventIds": ["event_caowei_013"]}
+      ]
+    },
+    {
+      "id": "northern_southern_dynasties",
+      "titleZh": "南北朝",
+      "dynastyIds": ["nanbeichao"],
+      "timelinePeriodIds": ["eastern_jin_sixteen_kingdoms", "northern_southern_dynasties"],
+      "sourceRefs": ["weishu", "songshu", "nanqishu", "zizhitongjian"],
+      "referenceEvents": [
+        {"id": "northern_wei_founding", "titleZh": "北魏建立", "minYear": 386, "maxYear": 386, "eventIds": ["event_beiwei_001"]},
+        {"id": "liu_song_founding", "titleZh": "刘裕受禅建立刘宋", "minYear": 420, "maxYear": 420, "eventIds": ["event_liusong_001"]},
+        {"id": "hu_xia_fall", "titleZh": "北魏灭胡夏", "minYear": 431, "maxYear": 431, "eventIds": ["event_beiwei_002"]},
+        {"id": "northern_unification", "titleZh": "北魏灭北凉、统一北方", "minYear": 439, "maxYear": 439, "eventIds": ["event_beiwei_003"]},
+        {"id": "taiwu_persecution", "titleZh": "太武帝灭佛", "minYear": 445, "maxYear": 446, "eventIds": ["event_beiwei_004"]},
+        {"id": "yuanjia_expedition", "titleZh": "元嘉北伐", "minYear": 450, "maxYear": 450, "eventIds": ["event_liusong_004"]},
+        {"id": "southern_qi_founding", "titleZh": "萧道成代宋建齐", "minYear": 479, "maxYear": 479, "eventIds": ["event_nanqi_001"]},
+        {"id": "northern_wei_land_and_local", "titleZh": "北魏均田制与三长制", "minYear": 485, "maxYear": 486, "eventIds": ["event_beiwei_006", "event_beiwei_007"]},
+        {"id": "sinicization", "titleZh": "孝文帝迁洛与汉化改革", "minYear": 494, "maxYear": 495, "eventIds": ["event_beiwei_008", "event_beiwei_009"]},
+        {"id": "liang_founding", "titleZh": "萧衍受禅建立梁", "minYear": 502, "maxYear": 502, "eventIds": ["event_nanliang_001"]},
+        {"id": "six_garrisons", "titleZh": "六镇起义", "minYear": 523, "maxYear": 523, "eventIds": ["event_beiwei_011"]},
+        {"id": "heyin", "titleZh": "河阴之变", "minYear": 528, "maxYear": 528, "eventIds": ["event_beiwei_012"]},
+        {"id": "wei_partition", "titleZh": "北魏分裂、东魏与西魏形成", "minYear": 534, "maxYear": 535, "eventIds": ["event_beiwei_015", "event_dongwei_001", "event_xiwei_001"]},
+        {"id": "mangshan", "titleZh": "邙山之战", "minYear": 543, "maxYear": 543, "eventIds": ["event_dongwei_002"]},
+        {"id": "houjing", "titleZh": "侯景之乱", "minYear": 548, "maxYear": 548, "eventIds": ["event_nanliang_005"]},
+        {"id": "northern_qi_founding", "titleZh": "高洋代东魏建北齐", "minYear": 550, "maxYear": 550, "eventIds": ["event_beiqi_001"]},
+        {"id": "northern_zhou_and_chen", "titleZh": "北周、陈朝建立", "minYear": 557, "maxYear": 557, "eventIds": ["event_beizhou_001", "event_nanchen_001"]},
+        {"id": "zhou_wudi", "titleZh": "周武帝亲政与建德灭佛", "minYear": 572, "maxYear": 574, "eventIds": ["event_beizhou_002", "event_beizhou_004"]},
+        {"id": "northern_qi_fall", "titleZh": "北周灭北齐", "minYear": 577, "maxYear": 577, "eventIds": ["event_beizhou_003"]},
+        {"id": "sui_founding", "titleZh": "杨坚受禅建立隋", "minYear": 581, "maxYear": 581, "eventIds": ["event_sui_001"]},
+        {"id": "chen_fall", "titleZh": "隋灭陈、统一完成", "minYear": 588, "maxYear": 589, "eventIds": ["event_nanchen_004", "event_nanchen_005"]},
+        {"id": "culture", "titleZh": "祖冲之《大明历》与《昭明文选》", "minYear": 465, "maxYear": 520, "eventIds": ["event_nanliang_004", "event_nanliang_002"]}
+      ]
+    },
+    {
+      "id": "song",
+      "titleZh": "宋与辽、西夏、金、蒙古—元并行时期",
+      "dynastyIds": ["song"],
+      "timelinePeriodIds": ["song"],
+      "sourceRefs": ["songshi", "jinshi", "yuanshi"],
+      "referenceEvents": [
+        {"id": "chenqiao", "titleZh": "陈桥兵变、北宋建立", "minYear": 960, "maxYear": 960, "eventIds": ["event_beisong_001"]},
+        {"id": "southern_tang", "titleZh": "宋灭南唐", "minYear": 974, "maxYear": 975, "eventIds": ["event_beisong_003"]},
+        {"id": "northern_han", "titleZh": "宋灭北汉", "minYear": 979, "maxYear": 979, "eventIds": ["event_beisong_004"]},
+        {"id": "liao_wars", "titleZh": "高梁河、雍熙北伐失利", "minYear": 979, "maxYear": 986, "eventIds": ["event_beisong_005"]},
+        {"id": "chanyuan", "titleZh": "澶渊之盟", "minYear": 1004, "maxYear": 1005, "eventIds": ["event_beisong_006"]},
+        {"id": "song_xia_wars", "titleZh": "宋夏战争与庆历和议", "minYear": 1040, "maxYear": 1044, "eventIds": ["event_beisong_007", "event_beisong_008", "event_beisong_009", "event_beisong_010"]},
+        {"id": "wang_anshi", "titleZh": "王安石变法", "minYear": 1069, "maxYear": 1085, "eventIds": ["event_beisong_011"]},
+        {"id": "alliance_liao", "titleZh": "海上之盟与辽亡", "minYear": 1119, "maxYear": 1125, "eventIds": ["event_beisong_014"]},
+        {"id": "northern_song_rebellions", "titleZh": "宋江、方腊起义", "minYear": 1119, "maxYear": 1121, "eventIds": ["event_beisong_020", "event_beisong_019"]},
+        {"id": "jingkang", "titleZh": "靖康之变", "minYear": 1126, "maxYear": 1127, "eventIds": ["event_jindyn_004"]},
+        {"id": "jianyan", "titleZh": "建炎南渡", "minYear": 1127, "maxYear": 1130, "eventIds": ["event_nansong_001"]},
+        {"id": "yuefei", "titleZh": "岳飞北伐、绍兴和议与岳飞被害", "minYear": 1140, "maxYear": 1142, "eventIds": ["event_nansong_004", "event_nansong_005", "event_nansong_006"]},
+        {"id": "longxing", "titleZh": "隆兴北伐与隆兴和议", "minYear": 1163, "maxYear": 1164, "eventIds": ["event_nansong_007", "event_nansong_008"]},
+        {"id": "mongol_kublai", "titleZh": "忽必烈即大汗、蒙古帝国向大元转型", "minYear": 1260, "maxYear": 1264, "eventIds": ["event_yuan_006", "event_yuan_007"]},
+        {"id": "song_jin_mongol", "titleZh": "蒙宋联合灭金与端平入洛", "minYear": 1233, "maxYear": 1234, "eventIds": ["event_nansong_011", "event_nansong_012"]},
+        {"id": "xiangyang", "titleZh": "襄阳保卫战", "minYear": 1267, "maxYear": 1273, "eventIds": ["event_nansong_014"]},
+        {"id": "yashan", "titleZh": "崖山海战、南宋覆亡", "minYear": 1279, "maxYear": 1279, "eventIds": ["event_yuan_009"]},
+        {"id": "culture", "titleZh": "活字印刷、通鉴、梦溪笔谈与汴京文化", "minYear": 1040, "maxYear": 1110, "eventIds": ["event_beisong_015", "event_beisong_016", "event_beisong_017", "event_beisong_018"]}
+      ]
+    },
+    {
+      "id": "qing",
+      "titleZh": "后金、清与晚清变局",
+      "dynastyIds": ["qing"],
+      "timelinePeriodIds": ["ming", "qing"],
+      "sourceRefs": ["qingshigao"],
+      "referenceEvents": [
+        {"id": "jianzhou_rise", "titleZh": "努尔哈赤兴起与统一女真", "minYear": 1583, "maxYear": 1583, "eventIds": ["event_qing_001"]},
+        {"id": "later_jin", "titleZh": "建立后金", "minYear": 1616, "maxYear": 1616, "eventIds": ["event_qing_002"]},
+        {"id": "sarhu", "titleZh": "萨尔浒之战", "minYear": 1619, "maxYear": 1619, "eventIds": ["event_qing_003"]},
+        {"id": "qing_name", "titleZh": "改国号大清", "minYear": 1636, "maxYear": 1636, "eventIds": ["event_qing_004"]},
+        {"id": "songjin", "titleZh": "松锦之战", "minYear": 1640, "maxYear": 1642, "eventIds": ["event_qing_005"]},
+        {"id": "qing_entry", "titleZh": "清军入关与南明抗清", "minYear": 1644, "maxYear": 1645, "eventIds": ["event_qing_007", "event_nanming_001"]},
+        {"id": "three_feudatories", "titleZh": "三藩之乱", "minYear": 1673, "maxYear": 1681, "eventIds": ["event_qing_011"]},
+        {"id": "taiwan", "titleZh": "施琅平台湾", "minYear": 1683, "maxYear": 1683, "eventIds": ["event_qing_012"]},
+        {"id": "nerchinsk", "titleZh": "雅克萨之战与《尼布楚条约》", "minYear": 1685, "maxYear": 1689, "eventIds": ["event_qing_013"]},
+        {"id": "dzungar", "titleZh": "平定准噶尔", "minYear": 1755, "maxYear": 1759, "eventIds": ["event_qing_020"]},
+        {"id": "white_lotus", "titleZh": "白莲教起义", "minYear": 1796, "maxYear": 1804, "eventIds": ["event_qing_023"]},
+        {"id": "first_opium", "titleZh": "鸦片战争与《南京条约》", "minYear": 1840, "maxYear": 1842, "eventIds": ["event_qing_024", "event_qing_025"]},
+        {"id": "taiping", "titleZh": "太平天国运动", "minYear": 1851, "maxYear": 1864, "eventIds": ["event_qing_026"]},
+        {"id": "second_opium", "titleZh": "第二次鸦片战争与《天津》《北京》条约", "minYear": 1856, "maxYear": 1860, "eventIds": ["event_qing_027", "event_qing_029", "event_qing_028"]},
+        {"id": "self_strengthening", "titleZh": "洋务运动", "minYear": 1861, "maxYear": 1895, "eventIds": ["event_qing_030"]},
+        {"id": "xinjiang", "titleZh": "左宗棠西征收复新疆", "minYear": 1876, "maxYear": 1878, "eventIds": ["event_qing_040"]},
+        {"id": "sino_french", "titleZh": "中法战争", "minYear": 1884, "maxYear": 1885, "eventIds": ["event_qing_041"]},
+        {"id": "sino_japanese", "titleZh": "甲午战争与《马关条约》", "minYear": 1894, "maxYear": 1895, "eventIds": ["event_qing_031", "event_qing_032"]},
+        {"id": "leasehold", "titleZh": "列强租借地与瓜分危机", "minYear": 1897, "maxYear": 1899, "eventIds": ["event_qing_042"]},
+        {"id": "reform", "titleZh": "戊戌变法与清末新政", "minYear": 1898, "maxYear": 1906, "eventIds": ["event_qing_033", "event_qing_036", "event_qing_037"]},
+        {"id": "boxer", "titleZh": "义和团、八国联军与《辛丑条约》", "minYear": 1900, "maxYear": 1901, "eventIds": ["event_qing_034", "event_qing_035"]},
+        {"id": "revolution", "titleZh": "辛亥革命与清帝退位", "minYear": 1911, "maxYear": 1912, "eventIds": ["event_qing_038", "event_qing_039"]}
+      ]
+    }
+  ]
+}

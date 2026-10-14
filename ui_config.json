@@ -1,0 +1,13 @@
+{
+  "dynastyOrder": ["qin", "han", "tang", "song", "ming"],
+  "timelineRange": { "start": -221, "end": 1644 },
+  "eventTypes": [
+    { "type": "war", "labelZh": "战争", "labelEn": "War", "icon": "⚔️", "color": "#B91C1C" },
+    { "type": "reform", "labelZh": "改革", "labelEn": "Reform", "icon": "📜", "color": "#2563EB" },
+    { "type": "diplomacy", "labelZh": "外交", "labelEn": "Diplomacy", "icon": "🤝", "color": "#0D9488" },
+    { "type": "disaster", "labelZh": "灾害", "labelEn": "Disaster", "icon": "⚡", "color": "#F59E0B" },
+    { "type": "culture", "labelZh": "文化", "labelEn": "Culture", "icon": "🎨", "color": "#7C3AED" },
+    { "type": "politics", "labelZh": "政治", "labelEn": "Politics", "icon": "👑", "color": "#111827" }
+  ],
+  "difficultyLevels": []
+}

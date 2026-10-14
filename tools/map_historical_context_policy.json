@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "purposeZh": "完整事件地图的中国史/世界史图层归属政策。china 表示本应用的中国历史地图语境，不是现代主权宣称。该文件按可再分发来源的 sourceName 约束生成器与全帧迁移，避免仅修正某一个事件的图层。",
+  "sourceNameContexts": {
+    "Minyue": "china",
+    "Nanyue": "china",
+    "Northern Xiongnu": "china",
+    "Göktürk Khaganate": "china",
+    "Eastern Göktürks": "china",
+    "Western Göktürks": "china",
+    "Four Oirats": "china"
+  },
+  "basisZh": {
+    "Minyue": "秦汉过渡与西汉东南沿海并行政权。",
+    "Nanyue": "秦末—西汉岭南并行政权。",
+    "Northern Xiongnu": "两汉北方边疆史的直接政治主体。",
+    "Göktürk Khaganate": "北朝、隋唐边疆互动中的突厥汗国。",
+    "Eastern Göktürks": "唐灭东突厥事件及唐初北方边疆政局的直接主体。",
+    "Western Göktürks": "唐经营西域与灭西突厥事件的直接主体。",
+    "Four Oirats": "明代北方边疆史与土木堡之变的直接主体。"
+  }
+}

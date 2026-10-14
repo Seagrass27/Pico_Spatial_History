@@ -1,0 +1,416 @@
+{
+  "schemaVersion": 6,
+  "descriptionZh": "timeline_mvp 时间轴中国政权疆域素材。宋代六个并行政权卡片均使用主政权加同年上下文政权的地图。",
+  "crs": "WGS84 (urn:ogc:def:crs:OGC:1.3:CRS84)",
+  "sourceZh": "historical_territories_researched 最新审计整图帧；核心中国与世界政权几何来自 Cliopatria v0.1.3，并经政权状态链、事件断言和整图重建校验。",
+  "scopeZh": "主节点为代表年份快照；独立并行政权卡片仅绘制自身疆域。吐蕃诸部仅保留为宋代快照的区域性概括。",
+  "selectionRuleZh": "每个节点保留既有代表年份和稳定的中国历史上下文政权范围；几何直接从同一代表年的最新审计整图帧派生，排除临时禅代庭、重复断言覆盖层和世界政权。",
+  "count": 20,
+  "nodes": [
+    {
+      "id": "qin",
+      "file": "qin.geojson",
+      "nameZh": "秦",
+      "nameEn": "Qin Dynasty",
+      "type": "dynasty",
+      "startYear": -221,
+      "endYear": -206,
+      "referenceYear": -215,
+      "sourceFrame": "researched-006--215",
+      "featureCount": 1,
+      "featureNamesZh": [
+        "秦"
+      ],
+      "selectionReasonZh": "取秦统一后、北击匈奴和南方经营已展开的公元前215年，避免以公元前221年建朝瞬间代替成熟疆域。"
+    },
+    {
+      "id": "chu_han_transition",
+      "file": "chu_han_transition.geojson",
+      "nameZh": "楚汉之争",
+      "nameEn": "Chu-Han Contention",
+      "type": "period",
+      "startYear": -206,
+      "endYear": -202,
+      "referenceYear": -206,
+      "sourceFrame": "researched-013--206",
+      "featureCount": 18,
+      "featureNamesZh": [
+        "临江国",
+        "九江国",
+        "代国",
+        "匈奴",
+        "南越",
+        "塞国",
+        "常山国",
+        "殷国",
+        "汉王",
+        "河南国",
+        "济北国",
+        "翟",
+        "胶东国",
+        "西楚",
+        "辽东国",
+        "闽越",
+        "雍国",
+        "韩国"
+      ],
+      "selectionReasonZh": "取项羽分封诸侯的公元前206年，最能表达秦亡后西楚、诸侯诸国与汉王势力并立的初始格局。"
+    },
+    {
+      "id": "han",
+      "file": "han.geojson",
+      "nameZh": "汉",
+      "nameEn": "Han Dynasty",
+      "type": "dynasty",
+      "startYear": -202,
+      "endYear": 220,
+      "referenceYear": -104,
+      "sourceFrame": "researched-025--104",
+      "featureCount": 2,
+      "featureNamesZh": [
+        "匈奴",
+        "西汉"
+      ],
+      "selectionReasonZh": "取汉武帝后期的公元前104年。南越、卫满朝鲜已先后纳入汉郡县，西汉扩展后的典型版图已形成，尚未进入东汉的收缩与分裂阶段。"
+    },
+    {
+      "id": "three_kingdoms",
+      "file": "three_kingdoms.geojson",
+      "nameZh": "三国",
+      "nameEn": "Three Kingdoms",
+      "type": "period",
+      "startYear": 220,
+      "endYear": 280,
+      "referenceYear": 240,
+      "sourceFrame": "researched-063-240",
+      "featureCount": 3,
+      "featureNamesZh": [
+        "东吴",
+        "曹魏",
+        "蜀汉"
+      ],
+      "selectionReasonZh": "取魏、蜀、吴三方政权均已建立且边界相对稳定的240年，避免220年至222年国号和建国过程尚未完成的过渡状态。"
+    },
+    {
+      "id": "western_jin",
+      "file": "western_jin.geojson",
+      "nameZh": "西晋",
+      "nameEn": "Western Jin",
+      "type": "dynasty",
+      "startYear": 265,
+      "endYear": 316,
+      "referenceYear": 291,
+      "sourceFrame": "researched-074-291",
+      "featureCount": 2,
+      "featureNamesZh": [
+        "吐谷浑",
+        "西晋"
+      ],
+      "selectionReasonZh": "取280年灭吴后、八王之乱全面破坏统一格局前的291年，代表西晋短暂统一时期。"
+    },
+    {
+      "id": "eastern_jin_sixteen_kingdoms",
+      "file": "eastern_jin_sixteen_kingdoms.geojson",
+      "nameZh": "东晋十六国",
+      "nameEn": "Eastern Jin and Sixteen Kingdoms",
+      "type": "period",
+      "startYear": 317,
+      "endYear": 420,
+      "referenceYear": 354,
+      "sourceFrame": "researched-085-354",
+      "featureCount": 5,
+      "featureNamesZh": [
+        "东晋",
+        "前凉",
+        "前燕",
+        "前秦",
+        "吐谷浑"
+      ],
+      "selectionReasonZh": "取东晋、前凉、前燕、前秦等主要政权并立的354年，能清晰展示十六国前中期的多政权格局，未以单一前秦北方统一期取代整个阶段。"
+    },
+    {
+      "id": "northern_southern_dynasties",
+      "file": "northern_southern_dynasties.geojson",
+      "nameZh": "南北朝",
+      "nameEn": "Northern and Southern Dynasties",
+      "type": "period",
+      "startYear": 420,
+      "endYear": 589,
+      "referenceYear": 557,
+      "sourceFrame": "researched-129-557",
+      "featureCount": 4,
+      "featureNamesZh": [
+        "北周",
+        "北齐",
+        "南陈",
+        "吐谷浑"
+      ],
+      "selectionReasonZh": "取南陈取代梁、北齐与北周并立的557年，南北对峙及北方东西分立同时清晰，是南北朝后期最具辨识度的构成。"
+    },
+    {
+      "id": "sui",
+      "file": "sui.geojson",
+      "nameZh": "隋",
+      "nameEn": "Sui Dynasty",
+      "type": "dynasty",
+      "startYear": 581,
+      "endYear": 618,
+      "referenceYear": 605,
+      "sourceFrame": "researched-145-605",
+      "featureCount": 2,
+      "featureNamesZh": [
+        "吐谷浑",
+        "隋"
+      ],
+      "selectionReasonZh": "取589年统一完成后的605年，避开隋灭陈当年两个政权在来源有效期边界上并存的记录，呈现稳定统一期。"
+    },
+    {
+      "id": "tang",
+      "file": "tang.geojson",
+      "nameZh": "唐",
+      "nameEn": "Tang Dynasty",
+      "type": "dynasty",
+      "startYear": 618,
+      "endYear": 907,
+      "referenceYear": 743,
+      "sourceFrame": "researched-161-743",
+      "featureCount": 3,
+      "featureNamesZh": [
+        "南诏",
+        "吐蕃帝国",
+        "唐"
+      ],
+      "selectionReasonZh": "取开元末、天宝初的743年，唐朝国力和疆域处于高峰，且吐蕃、南诏等同时期重要政权格局明确。"
+    },
+    {
+      "id": "five_dynasties_ten_kingdoms",
+      "file": "five_dynasties_ten_kingdoms.geojson",
+      "nameZh": "五代十国",
+      "nameEn": "Five Dynasties and Ten Kingdoms",
+      "type": "period",
+      "startYear": 907,
+      "endYear": 979,
+      "referenceYear": 938,
+      "sourceFrame": "researched-185-938",
+      "featureCount": 13,
+      "featureNamesZh": [
+        "于阗国",
+        "南唐",
+        "南汉",
+        "后晋",
+        "后蜀",
+        "吐蕃",
+        "吴越",
+        "大理国",
+        "楚（马楚）",
+        "甘州回鹘",
+        "荆南",
+        "辽",
+        "高昌回鹘"
+      ],
+      "selectionReasonZh": "取后晋、南唐、后蜀、南汉、吴越、马楚、荆南、辽等并立的938年，主要五代十国政权均已形成，尚未进入宋初统一过程。"
+    },
+    {
+      "id": "song",
+      "file": "song.geojson",
+      "nameZh": "宋",
+      "nameEn": "Song Dynasty",
+      "type": "dynasty",
+      "startYear": 960,
+      "endYear": 1279,
+      "referenceYear": 1100,
+      "sourceFrame": "researched-214-1100",
+      "featureCount": 6,
+      "featureNamesZh": [
+        "北宋",
+        "吐蕃诸部",
+        "大理国",
+        "西夏",
+        "辽",
+        "高昌回鹘"
+      ],
+      "selectionReasonZh": "取北宋中后期的1100年。宋、辽、西夏和大理等长期并立关系稳定，未混入金和蒙古兴起后改写的终局性格局，因此作为“宋”时间轴节点的代表图。"
+    },
+    {
+      "id": "yuan",
+      "file": "yuan.geojson",
+      "nameZh": "元",
+      "nameEn": "Yuan Dynasty",
+      "type": "dynasty",
+      "startYear": 1271,
+      "endYear": 1368,
+      "referenceYear": 1295,
+      "sourceFrame": "researched-255-1295",
+      "featureCount": 1,
+      "featureNamesZh": [
+        "元"
+      ],
+      "selectionReasonZh": "取南宋已亡、元朝全国统治已巩固后的1295年，避免1271年国号初建及1279年灭宋当年的过渡状态。"
+    },
+    {
+      "id": "ming",
+      "file": "ming.geojson",
+      "nameZh": "明",
+      "nameEn": "Ming Dynasty",
+      "type": "dynasty",
+      "startYear": 1368,
+      "endYear": 1644,
+      "referenceYear": 1421,
+      "sourceFrame": "researched-267-1421",
+      "featureCount": 2,
+      "featureNamesZh": [
+        "北元",
+        "明"
+      ],
+      "selectionReasonZh": "取迁都北京的1421年，明朝全国统治与北元并存的北方格局均清晰，且避开1368年改朝初期。"
+    },
+    {
+      "id": "qing",
+      "file": "qing.geojson",
+      "nameZh": "清",
+      "nameEn": "Qing Dynasty",
+      "type": "dynasty",
+      "startYear": 1644,
+      "endYear": 1912,
+      "referenceYear": 1793,
+      "sourceFrame": "researched-302-1793",
+      "featureCount": 1,
+      "featureNamesZh": [
+        "清"
+      ],
+      "selectionReasonZh": "取乾隆末年的1793年。新疆纳入、边疆经营完成后的版图已基本定型，可代表清代盛期而非晚清条约体系后的收缩状态。"
+    },
+    {
+      "id": "liao",
+      "file": "liao.geojson",
+      "nameZh": "辽",
+      "nameEn": "Liao Dynasty",
+      "type": "parallel_polity",
+      "startYear": 916,
+      "endYear": 1125,
+      "referenceYear": 1100,
+      "sourceFrame": "researched-214-1100",
+      "featureCount": 6,
+      "featureNamesZh": [
+        "北宋",
+        "吐蕃诸部",
+        "大理国",
+        "西夏",
+        "辽",
+        "高昌回鹘"
+      ],
+      "selectionReasonZh": "取 1100 年，以辽为主政权，同时保留北宋、西夏、大理国、高昌回鹘和吐蕃诸部作为空间参照。",
+      "contextMode": "primary_plus_contemporaries"
+    },
+    {
+      "id": "western_xia",
+      "file": "western_xia.geojson",
+      "nameZh": "西夏",
+      "nameEn": "Western Xia",
+      "type": "parallel_polity",
+      "startYear": 1038,
+      "endYear": 1227,
+      "referenceYear": 1100,
+      "sourceFrame": "researched-214-1100",
+      "featureCount": 6,
+      "featureNamesZh": [
+        "北宋",
+        "吐蕃诸部",
+        "大理国",
+        "西夏",
+        "辽",
+        "高昌回鹘"
+      ],
+      "selectionReasonZh": "取 1100 年，以西夏为主政权，同时保留北宋、辽、大理国、高昌回鹘和吐蕃诸部作为空间参照。",
+      "contextMode": "primary_plus_contemporaries"
+    },
+    {
+      "id": "jin",
+      "file": "jin.geojson",
+      "nameZh": "金",
+      "nameEn": "Jin Dynasty",
+      "type": "parallel_polity",
+      "startYear": 1115,
+      "endYear": 1234,
+      "referenceYear": 1164,
+      "sourceFrame": "researched-231-1164",
+      "featureCount": 5,
+      "featureNamesZh": [
+        "南宋",
+        "吐蕃诸部",
+        "大理国",
+        "西夏",
+        "金"
+      ],
+      "selectionReasonZh": "取 1164 年，以金为主政权；同图仅保留当年仍存在的南宋、西夏、大理国和吐蕃诸部。",
+      "contextMode": "primary_plus_contemporaries"
+    },
+    {
+      "id": "mongol",
+      "file": "mongol.geojson",
+      "nameZh": "蒙古",
+      "nameEn": "Mongol Empire",
+      "type": "parallel_polity",
+      "startYear": 1206,
+      "endYear": 1271,
+      "referenceYear": 1215,
+      "sourceFrame": "researched-239-1215",
+      "featureCount": 6,
+      "featureNamesZh": [
+        "南宋",
+        "吐蕃",
+        "大理国",
+        "蒙古",
+        "西夏",
+        "金"
+      ],
+      "selectionReasonZh": "取 1215 年，以蒙古为主政权；同图保留南宋、金、西夏、大理国和吐蕃诸部，不混入已不在该年存在的辽。",
+      "contextMode": "primary_plus_contemporaries"
+    },
+    {
+      "id": "dali",
+      "file": "dali.geojson",
+      "nameZh": "大理国",
+      "nameEn": "Dali Kingdom",
+      "type": "parallel_polity",
+      "startYear": 937,
+      "endYear": 1253,
+      "referenceYear": 1100,
+      "sourceFrame": "researched-214-1100",
+      "featureCount": 6,
+      "featureNamesZh": [
+        "北宋",
+        "吐蕃诸部",
+        "大理国",
+        "西夏",
+        "辽",
+        "高昌回鹘"
+      ],
+      "selectionReasonZh": "取 1100 年，以大理国为主政权，同时保留北宋、辽、西夏、高昌回鹘和吐蕃诸部作为空间参照。",
+      "contextMode": "primary_plus_contemporaries"
+    },
+    {
+      "id": "qocho",
+      "file": "qocho.geojson",
+      "nameZh": "高昌回鹘",
+      "nameEn": "Qocho Kingdom",
+      "type": "parallel_polity",
+      "startYear": 866,
+      "endYear": 1209,
+      "referenceYear": 1100,
+      "sourceFrame": "researched-214-1100",
+      "featureCount": 6,
+      "featureNamesZh": [
+        "北宋",
+        "吐蕃诸部",
+        "大理国",
+        "西夏",
+        "辽",
+        "高昌回鹘"
+      ],
+      "selectionReasonZh": "取 1100 年，以高昌回鹘为主政权，同时保留北宋、辽、西夏、大理国和吐蕃诸部作为空间参照。",
+      "contextMode": "primary_plus_contemporaries"
+    }
+  ],
+  "renderingContractZh": "各并行政权地图中 isPrimary=true 为当前卡片政权；visualRole=context 为同年空间参照。"
+}

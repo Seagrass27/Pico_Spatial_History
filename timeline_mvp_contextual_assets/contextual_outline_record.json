@@ -1,0 +1,95 @@
+{
+  "version": 3,
+  "summaryZh": "宋代六个并行政权的独立地图均改为主政权加同年上下文政权，并以 isPrimary 标识当前政权。",
+  "records": [
+    {
+      "id": "liao",
+      "primaryNameZh": "辽",
+      "referenceYear": 1100,
+      "sourceFrame": "researched-214-1100",
+      "featureNamesZh": [
+        "北宋",
+        "吐蕃诸部",
+        "大理国",
+        "西夏",
+        "辽",
+        "高昌回鹘"
+      ],
+      "selectionReasonZh": "取 1100 年，以辽为主政权，同时保留北宋、西夏、大理国、高昌回鹘和吐蕃诸部作为空间参照。"
+    },
+    {
+      "id": "western_xia",
+      "primaryNameZh": "西夏",
+      "referenceYear": 1100,
+      "sourceFrame": "researched-214-1100",
+      "featureNamesZh": [
+        "北宋",
+        "吐蕃诸部",
+        "大理国",
+        "西夏",
+        "辽",
+        "高昌回鹘"
+      ],
+      "selectionReasonZh": "取 1100 年，以西夏为主政权，同时保留北宋、辽、大理国、高昌回鹘和吐蕃诸部作为空间参照。"
+    },
+    {
+      "id": "dali",
+      "primaryNameZh": "大理国",
+      "referenceYear": 1100,
+      "sourceFrame": "researched-214-1100",
+      "featureNamesZh": [
+        "北宋",
+        "吐蕃诸部",
+        "大理国",
+        "西夏",
+        "辽",
+        "高昌回鹘"
+      ],
+      "selectionReasonZh": "取 1100 年，以大理国为主政权，同时保留北宋、辽、西夏、高昌回鹘和吐蕃诸部作为空间参照。"
+    },
+    {
+      "id": "qocho",
+      "primaryNameZh": "高昌回鹘",
+      "referenceYear": 1100,
+      "sourceFrame": "researched-214-1100",
+      "featureNamesZh": [
+        "北宋",
+        "吐蕃诸部",
+        "大理国",
+        "西夏",
+        "辽",
+        "高昌回鹘"
+      ],
+      "selectionReasonZh": "取 1100 年，以高昌回鹘为主政权，同时保留北宋、辽、西夏、大理国和吐蕃诸部作为空间参照。"
+    },
+    {
+      "id": "jin",
+      "primaryNameZh": "金",
+      "referenceYear": 1164,
+      "sourceFrame": "researched-231-1164",
+      "featureNamesZh": [
+        "南宋",
+        "吐蕃诸部",
+        "大理国",
+        "西夏",
+        "金"
+      ],
+      "selectionReasonZh": "取 1164 年，以金为主政权；同图仅保留当年仍存在的南宋、西夏、大理国和吐蕃诸部。"
+    },
+    {
+      "id": "mongol",
+      "primaryNameZh": "蒙古",
+      "referenceYear": 1215,
+      "sourceFrame": "researched-239-1215",
+      "featureNamesZh": [
+        "南宋",
+        "吐蕃诸部",
+        "大理国",
+        "蒙古",
+        "西夏",
+        "金"
+      ],
+      "selectionReasonZh": "取 1215 年，以蒙古为主政权；同图保留南宋、金、西夏、大理国和吐蕃诸部，不混入已不在该年存在的辽。"
+    }
+  ]
+}

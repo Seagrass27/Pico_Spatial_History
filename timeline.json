@@ -1,0 +1,220 @@
+[
+  {
+    "id": "qin",
+    "nameZh": "秦",
+    "nameEn": "Qin Dynasty",
+    "type": "dynasty",
+    "startYear": -221,
+    "endYear": -206,
+    "color": "#2F2B2B",
+    "subPeriods": [],
+    "parallelPolities": [],
+    "capital": "咸阳",
+    "founderZh": "嬴政",
+    "shortDesc": "中国历史上第一个完成大一统的中央集权王朝，推行郡县制、书同文、车同轨，奠定后世帝制国家的基础。"
+  },
+  {
+    "id": "chu_han_transition",
+    "nameZh": "楚汉之争",
+    "nameEn": "Chu-Han Contention",
+    "type": "period",
+    "startYear": -206,
+    "endYear": -202,
+    "color": "#8C4A3C",
+    "subPeriods": [],
+    "parallelPolities": [],
+    "capital": "彭城、栎阳等",
+    "founderZh": "项羽、刘邦",
+    "shortDesc": "秦亡后的过渡乱世，诸侯并起，最终刘邦胜出，为汉朝建立创造条件。"
+  },
+  {
+    "id": "han",
+    "nameZh": "汉",
+    "nameEn": "Han Dynasty",
+    "type": "dynasty",
+    "startYear": -202,
+    "endYear": 220,
+    "color": "#C8A96E",
+    "subPeriods": [
+      { "id": "western_han", "nameZh": "西汉", "startYear": -202, "endYear": 8 },
+      { "id": "xin", "nameZh": "新莽", "startYear": 8, "endYear": 23 },
+      { "id": "xuan_han", "nameZh": "玄汉", "startYear": 23, "endYear": 25 },
+      { "id": "eastern_han", "nameZh": "东汉", "startYear": 25, "endYear": 220 }
+    ],
+    "parallelPolities": [],
+    "capital": "长安、洛阳",
+    "founderZh": "刘邦",
+    "shortDesc": "两汉是中国古代长期统一与扩张的重要阶段，制度、疆域、丝路交流与儒学政治化都在这一时期定型。"
+  },
+  {
+    "id": "three_kingdoms",
+    "nameZh": "三国",
+    "nameEn": "Three Kingdoms",
+    "type": "period",
+    "startYear": 220,
+    "endYear": 280,
+    "color": "#6E5B4F",
+    "subPeriods": [],
+    "parallelPolities": [],
+    "capital": "洛阳、成都、建业",
+    "founderZh": "曹丕、刘备、孙权",
+    "shortDesc": "曹魏、蜀汉、孙吴鼎立，是分裂对峙与人口南迁、区域开发并行推进的时代。"
+  },
+  {
+    "id": "western_jin",
+    "nameZh": "西晋",
+    "nameEn": "Western Jin",
+    "type": "dynasty",
+    "startYear": 265,
+    "endYear": 316,
+    "color": "#7A6A52",
+    "subPeriods": [],
+    "parallelPolities": [],
+    "capital": "洛阳",
+    "founderZh": "司马炎",
+    "shortDesc": "司马氏代魏建晋，280年灭吴实现短暂统一，但很快因八王之乱与北方动荡而崩解。"
+  },
+  {
+    "id": "eastern_jin_sixteen_kingdoms",
+    "nameZh": "东晋十六国",
+    "nameEn": "Eastern Jin and Sixteen Kingdoms",
+    "type": "period",
+    "startYear": 317,
+    "endYear": 420,
+    "color": "#5E6B75",
+    "subPeriods": [
+      { "id": "eastern_jin", "nameZh": "东晋", "startYear": 317, "endYear": 420 },
+      { "id": "sixteen_kingdoms", "nameZh": "十六国", "startYear": 304, "endYear": 439 }
+    ],
+    "parallelPolities": [],
+    "capital": "建康",
+    "founderZh": "司马睿",
+    "shortDesc": "北方十六国并立、南方东晋偏安，民族迁徙与政权重组深刻改变了中国政治与社会格局。"
+  },
+  {
+    "id": "northern_southern_dynasties",
+    "nameZh": "南北朝",
+    "nameEn": "Northern and Southern Dynasties",
+    "type": "period",
+    "startYear": 420,
+    "endYear": 589,
+    "color": "#7F8C8D",
+    "subPeriods": [
+      { "id": "southern_dynasties", "nameZh": "南朝", "startYear": 420, "endYear": 589 },
+      { "id": "northern_dynasties", "nameZh": "北朝", "startYear": 386, "endYear": 581 }
+    ],
+    "parallelPolities": [],
+    "capital": "建康、邺城、长安、洛阳等",
+    "founderZh": "刘裕等",
+    "shortDesc": "南朝与北朝长期对峙，民族融合、佛教传播与门阀政治演变共同塑造隋唐统一前夜。"
+  },
+  {
+    "id": "sui",
+    "nameZh": "隋",
+    "nameEn": "Sui Dynasty",
+    "type": "dynasty",
+    "startYear": 581,
+    "endYear": 618,
+    "color": "#4F6D7A",
+    "subPeriods": [],
+    "parallelPolities": [],
+    "capital": "大兴城、洛阳",
+    "founderZh": "杨坚",
+    "shortDesc": "隋朝结束长期分裂，重建统一帝国，开凿大运河并确立后世影响深远的制度框架。"
+  },
+  {
+    "id": "tang",
+    "nameZh": "唐",
+    "nameEn": "Tang Dynasty",
+    "type": "dynasty",
+    "startYear": 618,
+    "endYear": 907,
+    "color": "#B05B3B",
+    "subPeriods": [],
+    "parallelPolities": [],
+    "capital": "长安",
+    "founderZh": "李渊",
+    "shortDesc": "唐朝是中国古代开放与繁荣的高峰之一，政治制度、对外交流、文化艺术与都城文明都达到新高度。"
+  },
+  {
+    "id": "five_dynasties_ten_kingdoms",
+    "nameZh": "五代十国",
+    "nameEn": "Five Dynasties and Ten Kingdoms",
+    "type": "period",
+    "startYear": 907,
+    "endYear": 979,
+    "color": "#8B6F47",
+    "subPeriods": [
+      { "id": "five_dynasties", "nameZh": "五代", "startYear": 907, "endYear": 960 },
+      { "id": "ten_kingdoms", "nameZh": "十国", "startYear": 907, "endYear": 979 }
+    ],
+    "parallelPolities": [],
+    "capital": "开封、洛阳、江陵、金陵、杭州等",
+    "founderZh": "朱温等",
+    "shortDesc": "唐末藩镇格局延续，北方王朝频繁更替，南方多个地方政权并存，为宋代重建秩序提供了历史背景。"
+  },
+  {
+    "id": "song",
+    "nameZh": "宋",
+    "nameEn": "Song Dynasty",
+    "type": "dynasty",
+    "startYear": 960,
+    "endYear": 1279,
+    "color": "#6A8F6B",
+    "subPeriods": [
+      { "id": "northern_song", "nameZh": "北宋", "startYear": 960, "endYear": 1127 },
+      { "id": "southern_song", "nameZh": "南宋", "startYear": 1127, "endYear": 1279 }
+    ],
+    "parallelPolities": [
+      { "id": "liao", "nameZh": "辽", "startYear": 916, "endYear": 1125 },
+      { "id": "western_xia", "nameZh": "西夏", "startYear": 1038, "endYear": 1227 },
+      { "id": "jin", "nameZh": "金", "startYear": 1115, "endYear": 1234 },
+      { "id": "mongol", "nameZh": "蒙古", "startYear": 1206, "endYear": 1271 }
+    ],
+    "capital": "汴京、临安",
+    "founderZh": "赵匡胤",
+    "shortDesc": "宋朝在文治、财政、城市经济与科技文化上高度发达，同时长期与辽、西夏、金、蒙古等并行政权互动。"
+  },
+  {
+    "id": "yuan",
+    "nameZh": "元",
+    "nameEn": "Yuan Dynasty",
+    "type": "dynasty",
+    "startYear": 1271,
+    "endYear": 1368,
+    "color": "#5C7A8D",
+    "subPeriods": [],
+    "parallelPolities": [],
+    "capital": "大都",
+    "founderZh": "忽必烈",
+    "shortDesc": "元朝建立全国性统治，重塑欧亚交流网络，并以行省制度深刻影响后世地方行政结构。"
+  },
+  {
+    "id": "ming",
+    "nameZh": "明",
+    "nameEn": "Ming Dynasty",
+    "type": "dynasty",
+    "startYear": 1368,
+    "endYear": 1644,
+    "color": "#A33E3E",
+    "subPeriods": [],
+    "parallelPolities": [],
+    "capital": "应天府、北京",
+    "founderZh": "朱元璋",
+    "shortDesc": "明朝重建汉族王朝秩序，强化皇权与文官体系，并在海贸、白银经济和全球交流中占据重要位置。"
+  },
+  {
+    "id": "qing",
+    "nameZh": "清",
+    "nameEn": "Qing Dynasty",
+    "type": "dynasty",
+    "startYear": 1644,
+    "endYear": 1912,
+    "color": "#3E5C76",
+    "subPeriods": [],
+    "parallelPolities": [],
+    "capital": "北京",
+    "founderZh": "皇太极、顺治帝入关继统",
+    "shortDesc": "清朝奠定近代以前中国版图的大体格局，经历盛世扩张、晚清变局与帝制终结，是传统王朝时代的最后阶段。"
+  }
+]

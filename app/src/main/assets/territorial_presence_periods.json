@@ -1,0 +1,915 @@
+{
+  "schemaVersion": 1,
+  "purposeZh": "记录需要在同一时间段的每张事件地图中持续可见的政权空间。它是地图状态数据，不替代政权注册、统治者任期或事件关系；短期起义、战役路线和仅一次性的宫廷交接不在此表中声明为连续疆域。",
+  "ordering": {
+    "timePoint": "事件以 year + sequenceInYear 排序；未写 sequenceInYear 时按 0 处理。",
+    "endRule": "endInclusive=false 表示结束时点对应的事件地图不再受该阶段约束，必须由下一阶段或事件自身关系说明其地图状态。"
+  },
+  "periods": [
+    {
+      "id": "liubei-xinye-garrison-201-208",
+      "polityId": "liubei_regime",
+      "timelinePeriodIds": [
+        "han"
+      ],
+      "startYear": 201,
+      "startSequenceInYear": 0,
+      "endYear": 208,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-or-operational-control",
+      "representationLabelZh": "新野驻军与活动区（示意）",
+      "transitionEventId": "event_donghan_022",
+      "historicalBasis": "《三国志·先主传》载刘表益刘备兵、使屯新野。该阶段只要求在相关事件地图中显示驻军与活动区，不将其误作独立荆州主权疆界。"
+    },
+    {
+      "id": "liubei-jingnan-gongan-209-214",
+      "polityId": "liubei_regime",
+      "timelinePeriodIds": [
+        "han"
+      ],
+      "startYear": 209,
+      "startSequenceInYear": 0,
+      "endYear": 214,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "公安与荆南四郡主要控制区（示意）",
+      "transitionEventId": "event_donghan_025",
+      "historicalBasis": "赤壁后刘备南征荆南四郡，刘琦卒后治公安；此后它是全局地图中的持续控制区，即使某条事件不以刘备为直接主体也不得消失。"
+    },
+    {
+      "id": "liubei-yizhou-and-jingnan-214-215",
+      "polityId": "liubei_regime",
+      "timelinePeriodIds": [
+        "han"
+      ],
+      "startYear": 214,
+      "startSequenceInYear": 0,
+      "endYear": 215,
+      "endSequenceInYear": 20,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "益州核心与荆南主要控制区（示意）",
+      "transitionEventId": "event_donghan_026",
+      "historicalBasis": "214年刘璋降、刘备据益州；汉中尚未取得，故该阶段的地图不得把汉中提前并入。"
+    },
+    {
+      "id": "liubei-yizhou-west-jingzhou-215-219",
+      "polityId": "liubei_regime",
+      "timelinePeriodIds": [
+        "han",
+        "three_kingdoms"
+      ],
+      "startYear": 215,
+      "startSequenceInYear": 20,
+      "endYear": 219,
+      "endSequenceInYear": 30,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "益州与荆州西部主要控制区（示意）",
+      "transitionEventId": "event_donghan_027",
+      "historicalBasis": "215年湘水划界后，刘备保有益州及荆州西部。阶段内的每张地图必须保留刘备势力，汉中仍是军事目标，不能提前显示为既有控制区。"
+    },
+    {
+      "id": "liubei-yizhou-hanzhong-west-jingzhou-219-221",
+      "polityId": "liubei_regime",
+      "timelinePeriodIds": [
+        "han",
+        "three_kingdoms"
+      ],
+      "startYear": 219,
+      "startSequenceInYear": 0,
+      "endYear": 219,
+      "endSequenceInYear": 30,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "益州、汉中与荆州西部主要控制区（示意）",
+      "transitionEventId": "event_donghan_029",
+      "historicalBasis": "219年定军山后刘备夺取汉中并自称汉中王；至221年称帝、蜀汉政权条目接续前，益州—汉中—荆州西部都必须在每张事件地图中持续可见。"
+    },
+    {
+      "id": "beiwei-386-534",
+      "polityId": "beiwei",
+      "timelinePeriodIds": [
+        "eastern_jin_sixteen_kingdoms",
+        "northern_southern_dynasties"
+      ],
+      "startYear": 386,
+      "startSequenceInYear": 0,
+      "endYear": 534,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "北魏",
+      "transitionEventId": "event_beiwei_001",
+      "historicalBasis": "北魏自386年代北复国，至534年东西魏分立前持续为北方主要政权。"
+    },
+    {
+      "id": "liusong-420-479",
+      "polityId": "liusong",
+      "timelinePeriodIds": [
+        "northern_southern_dynasties"
+      ],
+      "startYear": 420,
+      "startSequenceInYear": 0,
+      "endYear": 479,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "刘宋",
+      "transitionEventId": "event_liusong_001",
+      "historicalBasis": "420年刘裕受禅建立刘宋；该同一政治转移由东晋末事件的前后整图记录，刘宋在南北朝主时间轴中持续呈现至479年。"
+    },
+    {
+      "id": "nanqi-479-502",
+      "polityId": "nanqi",
+      "timelinePeriodIds": [
+        "northern_southern_dynasties"
+      ],
+      "startYear": 479,
+      "startSequenceInYear": 0,
+      "endYear": 502,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "南齐",
+      "transitionEventId": "event_nanqi_001",
+      "historicalBasis": "南齐自479年取代刘宋至502年禅让于梁，须在阶段内各事件地图连续可见。"
+    },
+    {
+      "id": "nanliang-502-557",
+      "polityId": "nanliang",
+      "timelinePeriodIds": [
+        "northern_southern_dynasties"
+      ],
+      "startYear": 502,
+      "startSequenceInYear": 0,
+      "endYear": 557,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "梁",
+      "transitionEventId": "event_nanliang_001",
+      "historicalBasis": "梁自502年建立至557年陈霸先受禅；侯景之乱等事件不能使梁的其他区域政权凭空消失。"
+    },
+    {
+      "id": "dongwei-534-550",
+      "polityId": "dongwei",
+      "timelinePeriodIds": [
+        "northern_southern_dynasties"
+      ],
+      "startYear": 534,
+      "startSequenceInYear": 0,
+      "endYear": 550,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "东魏",
+      "transitionEventId": "event_dongwei_001",
+      "historicalBasis": "534年北魏分裂后东魏在关东持续存在，至550年高洋受禅。"
+    },
+    {
+      "id": "xiwei-535-557",
+      "polityId": "xiwei",
+      "timelinePeriodIds": [
+        "northern_southern_dynasties"
+      ],
+      "startYear": 535,
+      "startSequenceInYear": 0,
+      "endYear": 557,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "西魏",
+      "transitionEventId": "event_xiwei_001",
+      "historicalBasis": "535年西魏建立到557年北周受禅前，关中政权应持续显示。"
+    },
+    {
+      "id": "beiqi-550-577",
+      "polityId": "beiqi",
+      "timelinePeriodIds": [
+        "northern_southern_dynasties"
+      ],
+      "startYear": 550,
+      "startSequenceInYear": 0,
+      "endYear": 577,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "北齐",
+      "transitionEventId": "event_beiqi_001",
+      "historicalBasis": "北齐自550年建国到577年为北周所灭，是北方并行政权的连续地图主体。"
+    },
+    {
+      "id": "beizhou-557-581",
+      "polityId": "beizhou",
+      "timelinePeriodIds": [
+        "northern_southern_dynasties"
+      ],
+      "startYear": 557,
+      "startSequenceInYear": 0,
+      "endYear": 581,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "北周",
+      "transitionEventId": "event_beizhou_001",
+      "historicalBasis": "北周自557年取代西魏到581年禅让于隋期间持续存在。"
+    },
+    {
+      "id": "nanchen-557-589",
+      "polityId": "nanchen",
+      "timelinePeriodIds": [
+        "northern_southern_dynasties"
+      ],
+      "startYear": 557,
+      "startSequenceInYear": 10,
+      "endYear": 589,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "陈",
+      "transitionEventId": "event_nanchen_001",
+      "historicalBasis": "陈自557年建立至589年降隋，是南方最后一个王朝政权，须持续呈现。"
+    },
+    {
+      "id": "sui-nbs-581-589",
+      "polityId": "sui",
+      "timelinePeriodIds": [
+        "northern_southern_dynasties"
+      ],
+      "startYear": 581,
+      "startSequenceInYear": 0,
+      "endYear": 589,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "隋",
+      "transitionEventId": "event_sui_001",
+      "historicalBasis": "581年隋取代北周后，在南北朝收束阶段的事件地图中应连续显示，直至589年灭陈完成统一。"
+    },
+    {
+      "id": "beisong-960-1127",
+      "polityId": "beisong",
+      "timelinePeriodIds": [
+        "song"
+      ],
+      "startYear": 960,
+      "startSequenceInYear": 0,
+      "endYear": 1127,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "北宋",
+      "transitionEventId": "event_beisong_001",
+      "historicalBasis": "北宋自960年建立到1127年靖康之变前，应持续显示于宋代事件地图。"
+    },
+    {
+      "id": "liao-song-960-1125",
+      "polityId": "liao",
+      "timelinePeriodIds": [
+        "song"
+      ],
+      "startYear": 960,
+      "startSequenceInYear": 0,
+      "endYear": 1125,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "辽",
+      "transitionEventId": "event_beisong_001",
+      "historicalBasis": "辽是北宋时期最主要的北方并行政权，至1125年覆亡前在全局地图中持续存在。"
+    },
+    {
+      "id": "xixia-song-1040-1227",
+      "polityId": "xixia",
+      "timelinePeriodIds": [
+        "song"
+      ],
+      "startYear": 1040,
+      "startSequenceInYear": 0,
+      "endYear": 1227,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "西夏",
+      "transitionEventId": "event_beisong_007",
+      "historicalBasis": "西夏建于1038年；应用当前首个西夏事件地图为1040年，此后即使文化或内政事件不直接提及也不得从地图消失。"
+    },
+    {
+      "id": "jindyn-song-1119-1234",
+      "polityId": "jindyn",
+      "timelinePeriodIds": [
+        "song"
+      ],
+      "startYear": 1119,
+      "startSequenceInYear": 0,
+      "endYear": 1234,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "金",
+      "transitionEventId": "event_beisong_014",
+      "historicalBasis": "金建于1115年；应用当前首个金的宋代事件地图为1119年，此后至1234年覆亡均须持续呈现。"
+    },
+    {
+      "id": "nansong-1127-1279",
+      "polityId": "nansong",
+      "timelinePeriodIds": [
+        "song"
+      ],
+      "startYear": 1127,
+      "startSequenceInYear": 10,
+      "endYear": 1279,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "南宋",
+      "transitionEventId": "event_nansong_001",
+      "historicalBasis": "南宋自建炎南渡至1279年崖山覆亡，应在阶段内所有事件地图连续可见。"
+    },
+    {
+      "id": "mongol-empire-song-1206-1271",
+      "polityId": "mongol_empire",
+      "timelinePeriodIds": [
+        "song"
+      ],
+      "startYear": 1206,
+      "startSequenceInYear": 0,
+      "endYear": 1271,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "蒙古帝国",
+      "transitionEventId": "event_nansong_009",
+      "historicalBasis": "1206年至1271年国号大元前，蒙古帝国应持续显示；不能把后来的元朝名称倒灌到早期。"
+    },
+    {
+      "id": "yuan-song-1271-1279",
+      "polityId": "yuan",
+      "timelinePeriodIds": [
+        "song"
+      ],
+      "startYear": 1271,
+      "startSequenceInYear": 10,
+      "endYear": 1279,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "元",
+      "transitionEventId": "event_yuan_008",
+      "historicalBasis": "1271年定国号大元后，元在宋朝主时间轴的所有相关事件地图中连续显示，至1279年崖山战后主时间轴转入元。"
+    },
+    {
+      "id": "later-jin-1616-1636",
+      "polityId": "later_jin",
+      "timelinePeriodIds": [
+        "ming"
+      ],
+      "startYear": 1616,
+      "startSequenceInYear": 0,
+      "endYear": 1636,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "后金",
+      "transitionEventId": "event_qing_002",
+      "historicalBasis": "1616年建后金到1636年改国号大清前，后金是东北持续存在的政权主体。"
+    },
+    {
+      "id": "qing-1636-1912",
+      "polityId": "qing",
+      "timelinePeriodIds": [
+        "ming",
+        "qing"
+      ],
+      "startYear": 1636,
+      "startSequenceInYear": 0,
+      "endYear": 1912,
+      "endSequenceInYear": 10,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "清",
+      "transitionEventId": "event_qing_004",
+      "historicalBasis": "1636年改国号大清后，清在相关全局事件地图中持续可见；1912年退位事件由紫禁城交接核心表示。"
+    },
+    {
+      "id": "dzungar-1680-1759",
+      "polityId": "dzungar",
+      "timelinePeriodIds": [
+        "qing"
+      ],
+      "startYear": 1680,
+      "startSequenceInYear": 0,
+      "endYear": 1759,
+      "endSequenceInYear": 10,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "准噶尔汗国",
+      "transitionEventId": "event_qing_015",
+      "historicalBasis": "准噶尔建于17世纪中叶；应用当前首个可核验的相关全局地图为1680年，此后至1759年覆亡不得在无关事件中消失。"
+    },
+    {
+      "id": "nanming-1644-1662",
+      "polityId": "nanming",
+      "timelinePeriodIds": [
+        "qing"
+      ],
+      "startYear": 1644,
+      "startSequenceInYear": 30,
+      "endYear": 1662,
+      "endSequenceInYear": 10,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "南明",
+      "transitionEventId": "event_nanming_001",
+      "historicalBasis": "1644年六月弘光朝廷建立后，南明诸政权持续抗清；1662年永历帝遇害，南明大陆皇帝政权终结。"
+    },
+    {
+      "id": "tungning-1673-1683",
+      "polityId": "tungning",
+      "timelinePeriodIds": [
+        "qing"
+      ],
+      "startYear": 1673,
+      "startSequenceInYear": 0,
+      "endYear": 1683,
+      "endSequenceInYear": 10,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "东宁政权",
+      "transitionEventId": "event_qing_011",
+      "historicalBasis": "东宁政权在1673、1680等同年全局地图中持续存在，至1683年降清。"
+    },
+    {
+      "id": "san-fan-1673-1681",
+      "polityId": "san_fan",
+      "timelinePeriodIds": [
+        "qing"
+      ],
+      "startYear": 1673,
+      "startSequenceInYear": 0,
+      "endYear": 1681,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "三藩势力",
+      "transitionEventId": "event_qing_011",
+      "historicalBasis": "三藩之乱期间，其阶段性控制势力须持续显示至平乱结束。"
+    },
+    {
+      "id": "taiping-1851-1864",
+      "polityId": "taiping",
+      "timelinePeriodIds": [
+        "qing"
+      ],
+      "startYear": 1851,
+      "startSequenceInYear": 0,
+      "endYear": 1864,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "太平天国",
+      "transitionEventId": "event_qing_026",
+      "historicalBasis": "太平天国从1851年金田起义到1864年覆亡，是晚清地图的持续并行政权。"
+    },
+    {
+      "id": "white-lotus-1796-1804",
+      "polityId": "white_lotus_rebels",
+      "timelinePeriodIds": [
+        "qing"
+      ],
+      "startYear": 1796,
+      "startSequenceInYear": 0,
+      "endYear": 1804,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "白莲教起义军",
+      "transitionEventId": "event_qing_023",
+      "historicalBasis": "白莲教起义为多支运动，存在期只以川楚陕活动核心表示。"
+    },
+    {
+      "id": "dai-zhao-remnant-228-222",
+      "polityId": "dai_zhao",
+      "timelinePeriodIds": [
+        "qin"
+      ],
+      "startYear": -228,
+      "startSequenceInYear": 10,
+      "endYear": -222,
+      "endSequenceInYear": 10,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "代地赵国残余政权主要控制区（推断，非精确国界）",
+      "transitionEventId": "event_qin_zhao_conquest",
+      "historicalBasis": "前228年赵国本部覆亡后，赵嘉北走代地并被拥立为代王；至前222年为秦所灭。地图按史料锚点显示持续的主要控制区推断，不宣称精确边界。"
+    },
+    {
+      "id": "liao-wudai-song-916-1125",
+      "polityId": "liao",
+      "timelinePeriodIds": [
+        "five_dynasties_ten_kingdoms",
+        "song"
+      ],
+      "startYear": 916,
+      "startSequenceInYear": 0,
+      "endYear": 1125,
+      "endSequenceInYear": 10,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "辽",
+      "transitionEventId": "event_liao_001",
+      "historicalBasis": "辽自916年建国至1125年天祚帝被俘、辽亡；其存续期间在五代与北宋主时间轴的相关事件地图中持续呈现。"
+    },
+    {
+      "id": "yuan-yuan-1279-1368",
+      "polityId": "yuan",
+      "timelinePeriodIds": [
+        "yuan"
+      ],
+      "startYear": 1279,
+      "startSequenceInYear": 10,
+      "endYear": 1368,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "元",
+      "transitionEventId": "event_yuan_009",
+      "historicalBasis": "1279年崖山战后，元成为中国主时间轴上的统治政权；至1368年明军克大都前，相关事件地图不得使元朝消失。"
+    },
+    {
+      "id": "xijin-western-265-316",
+      "polityId": "xijin",
+      "timelinePeriodIds": [
+        "western_jin"
+      ],
+      "startYear": 265,
+      "startSequenceInYear": 0,
+      "endYear": 316,
+      "endSequenceInYear": 10,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "西晋",
+      "transitionEventId": "event_xijin_001",
+      "historicalBasis": "西晋自265年建立至316年长安陷落前，须在西晋主时间轴的相关事件地图中持续呈现。"
+    },
+    {
+      "id": "han-zhao-western-304-319",
+      "polityId": "han_zhao",
+      "timelinePeriodIds": [
+        "western_jin"
+      ],
+      "startYear": 304,
+      "startSequenceInYear": 10,
+      "endYear": 319,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "汉赵",
+      "transitionEventId": "event_jin_han_zhao_founding",
+      "historicalBasis": "汉赵自304年刘渊建国后，在西晋末期事件地图中持续呈现；319年改国号赵后不再以汉赵名称延续。"
+    },
+    {
+      "id": "cheng-han-western-311-317",
+      "polityId": "cheng_han",
+      "timelinePeriodIds": [
+        "western_jin"
+      ],
+      "startYear": 311,
+      "startSequenceInYear": 0,
+      "endYear": 317,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "成汉",
+      "transitionEventId": "event_xijin_008",
+      "historicalBasis": "成汉已在蜀地稳定存在；应用从311年首个相关完整地图开始，至东晋主时间轴接续前持续显示。"
+    },
+    {
+      "id": "tuyuhun-jin-311-420",
+      "polityId": "tuyuhun",
+      "timelinePeriodIds": [
+        "western_jin",
+        "eastern_jin_sixteen_kingdoms"
+      ],
+      "startYear": 311,
+      "startSequenceInYear": 0,
+      "endYear": 420,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "吐谷浑",
+      "transitionEventId": "event_xijin_008",
+      "historicalBasis": "吐谷浑在两晋相关时段的全局地图中持续存在；它不是每一事件的直接参与者，但不得在无关事件中消失。"
+    },
+    {
+      "id": "dongjin-317-403",
+      "polityId": "dongjin",
+      "timelinePeriodIds": [
+        "eastern_jin_sixteen_kingdoms"
+      ],
+      "startYear": 317,
+      "startSequenceInYear": 0,
+      "endYear": 403,
+      "endSequenceInYear": 10,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "东晋",
+      "transitionEventId": "event_dongjin_001",
+      "historicalBasis": "东晋自317年建国后持续存在，至403年桓玄篡位后的同年后相位为止。"
+    },
+    {
+      "id": "huan-chu-403-404",
+      "polityId": "huan_chu",
+      "timelinePeriodIds": [
+        "eastern_jin_sixteen_kingdoms"
+      ],
+      "startYear": 403,
+      "startSequenceInYear": 10,
+      "endYear": 404,
+      "endSequenceInYear": 10,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "桓楚",
+      "transitionEventId": "event_dongjin_012",
+      "historicalBasis": "桓楚自403年篡晋后短暂存在，至404年东晋复辟后的同年后相位终结。"
+    },
+    {
+      "id": "dongjin-restored-404-420",
+      "polityId": "dongjin",
+      "timelinePeriodIds": [
+        "eastern_jin_sixteen_kingdoms"
+      ],
+      "startYear": 404,
+      "startSequenceInYear": 10,
+      "endYear": 420,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "东晋",
+      "transitionEventId": "event_dongjin_huanchu_restoration",
+      "historicalBasis": "东晋404年复辟后持续存在，至420年刘裕受禅前不得从事件地图消失。"
+    },
+    {
+      "id": "former-liang-jin-317-376",
+      "polityId": "former_liang",
+      "timelinePeriodIds": [
+        "eastern_jin_sixteen_kingdoms"
+      ],
+      "startYear": 317,
+      "startSequenceInYear": 0,
+      "endYear": 376,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "前凉",
+      "transitionEventId": "event_dongjin_001",
+      "historicalBasis": "前凉在河西走廊长期存在，317年至376年覆亡前应在相关东晋事件地图中持续显示。"
+    },
+    {
+      "id": "later-zhao-jin-328-351",
+      "polityId": "later_zhao",
+      "timelinePeriodIds": [
+        "eastern_jin_sixteen_kingdoms"
+      ],
+      "startYear": 328,
+      "startSequenceInYear": 0,
+      "endYear": 351,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "后赵",
+      "transitionEventId": "event_dongjin_005",
+      "historicalBasis": "应用首个含后赵完整来源图为328年；其后至351年瓦解前不得在相关地图中消失。"
+    },
+    {
+      "id": "former-yan-jin-350-371",
+      "polityId": "former_yan",
+      "timelinePeriodIds": [
+        "eastern_jin_sixteen_kingdoms"
+      ],
+      "startYear": 350,
+      "startSequenceInYear": 0,
+      "endYear": 370,
+      "endSequenceInYear": 10,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "前燕",
+      "transitionEventId": "event_dongjin_016",
+      "historicalBasis": "前燕在350年相关全图中存在；370年王猛攻克邺城、前燕覆亡，故连续显示期止于同年前秦灭前燕后的后相位之前。"
+    },
+    {
+      "id": "former-qin-jin-353-394",
+      "polityId": "former_qin",
+      "timelinePeriodIds": [
+        "eastern_jin_sixteen_kingdoms"
+      ],
+      "startYear": 353,
+      "startSequenceInYear": 0,
+      "endYear": 394,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "前秦",
+      "transitionEventId": "event_dongjin_007",
+      "historicalBasis": "前秦在353年首个相关全图中存在；383年淝水战败不等于即时消失，至394年终结前持续呈现。"
+    },
+    {
+      "id": "later-qin-jin-399-417",
+      "polityId": "later_qin",
+      "timelinePeriodIds": [
+        "eastern_jin_sixteen_kingdoms"
+      ],
+      "startYear": 399,
+      "startSequenceInYear": 0,
+      "endYear": 417,
+      "endSequenceInYear": 10,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "后秦",
+      "transitionEventId": "event_dongjin_010",
+      "historicalBasis": "后秦在399年相关全图中持续存在，417年刘裕攻克长安后的后相位不再显示。"
+    },
+    {
+      "id": "later-yan-jin-399-407",
+      "polityId": "later_yan",
+      "timelinePeriodIds": [
+        "eastern_jin_sixteen_kingdoms"
+      ],
+      "startYear": 399,
+      "startSequenceInYear": 0,
+      "endYear": 407,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "后燕",
+      "transitionEventId": "event_dongjin_010",
+      "historicalBasis": "后燕在399年相关全图中存在，407年政权终结前应持续显示。"
+    },
+    {
+      "id": "tang-618-690",
+      "polityId": "tang",
+      "timelinePeriodIds": [
+        "tang"
+      ],
+      "startYear": 618,
+      "startSequenceInYear": 0,
+      "endYear": 690,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "唐",
+      "transitionEventId": "event_tang_002",
+      "historicalBasis": "唐在此阶段的相关事件全图中持续呈现；其开始、名称更替与终止均按事件时点处理。"
+    },
+    {
+      "id": "wuzhou-690-705",
+      "polityId": "wuzhou",
+      "timelinePeriodIds": [
+        "tang"
+      ],
+      "startYear": 690,
+      "startSequenceInYear": 0,
+      "endYear": 705,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "武周",
+      "transitionEventId": "event_wuzhou_001",
+      "historicalBasis": "武周在此阶段的相关事件全图中持续呈现；其开始、名称更替与终止均按事件时点处理。"
+    },
+    {
+      "id": "tang-restored-705-907",
+      "polityId": "tang",
+      "timelinePeriodIds": [
+        "tang"
+      ],
+      "startYear": 705,
+      "startSequenceInYear": 0,
+      "endYear": 907,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "唐",
+      "transitionEventId": "event_wuzhou_003",
+      "historicalBasis": "唐在此阶段的相关事件全图中持续呈现；其开始、名称更替与终止均按事件时点处理。"
+    },
+    {
+      "id": "tuyuhun-tang-617-658",
+      "polityId": "tuyuhun",
+      "timelinePeriodIds": [
+        "sui",
+        "tang"
+      ],
+      "startYear": 617,
+      "startSequenceInYear": 0,
+      "endYear": 658,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "吐谷浑",
+      "transitionEventId": "event_tang_001",
+      "historicalBasis": "吐谷浑在此阶段的相关事件全图中持续呈现；其开始、名称更替与终止均按事件时点处理。"
+    },
+    {
+      "id": "tibet-tang-626-842",
+      "polityId": "tibetan_empire",
+      "timelinePeriodIds": [
+        "tang"
+      ],
+      "startYear": 626,
+      "startSequenceInYear": 0,
+      "endYear": 843,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "吐蕃帝国",
+      "transitionEventId": "event_tang_003",
+      "historicalBasis": "吐蕃帝国在此阶段的相关事件全图中持续呈现；其开始、名称更替与终止均按事件时点处理。"
+    },
+    {
+      "id": "nanzhao-tang-743-903",
+      "polityId": "nanzhao",
+      "timelinePeriodIds": [
+        "tang"
+      ],
+      "startYear": 743,
+      "startSequenceInYear": 0,
+      "endYear": 903,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "南诏",
+      "transitionEventId": "event_tang_020",
+      "historicalBasis": "南诏在此阶段的相关事件全图中持续呈现；其开始、名称更替与终止均按事件时点处理。"
+    },
+    {
+      "id": "tibetan-regions-tang-845-907",
+      "polityId": "tibetan_regional_polities",
+      "timelinePeriodIds": [
+        "tang",
+        "five_dynasties_ten_kingdoms"
+      ],
+      "startYear": 845,
+      "startSequenceInYear": 0,
+      "endYear": 907,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "吐蕃诸部",
+      "transitionEventId": "event_tang_037",
+      "historicalBasis": "吐蕃诸部在此阶段的相关事件全图中持续呈现；其开始、名称更替与终止均按事件时点处理。"
+    },
+    {
+      "id": "dachanghe-905-928",
+      "polityId": "dachanghe",
+      "timelinePeriodIds": [
+        "tang",
+        "five_dynasties_ten_kingdoms"
+      ],
+      "startYear": 905,
+      "startSequenceInYear": 0,
+      "endYear": 928,
+      "endSequenceInYear": 0,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "大长和",
+      "transitionEventId": "event_tang_044",
+      "historicalBasis": "大长和在此阶段的相关事件全图中持续呈现；其开始、名称更替与终止均按事件时点处理。"
+    },
+    {
+      "id": "ming-1368-1644",
+      "polityId": "ming",
+      "timelinePeriodIds": [
+        "ming"
+      ],
+      "startYear": 1368,
+      "startSequenceInYear": 0,
+      "endYear": 1644,
+      "endSequenceInYear": 10,
+      "endInclusive": false,
+      "presenceMode": "continuous-regional-control",
+      "representationLabelZh": "明",
+      "transitionEventId": "event_ming_001",
+      "historicalBasis": "1368年明朝建立，1644年北京陷落后明朝中央政权覆亡；同一年的前后地图由序列号明确区分。"
+    },
+    {
+      "id": "jianzhou-jurchen-1583-source-frame",
+      "polityId": "jianzhou_jurchen",
+      "timelinePeriodIds": [
+        "ming"
+      ],
+      "startYear": 1583,
+      "startSequenceInYear": 0,
+      "endYear": 1583,
+      "endSequenceInYear": 0,
+      "endInclusive": true,
+      "presenceMode": "continuous-regional-or-operational-control",
+      "representationLabelZh": "建州女真（赫图阿拉起兵核心）",
+      "transitionEventId": "event_qing_001",
+      "historicalBasis": "当前只有1583年事件图具备经审校的赫图阿拉起兵核心表示。没有来源边界时，不把该小范围非法外推到后续无关事件全图；1616年后由来源可见的后金政权连续表示。"
+    }
+  ]
+}

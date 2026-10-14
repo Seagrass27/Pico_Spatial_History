@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "frameCount": 505,
+  "bindingCount": 2799,
+  "generationModes": {
+    "exact-source-year": 307,
+    "exact-source-year-plus-evidence-guided-inference": 60,
+    "historical-transition-event-frame": 138
+  },
+  "stateChainFrameCount": 505,
+  "stateChainFramesWithRuleCount": 167,
+  "legacyInferenceConvertedCount": 111
+}

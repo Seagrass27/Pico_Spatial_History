@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "titleZh": "事件地图状态与跨帧连续性校验契约",
+  "purposeZh": "补充既有事实层、关系、拓扑和呈现校验。每个领土变化事件以显式状态断言描述史实预期，再由地图几何和绑定数据验证，防止两图看似不同却未发生应有交接，或同年混入无关变化。",
+  "territoryChangeSchema": {
+    "requiredForMode": "requires-before-after",
+    "field": "territoryChange.stateAssertions",
+    "row": {
+      "polityId": "发生状态变化的规范政权 ID",
+      "change": ["ceases", "gains-area", "loses-area", "renamed", "continues"],
+      "successorPolityIds": "change=ceases 时承接其稳定控制区的一个或多个政权；无直接领土承接时显式为空数组",
+      "minSuccessorCoverage": "0~1；征服/并吞时，事件前被终结政权可比较几何被后图承接政权覆盖的最小比例",
+      "basisZh": "对该状态断言的史实说明"
+    },
+    "beforeStateEvidence": "before 图早于事件年时，before map view 必须有 reuseEvidence={status:'verified-unchanged', basisZh:'…'}，说明该相关政治状态为何持续至事件前；不得把旧帧当作无注释的事件前状态。",
+    "allowedConcurrentChanges": "同一前后图中除状态断言主体外允许变化的政权 ID；若无则必须为空数组",
+    "sameYearCompanionEventIds": "若同年另一已排序事件解释了并发状态变化，必须显式列出其 eventId",
+    "contextRequirement": "事件关系所映射的政权须在地图要素中符合其 mapHistoricalContext；中国历史相关并行政权不得因来源默认分类被误放入 world。"
+  },
+  "rules": [
+    {"id": "event-order", "severity": "error", "ruleZh": "同年事件按 (year, sequenceInYear) 排列；不同领土变化须各有独立状态点，主朝代分隔不得穿插其中。"},
+    {"id": "event-year-frame", "severity": "error", "ruleZh": "默认图是事件时点的独立全图；邻年或同年不同状态复用必须具备可核查 reuseEvidence。"},
+    {"id": "before-after-not-identical", "severity": "error", "ruleZh": "requires-before-after 的前后图必须按规范政权逐项比较政治状态；不得只比较所有区域并集。即使总面积不变，征服后原政权消失、承接政权变化也必须被识别。仅元数据、标签或世界无关要素不同不构成通过。"},
+    {"id": "target-removal", "severity": "error", "ruleZh": "征服、亡国、并吞事件中声明 ceases 的目标政权可出现在前图，不得在后图继续作为同一稳定控制区存在。"},
+    {"id": "territory-transfer", "severity": "error", "ruleZh": "声明 successorPolityIds 的征服/割让事件，后图承接者须覆盖前图被终结政权的可比较范围，达到 minSuccessorCoverage；否则必须以史实说明声明分割、放弃或无稳定直接承接。"},
+    {"id": "primary-visible-delta", "severity": "error", "ruleZh": "若主政权声明 gains-area，其后图可比较控制区面积或几何须发生正向变化；不得只把被征服方删掉留下无主空洞。"},
+    {"id": "unexplained-concurrent-change", "severity": "error", "ruleZh": "前后图中无状态断言、无同年伴随事件依据的其他中国政权变化必须报错，防止把曹操扩张等无关变化混入湘水划界。"},
+    {"id": "polity-identity", "severity": "error", "ruleZh": "以 canonical polityId 与已审校的 source-identity registry 为准：同一实体在有效期内须使用一致的规范名称/简繁策略和 historicalContext；来源几何被后继政权复用时必须显式登记为 geometry-template-reused，不能把 sourceName 本身误当政权身份。不得把同一实体拆成两个政权，或在 china/world 间无史实依据跳变。"},
+    {"id": "relation-map-context", "severity": "error", "ruleZh": "事件关系中声明的中国历史相关政权必须绑定 historicalContext=china 的要素；世界政权必须绑定 world 要素。"},
+    {"id": "continuous-presence", "severity": "error", "ruleZh": "在 territorial_presence_periods 规定的时段内，持续政权必须出现在每张事件图；状态交接点以 sequenceInYear 精确切分。"},
+    {"id": "topology-and-presentation", "severity": "error", "ruleZh": "每帧中国政治区域零正面积重叠；禁止矩形/首都补丁；所有声明地图政权必须有 canonical 绑定、图例名称和可点击定位。"}
+  ]
+}

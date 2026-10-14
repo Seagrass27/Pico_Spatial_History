@@ -1,0 +1,72 @@
+[
+  {
+    "id": "qin",
+    "nameZh": "秦",
+    "nameEn": "Qin",
+    "startYear": -221,
+    "endYear": -206,
+    "durationYears": 15,
+    "themeColor": "#2F2B2B",
+    "accentColor": "#C9B37E",
+    "ambientMood": "iron-amber",
+    "summary": "秦在战国兼并战争中崛起，公元前221年完成统一，建立中央集权制度，推行郡县制、书同文车同轨，对后世国家形态影响深远。",
+    "capitalCity": "咸阳",
+    "capitalCoords": { "lat": 34.3334, "lng": 108.7051 }
+  },
+  {
+    "id": "han",
+    "nameZh": "汉",
+    "nameEn": "Han",
+    "startYear": -202,
+    "endYear": 220,
+    "durationYears": 422,
+    "themeColor": "#8B1E1E",
+    "accentColor": "#D4AF37",
+    "ambientMood": "warm-gold",
+    "summary": "汉承秦制而加以调适，形成较成熟的官僚体系与经济制度；对外开通丝绸之路、经营西域，“汉”亦成为中华民族重要称谓。",
+    "capitalCity": "长安",
+    "capitalCoords": { "lat": 34.343207, "lng": 108.939645 }
+  },
+  {
+    "id": "tang",
+    "nameZh": "唐",
+    "nameEn": "Tang",
+    "startYear": 618,
+    "endYear": 907,
+    "durationYears": 289,
+    "themeColor": "#1E3A8A",
+    "accentColor": "#F59E0B",
+    "ambientMood": "ink-blue",
+    "summary": "唐代国力强盛，制度与文化高度发达，对外交流频繁，诗歌与艺术臻于鼎盛；中后期经安史之乱等冲击，藩镇割据加剧而终。",
+    "capitalCity": "长安",
+    "capitalCoords": { "lat": 34.343207, "lng": 108.939645 }
+  },
+  {
+    "id": "song",
+    "nameZh": "宋",
+    "nameEn": "Song",
+    "startYear": 960,
+    "endYear": 1279,
+    "durationYears": 319,
+    "themeColor": "#2E7D32",
+    "accentColor": "#B3E5FC",
+    "ambientMood": "jade-mist",
+    "summary": "宋重文抑武，经济与城市繁荣，科技与思想活跃；在辽、金、蒙等强邻压力下经历北宋与南宋分期，终为元所灭。",
+    "capitalCity": "开封",
+    "capitalCoords": { "lat": 34.7973, "lng": 114.3076 }
+  },
+  {
+    "id": "ming",
+    "nameZh": "明",
+    "nameEn": "Ming",
+    "startYear": 1368,
+    "endYear": 1644,
+    "durationYears": 276,
+    "themeColor": "#4A148C",
+    "accentColor": "#FF7043",
+    "ambientMood": "crimson-veil",
+    "summary": "明初整饬制度、恢复经济，永乐后迁都北京并经营海陆交流；中后期财政与边患加重、党争频仍，最终在内外压力下覆亡。",
+    "capitalCity": "北京",
+    "capitalCoords": { "lat": 39.904179, "lng": 116.407387 }
+  }
+]

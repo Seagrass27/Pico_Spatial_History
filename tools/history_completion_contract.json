@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "titleZh": "中国历史事件与地图全量补齐不可回退契约",
+  "purposeZh": "汇总产品讨论中已确认的约束。所有朝代的补齐、地图重建和 UI 呈现必须同时满足本契约；任何单项校验通过均不得替代整体验收。",
+  "constraintSources": [
+    "本对话中用户自最初项目背景说明至本次全朝代补齐指令的全部明确决定",
+    "/Users/suntieyang/Downloads/HISTORY_MAP_HANDOFF.md（2026-07-26）",
+    "项目根目录 AGENTS.md 中先前已验收的数据、地图、关系与运行时约束"
+  ],
+  "scope": {
+    "historicalRangeZh": "秦至清，并覆盖同一时期的并行政权、地方势力及与中国史事件直接相关的世界政权。",
+    "completionUnitZh": "按主朝代时间段审校和交付；全量发布前必须所有朝代都达到同一门槛。",
+    "reviewRequiredTimelinePeriodIds": "all",
+    "reviewRequiredDynastyIds": "all"
+  },
+  "timeline": {
+    "mainDynastyAxis": {
+      "required": true,
+      "ruleZh": "朝代视图以事件时点所处主朝代作为时间主轴，用于保持与首页时间轴一致；并行政权不得改变主朝代分段或分隔线。政权实际归属由 polityRelations 和地图表示，不由主朝代标签替代。"
+    },
+    "ordering": {
+      "required": true,
+      "ruleZh": "每个事件必须有准确 year，跨年事件有准确 endYear；同年重要事件必须用 sequenceInYear 表示已知先后。时间轴、朝代详情、主朝代分隔线均按 (year, sequenceInYear) 排列。"
+    },
+    "coverage": {
+      "required": true,
+      "ruleZh": "每个主朝代必须先以检索到的史料目录建立重大事件最小集，再逐项映射到应用事件；不得以现有事件数量推断覆盖完成。建国、亡国、政权更替、决定性战争、领土变化、制度变革及有长期历史影响的文化/科技节点均需审校。"
+    }
+  },
+  "historicalEvidence": {
+    "legacyFactLayer": {
+      "required": true,
+      "ruleZh": "原始事件年事实层是 319 个 246 BCE—1912 CE GeoJSON 快照，核心有效年与多边形来自 Cliopatria v0.1.3，并曾通过统一中国/世界图层、有效年和零正面积重叠审校。后续重建必须继承或超过这三个事实层标准，绝不能用低精度种子、包络范围或新元数据替换已审校几何。"
+    },
+    "eventBaseline": {
+      "required": true,
+      "ruleZh": "每个朝代的重大事件基准必须有至少一个可追溯史料目录来源；优先正史、编年史和权威学术数据库。检索结果、日期判断与应用 eventId 必须留在历史覆盖清单中。"
+    },
+    "mapProvenance": {
+      "required": true,
+      "ruleZh": "每个地图要素必须记录来源、有效年限、事件快照年、几何依据和历史依据。CHGIS 仅可用于本地核验，不得嵌入或再分发；运行时来源必须具备可再分发条件。"
+    },
+    "noUnfoundedGeometry": {
+      "required": true,
+      "ruleZh": "禁止用首都缓冲、轴对齐矩形、任意包络框或旧局部覆盖层替代有疆域主张的政权范围。无法由史料支持完整控制范围的主体不得伪装为精确政权边界；必须改为有明确依据且不与其他政治区域冲突的活动/控制表示，或只作为事件关联而不声明领土。"
+    },
+    "evidenceGuidedInference": {
+      "required": true,
+      "authorizedByUserZh": "用户已明确授权：CHGIS 仅作为本地信息参照；运行时疆域可基于 Cliopatria 与相对可靠的史料、历史地图资料作可追溯推断。",
+      "ruleZh": "当可再分发来源缺少某一短期政权或更替年的直接多边形时，允许生成“史料约束疆域推断”，但必须在 feature 中记录 Cliopatria 输入、至少一条可公开核查的史料/地图证据、推断方法、置信度、地理锚点与“非精确国界”的呈现说明。推断必须使用非矩形且可复核的多边形，并与同帧其他政权零正面积重叠；不得使用 CHGIS 的几何或属性，不得将推断称为来源精确边界。"
+    }
+  },
+  "eventRelations": {
+    "requiredForEveryMajorEvent": true,
+    "ruleZh": "每条重大事件必须正确关联事件参与人物、涉事政权及其事件时点有效的统治者/领导者。参与者的 event role 是事件级语义；政权关系使用 primary/opponent/ally/subject/target/context。",
+    "rulershipModel": {
+      "ruleZh": "rulerships_full.json 是唯一时间化统治权表。皇帝是 ruler 的一种 authorityType；同一人可有多个不重叠或相邻的时间化称号/统治期，事件通过 rulerTermId 指向精确任期，不重新引入 emperor 资料表。"
+    },
+    "personRulerPresentation": {
+      "ruleZh": "同一人可同时拥有 figure 和 ruler 资料，但事件页不得把同一事件身份重复展示为人物卡与统治者卡。带 rulerTermId 的关键统治者默认只显示统治者卡；只有独立于统治身份的事件参与语义才可另显示人物卡。事件身份只显示一次。"
+    },
+    "polityDescription": {
+      "ruleZh": "涉事政权卡只显示客观历史说明、名称、时段和必要标签。构建提示、字段注释、数据维护说明（例如 capital 写法对齐）绝不得进入运行时描述。"
+    }
+  },
+  "map": {
+    "preserveVerifiedHistoricalCorrections": {
+      "required": true,
+      "ruleZh": "既有经核验的早期秦汉修正必须保留：秦汉过渡的地方政权、南越、闽越属于 china 语境；前206年只能以明确记录的汉王巴蜀—汉中范围表示刘邦，而不得提前显示前202年建立的西汉。该汉王几何若需调整，必须以更高精度且可追溯的史料依据替代，不得删除事实约束。"
+    },
+    "eventYearFrames": {
+      "required": true,
+      "ruleZh": "默认地图必须是事件时点的独立全图快照，feature.eventYear 必须等于 frame.snapshotYear。不得静默复用相邻年份；只有经明确史实论证的疆域未变情形才能复用，并在 map view 中保存 reuseEvidence。"
+    },
+    "wholeMap": {
+      "required": true,
+      "ruleZh": "新增或修订事件地图必须按事件年重建完整中国—世界政治图，而非在旧 GeoJSON 之上追加局部图层。原始来源特征不因既有而推定正确；发现与史实冲突时必须在完整快照中重建。"
+    },
+    "temporalExistence": {
+      "required": true,
+      "ruleZh": "每个地图政权必须在该快照年/同年序列实际存在；政权建国、灭亡、改国号、受禅、分裂、合并和主体继承均为硬时间约束。不得将后起国号、后期疆域或后期统治者倒灌到较早事件。"
+    },
+    "topology": {
+      "required": true,
+      "ruleZh": "同一事件快照的可比政治疆域必须无正面积重叠。该规则在生成前按历史政权状态判定，在生成后按几何复核；不能用图形裁剪掩盖史实上不应并存或归属错误的政权。允许的空白区必须明确为未纳入控制范围而非由另一政权偷占。"
+    },
+    "sourceValidity": {
+      "required": true,
+      "ruleZh": "来源多边形的 sourceValidFrom/sourceValidTo 只可在覆盖事件年时作为同年精确几何使用。政权更替年若缺同年来源，必须使用独立、可审查的 transition specification，逐一记录非同年几何、史实依据和适用范围；不得用相邻帧或当前错误地图作为隐含基底。"
+    },
+    "precision": {
+      "required": true,
+      "ruleZh": "正式国家/稳定政权优先采用来源的原生多边形或经史料核验的细粒度边界；不得降级为矩形、圆形或首都附近小块。每一张修订图均应与相邻时间点比较，保证疆域变化连续且只反映可证实变化。"
+    },
+    "chinaWorldContexts": {
+      "required": true,
+      "ruleZh": "historicalContext=china 表示中国历史地图语境，不是现代主权主张。中国历史相关政权、并行政权与地方政权应正确归入 china；外国政权归入 world。与事件无关但在该年的中国/世界政治图中存在的政权可以展示，不要求都成为事件关系。"
+    },
+    "continuousPresence": {
+      "required": true,
+      "ruleZh": "一项已证实持续存在的政权/势力，必须在其有效期内的所有事件地图中保持相应表示，不得只在与它直接有关的事件中出现。有效期由 territorial_presence_periods 明示，并在每张相关事件地图中验证。"
+    },
+    "territorialChangeEvents": {
+      "required": true,
+      "ruleZh": "战争、征服、割让、建国、亡国、分裂、合并及其他改变疆域分布的事件必须具有 before 和 after 两个独立地图视图。两图分别代表事件前与事件后可证实状态，不得把结果提前显示在 before，也不得把旧状态遗留在 after。"
+    },
+    "legendAndFocus": {
+      "required": true,
+      "ruleZh": "每个事件关系或持续存在而声明在图中的政权都必须有 canonical frameId+featureId 绑定、完整可读的地图标签和可点击图例定位/高亮。卡片名称、图例名称、地图标签及政权记录命名必须一致；颜色必须有足够对比度。"
+    }
+  },
+  "productPresentation": {
+    "doNotRegressLayout": {
+      "required": true,
+      "ruleZh": "不得因数据工作任意缩小或重排整体 UI。时间轴和朝代详情保持既有合适比例与视野中心；项目既定可视基准为 x=1200dp、y=720dp 的满视野表现。"
+    },
+    "cards": {
+      "ruleZh": "涉事政权、人物和统治者采用同等完整的可点击卡片信息层级；内容不可截断为无上下文片段。关联模块只在有明确、完整关系时显示。"
+    },
+    "timelineCardMaps": {
+      "ruleZh": "时间轴的主朝代/并行政权卡片使用独立、同时期的地图上下文；不得把父朝代合成图原样复用给辽、西夏、金、蒙古、大理、高昌回鹘等并行政权。卡片地图必须标记且视觉区分唯一 primary 政权与 context 政权。"
+    }
+  },
+  "process": {
+    "backup": {
+      "required": true,
+      "ruleZh": "每次大规模迁移前必须保留可直接恢复的现状备份；不得删除既有备份、原始资料或用户未要求移除的文件。"
+    },
+    "batchCompletion": {
+      "ruleZh": "可以逐朝代处理，但不得把未通过全部验收门槛的朝代称为完成，也不得以新地图元数据通过掩盖边界精度、时间、拓扑或史实问题。"
+    },
+    "requiredGates": [
+      "historical-event-baseline",
+      "event-person-polity-ruler-relation",
+      "polity-lifecycle-and-succession",
+      "before-after-map-contract",
+      "event-year-and-reuse-contract",
+      "china-world-context",
+      "zero-positive-overlap-topology",
+      "continuous-territorial-presence",
+      "legend-focus-presentation",
+      "adjacent-frame-continuity",
+      "manual-visual-map-sampling",
+      "android-build-unit-test-device-launch-crash-check"
+    ]
+  }
+}
