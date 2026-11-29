@@ -1,0 +1,9 @@
+{
+  "tool": "built-in image_gen",
+  "purpose": "Remove the old illustrated map only. No generated geography is used.",
+  "prompt": "Create a clean background plate from the existing Chinese history app icon. Remove all brown ink map outlines, coastlines, province boundaries, mountain hatching, islands and maritime dashes; inpaint with matching antique parchment. Preserve the red square background, circular gold rim, circle framing and small red seal. Do not draw any map, geography, new text or symbols.",
+  "preservation": "The deterministic build restores original pixels outside radius 490 px and in seal rectangle [96,646,144,734]. China geography is generated separately from assets/basemap/中国_省.geojson.",
+  "pythonDependencies": ["shapely==2.2.0", "scipy==1.17.1", "pyproj==3.7.2"],
+  "nodeDependencies": ["sharp"],
+  "spatialIconReference": "PICO Spatial SDK 0.13 knowledge: Manage spatial layered icons; opaque base, transparent foreground, corresponding SDFs, 1024x1024 PNG, <=4MB each, system-owned shadow/highlight/parallax."
+}

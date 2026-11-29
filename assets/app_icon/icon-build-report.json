@@ -1,0 +1,41 @@
+{
+  "source": "assets/basemap/中国_省.geojson",
+  "sourceSha256": "3af8294f9ad61cc2bf84c1bb7e4bbf86a6336c68d754b699a0e6ddc33ef81486",
+  "projection": "+proj=aea +lat_1=25 +lat_2=47 +lat_0=35 +lon_0=105 +ellps=GRS80 +units=m +no_defs",
+  "provinceCount": 34,
+  "simplification": "none",
+  "fit": {
+    "mode": "large-main-map-without-south-sea-inset",
+    "centerMeters": [
+      -53720.7929848671,
+      579324.6856437667
+    ],
+    "pixelsPerMeter": 0.00017755156956874435,
+    "safeRadiusPixels": 488,
+    "mainlandPixelBounds": [
+      63.32873516754654,
+      194.6124288577862,
+      921.4505177984845,
+      912.6904652471987
+    ],
+    "mainlandWidthPixels": 858.121782630938
+  },
+  "southSeaInsetOmitted": true,
+  "displayCoverage": "Icon main map only (north of 17.5 degrees); inset diagram and label omitted at user request. Source and in-app maps unchanged.",
+  "sourceAreaDegreesSquared": 963.1729697017398,
+  "hasTaiwan": true,
+  "originalSha256": "b0a83572cd79f22b3470eae61cee7565616c52266c9c6c8f57d9d3e5899dec0b",
+  "inpaintSha256": "24c65a156bd573378f2b183f37c5ffbe144da253e77f31d20bfb3e557adf9cbc",
+  "preservedPixels": 298504,
+  "inpaintMethod": "Built-in image_gen removes old artwork only. China outline/provinces/islands/auxiliary lines are generated from source GeoJSON, never AI geography.",
+  "layers": "Opaque original-style plate + transparent geographic cutout; system-owned shadows/highlights/parallax, no baked effects.",
+  "sdf": {
+    "zeroLevel": 0.5,
+    "rangePixels": 64,
+    "channels": "R=G=B=A, matching official 0.13 template"
+  },
+  "arrayOrder": [
+    "foreground_1",
+    "background_0"
+  ]
+}

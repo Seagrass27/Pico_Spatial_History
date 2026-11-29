@@ -1,5 +1,7 @@
 {
-  "sourceCommit": "e7a044f53068f4ae0f29e115f64ac186d9d12f9a",
+  "sourceCommit": "b69757b6e468276754584e829f285546ad693393",
+  "initialSourceCommit": "e7a044f53068f4ae0f29e115f64ac186d9d12f9a",
+  "initialPublicCommit": "a62d5b4e07cb76a0c76e374a2519b853356186b4",
   "publicationMode": "current-source-snapshot-without-local-git-history",
   "excludedLocalReferenceFiles": [
     "app/src/main/assets/basemap/v4_1997_prov_pgn_utf.geojson",
@@ -16,6 +18,17 @@
     "app/src/main/assets/polities_full.json",
     "assets/polities_full.json"
   ],
+  "modernBasemapAndIconUpdate": {
+    "description": "Tianditu China reference geometry, modern-only neighbor clipping, foreground-first layered icon with enlarged main map and no South China Sea inset.",
+    "dataPublicationConfirmation": {
+      "date": "2026-11-29",
+      "confirmedBy": "repository owner",
+      "scope": "Public distribution of supplied Tianditu province geometry, derived modern basemap and icon assets in this repository"
+    },
+    "historicalMapGeometryChanged": false,
+    "publicHistoryDataFilesChanged": false,
+    "historicalBaselinePublicationAdjustment": "Only the expected hash of the already-sanitized public polities_full.json differs from the local baseline; the public data file itself is unchanged."
+  },
   "compressedCatalog": {
     "sourcePath": "app/src/main/assets/territories_gpt_compact.json",
     "publishedPath": "tools/data/territories_gpt_compact.json.gz",

@@ -54,6 +54,7 @@ import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.drawscope.Stroke
+import androidx.compose.ui.graphics.drawscope.withTransform
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.graphics.nativeCanvas
 import androidx.compose.ui.graphics.toArgb
@@ -1449,9 +1450,12 @@ private fun TerritoryMap(
     var selectedWorldAnchor by remember(worldRegions) { mutableStateOf<Offset?>(null) }
     var showSourceInfo by rememberSaveable { mutableStateOf(false) }
     val focusBounds = remember(regions) { regions.toMapBounds() }
-    val bounds = remember(regions, worldRegions, baseMap.countries, baseMap.provinces, includeBaseMapInBounds) {
+    val baseMapPaths = remember(baseMap) { baseMap.modernPaths() }
+    val bounds = remember(regions, worldRegions, baseMap, includeBaseMapInBounds) {
         regions.toMapBounds(
-            baseRegions = if (includeBaseMapInBounds) baseMap.countries + baseMap.provinces else emptyList(),
+            baseRegions = if (includeBaseMapInBounds) {
+                baseMap.viewportReference?.let { listOf(it) } ?: (baseMap.countries + baseMap.provinces)
+            } else emptyList(),
             worldRegions = if (includeBaseMapInBounds) worldRegions else emptyList(),
         )
     }
@@ -1729,9 +1733,18 @@ private fun TerritoryMap(
                     }
                 }
 
-                drawBaseRegionSet(baseMap.countries, CountryFill.copy(alpha = 0.42f), CountryBorderColor.copy(alpha = 0.42f), 1.0f)
-                drawBaseRegionSet(baseMap.provinces, ProvinceFill.copy(alpha = 0.50f), ProvinceBorderColor.copy(alpha = 0.58f), 1.05f)
-                drawLineSet(baseMap.coastline, CoastlineColor.copy(alpha = 0.20f), 0.8f)
+                val modernScale = viewport.scale * mapZoom
+                val modernOrigin = project(GeoPoint(0f, 0f))
+                withTransform({
+                    translate(modernOrigin.x, modernOrigin.y)
+                    scale(modernScale, modernScale, pivot = Offset.Zero)
+                }) {
+                    baseMapPaths.countries.forEach { drawPath(it, CountryFill.copy(alpha = 0.42f)) }
+                    baseMapPaths.provinces.forEach { drawPath(it, ProvinceFill.copy(alpha = 0.50f)) }
+                    drawPath(baseMapPaths.countryBorders, CountryBorderColor.copy(alpha = 0.42f), style = Stroke(1.0f / modernScale))
+                    drawPath(baseMapPaths.provinceBorders, ProvinceBorderColor.copy(alpha = 0.58f), style = Stroke(1.05f / modernScale))
+                    drawPath(baseMapPaths.auxiliaryBorders, ProvinceBorderColor.copy(alpha = 0.58f), style = Stroke(1.05f / modernScale))
+                }
                 drawLineSet(baseMap.rivers, WaterLineColor.copy(alpha = 0.24f), 0.9f)
                 drawLineSet(baseMap.lakes, WaterLineColor.copy(alpha = 0.26f), 1.0f)
                 drawWorldRegionSet(worldRegions)
@@ -3572,6 +3585,7 @@ private fun WorldMapRegion.labelPoint(): GeoPoint {
 }
 
 private fun BaseMapRegion.labelPoint(): GeoPoint {
+    labelAnchor?.let { return it }
     val ring = rings.maxByOrNull { polygonAreaAbs(it) }
         ?: return GeoPoint(105f, 35f)
     if (ring.size < 3) {

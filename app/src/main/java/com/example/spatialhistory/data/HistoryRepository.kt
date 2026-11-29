@@ -49,7 +49,7 @@ class HistoryRepository(private val context: Context) {
             worldMapFrames = emptyList(),
             territoryFrames = territoryFrames,
             territoryPolityBindings = territoryPolityBindings,
-            baseMap = parseProvinceBaseMap(),
+            baseMap = ModernBaseMapParser.parse(readObject("basemap/modern_reference.geojson")),
         )
     }
 

@@ -19,6 +19,15 @@
 - 来源与使用条件：https://www.naturalearthdata.com/about/terms-of-use/
 - 署名：Made with Natural Earth。
 
+## 天地图现代中国参考层
+
+`assets/basemap/中国_省.geojson` 是项目维护者提供、从天地图“行政区划可视化”下载的中国省级数据，声明坐标基准为 CGCS2000 / EPSG:4490。该数据用于独立的现代参考底图及图标，不改动历史政权几何。
+
+- 下载入口：https://cloudcenter.tianditu.gov.cn/administrativeDivision
+- 派生资源：`basemap/modern_reference.geojson`、图标中的中国主图。
+- 处理：保留中国源轮廓、岛屿及辅助线，对现代 Natural Earth 国外参考区域减去新中国范围，合并共用边界描边；图标另作投影与版式处理。
+- 2026-11-29，项目维护者确认允许将所提供原始省界、派生底图及图标随本次公开仓库分发。这不是对第三方资料授予新的通用许可证；其他用途仍需核对来源方条款。
+
 ## 早期历史底图与参考资源
 
 部分早期朝代 GeoJSON 文件的 metadata 标注来源为 A. Ourednik 及贡献者的 historical-basemaps，并记录 CC BY-SA 4.0。已保留这些原始来源说明；上游代码、数据及其组成资料的授权应按对应版本分别核对，不应将其一概视为本应用代码的许可证。

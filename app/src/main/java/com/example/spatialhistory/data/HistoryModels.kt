@@ -266,6 +266,8 @@ data class GeoPoint(
 data class BaseMapRegion(
     val name: String,
     val rings: List<List<GeoPoint>>,
+    val holes: List<List<GeoPoint>> = emptyList(),
+    val labelAnchor: GeoPoint? = null,
 )
 
 data class MapRegion(
@@ -331,6 +333,10 @@ data class BaseMapData(
     val coastline: List<List<GeoPoint>>,
     val countries: List<BaseMapRegion>,
     val provinces: List<BaseMapRegion>,
+    val countryBorders: List<List<GeoPoint>> = emptyList(),
+    val provinceBorders: List<List<GeoPoint>> = emptyList(),
+    val auxiliaryBorders: List<List<GeoPoint>> = emptyList(),
+    val viewportReference: BaseMapRegion? = null,
 )
 
 data class FullHistoryData(
